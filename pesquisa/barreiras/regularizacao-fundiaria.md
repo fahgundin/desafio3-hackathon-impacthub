@@ -151,3 +151,7 @@ O Censo 2017 não diz quem precisava. O de 2006 diz [2006-ibge-censo-agro-motivo
 - **LACUNA:** exigências práticas de cada banco e cooperativa (matrícula, CCIR, georreferenciamento), além do BNB.
 - **LACUNA:** dados de crédito por condição fundiária posteriores a 2017, já com o CAR obrigatório.
 - **LACUNA:** entrevistas de campo com posseiros, arrendatários, assentados, quilombolas e gerentes de banco.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): a ligação com o eixo ambiental, as iniciativas que resolvem CAR, PRA e título e o que cada regularização destrava (juros menores com CAR analisado, Floresta+ com CAR validado, dispensa de licenciamento) estão em `pesquisa/eixo-ambiental/analises/regularizacao-como-porta-de-entrada.md`. Achado relevante para esta nota: nenhuma evidência lida mede o efeito da validação do CAR ou da titulação sobre o crédito de pequenos; a Lei 14.119/2021 exige CAR, não título, para o PSA.

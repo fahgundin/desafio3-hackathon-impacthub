@@ -38,3 +38,7 @@ Mostra o andamento da análise e validação do CAR por estado.
 ## Limitações
 - Não há recorte por tamanho de imóvel nem para agricultura familiar.
 - Os percentuais vêm do resumo da busca e precisam ser conferidos no PDF.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): o PDF completo foi lido; ver `2025-cpi-onde-estamos-car-relatorio-completo` (números por UF de análise, validação e termos de compromisso conferidos no texto; PR, por exemplo, aparece com 284 mil análises iniciadas no quadro geral).

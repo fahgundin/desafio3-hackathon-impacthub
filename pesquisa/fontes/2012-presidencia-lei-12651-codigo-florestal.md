@@ -36,3 +36,7 @@ regularizacao-fundiaria, burocracia
 ## Limitações
 
 A página foi lida por ferramenta automática que resume o texto e só transcreve trechos curtos, e com falhas de acentuação na origem. Conferir a redação literal antes de citar entre aspas.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): conferi no texto compilado do Planalto outros artigos úteis ao eixo ambiental: art. 44 (CRA, emitida após inclusão no CAR e laudo do órgão ambiental), art. 53, parágrafo único (registro da Reserva Legal em pequena propriedade ou posse familiar é gratuito, com apoio técnico e jurídico), art. 59, § 2º e § 4º (CAR obrigatório para o PRA; suspensão de autuações anteriores a 22/07/2008 durante o termo), art. 61-A, §§ 1º a 3º (faixas de APP de 5, 8 e 15 m para até 4 módulos fiscais) e art. 67 (Reserva Legal igual à vegetação de 22/07/2008 em imóveis de até 4 módulos fiscais). Uso em `pesquisa/eixo-ambiental/analises/regularizacao-como-porta-de-entrada.md`.

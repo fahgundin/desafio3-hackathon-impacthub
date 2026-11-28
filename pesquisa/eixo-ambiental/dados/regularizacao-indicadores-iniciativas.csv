@@ -1,0 +1,27 @@
+iniciativa,indicador,valor,unidade,ano_ou_data_base,fonte_id,observacao
+Cadastro Ambiental Rural (Brasil),cadastros validados,724000,cadastros,2025-11,2025-cpi-onde-estamos-car-relatorio-completo,9% da base nacional (CPI); era 3.3% um ano antes
+Cadastro Ambiental Rural (Brasil),base nacional estimada,8040000,cadastros,2025-11,2025-cpi-onde-estamos-car-relatorio-completo,ESTIMATIVA: 724000 / 0.09; CPI nao informa o total no trecho lido
+Programa de Regularizacao Ambiental,termos de compromisso assinados em MT,3229,termos,2025,2025-cpi-onde-estamos-car-relatorio-completo,maior numero do pais
+Programa de Regularizacao Ambiental,adesao ao PRA entre imoveis aptos que nao iniciaram,78,percentual,2021-12,2026-ufpr-regularizacao-ambiental-sudeste-para,107 imoveis aptos em 26703 analisados no sudeste do PA
+Regulariza Para,CAR inscritos,302107,cadastros,2023-08,2023-semas-pa-programa-regulariza-para,
+Regulariza Para,CAR analisados por equipe,158459,cadastros,2023-08,2023-semas-pa-programa-regulariza-para,98.9% entre 2019 e 2023
+Regulariza Para,CAR com pendencia apos analise,86,percentual,2023-08,2023-semas-pa-programa-regulariza-para,128637 aguardando resposta do proprietario
+Regulariza Para,CAR validados da agricultura familiar por equipe,20865,cadastros,2023-08,2023-semas-pa-programa-regulariza-para,88% de imoveis ate 4 modulos fiscais
+RetifiCAR (CNA),produtores atendidos,5658,produtores,2025-11,2025-cna-retificar-cop30,autodeclarado
+RetifiCAR (CNA),CAR retificados,2967,imoveis,2025-11,2025-cna-retificar-cop30,autodeclarado
+RetifiCAR (CNA),CAR validados,454,imoveis,2025-11,2025-cna-retificar-cop30,autodeclarado; 454/5658 = 8% (calculo do agente)
+Incra (titulacao),documentos titulatorios emitidos,135000,documentos,2025,2026-incra-relatorio-gestao-2025,"mais de 135 mil, entre TD, CDRU e CCU"
+Incra (titulacao),titulos e concessoes 2023-2025,246990,documentos,2023-2025,2026-incra-relatorio-gestao-2025,
+Terra Cidadã,acordos assinados,320,acordos,2025,2026-incra-relatorio-gestao-2025,522 em analise; 1275 manifestacoes de interesse
+Sicarf / Iterpa (PA),titulos por ano,12000,titulos,2025,2025-iterpa-sicarf-1-milhao-hectares,autodeclarado; urbano e rural
+Sicarf / Iterpa (PA),tempo medio de tramitacao antes,8.5,anos,2025,2025-iterpa-sicarf-1-milhao-hectares,autodeclarado
+Sicarf / Iterpa (PA),tempo medio de tramitacao depois,15-60,dias,2025,2025-iterpa-sicarf-1-milhao-hectares,autodeclarado
+Interpi (PI),familias tituladas,10000,familias,3 anos,2025-interpi-pi-titulacao-terras,mais de 10 mil; governo estadual
+Intermat (MT),titulos definitivos 2019-2025,21772,titulos,2019-2025,2026-tjmt-titulos-definitivos-mt,19634 urbanos e 2138 rurais
+Floresta+ Amazonia,beneficiarios do lote de 2026,2421,beneficiarios,2026-02,2026-agenciagov-floresta-amazonia-pagamentos,R$ 18 milhoes; parcelas de R$ 1500 a R$ 28 mil
+Incra (georreferenciamento),preco referencial minimo por hectare,49.83,R$/ha,2025-04,2025-incra-portaria-12-precos-georreferenciamento,contratacao do Incra em areas de reforma agraria e glebas publicas
+Incra (georreferenciamento),preco referencial maximo por hectare,202.87,R$/ha,2025-04,2025-incra-portaria-12-precos-georreferenciamento,associacao entre faixas e valores reconstruida; conferir no PDF
+Recomposicao florestal (sudeste do PA),custo minimo,4810,R$/ha,2020,2026-ufpr-regularizacao-ambiental-sudeste-para,dado de Silva et al. 2020 citado no artigo
+Recomposicao florestal (sudeste do PA),custo maximo,26845,R$/ha,2020,2026-ufpr-regularizacao-ambiental-sudeste-para,dado de Silva et al. 2020 citado no artigo
+Credito rural subsidiado,volume em imoveis com desmatamento desde 2009,36,percentual,2020-2024,2024-cpi-car-a-car-instituicoes-financeiras,R$ 205.6 bi de R$ 567.7 bi com CAR identificavel
+Resolucao CMN 5.102/2023,reducao minima de juros no custeio com CAR analisado,0.5,ponto percentual,2023-10,2023-cmn-resolucao-5102-juros-car,texto lido em normasbrasil.com.br
