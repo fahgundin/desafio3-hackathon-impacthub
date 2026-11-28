@@ -1,0 +1,19 @@
+tabela,nivel,unidade,territorio_cod,territorio,variavel_cod,variavel,ano,condicao_do_produtor_em_relacao_as_terras_cod,condicao_do_produtor_em_relacao_as_terras,agricultura_familiar_cod,agricultura_familiar,valor,url_consulta
+1109,Brasil,Unidades,1,Brasil,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,5175636,https://apisidra.ibge.gov.br/values/t/1109/n1/all/v/183/p/2006/c218/0/c12896/all
+1109,Brasil,Unidades,1,Brasil,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,809369,https://apisidra.ibge.gov.br/values/t/1109/n1/all/v/183/p/2006/c218/0/c12896/all
+1109,Brasil,Unidades,1,Brasil,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,4366267,https://apisidra.ibge.gov.br/values/t/1109/n1/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,1,Norte,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,475778,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,1,Norte,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,63112,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,1,Norte,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,412666,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,2,Nordeste,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,2454060,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,2,Nordeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,266929,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,2,Nordeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,2187131,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,3,Sudeste,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,922097,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,3,Sudeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,222342,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,3,Sudeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,699755,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,4,Sul,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,1006203,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,4,Sul,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,156510,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,4,Sul,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,849693,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,5,Centro-Oeste,183,Número de estabelecimentos agropecuários,2006,0,Total,0,Total,317498,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,5,Centro-Oeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119106,Não familiar,100476,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all
+1109,Grande Região,Unidades,5,Centro-Oeste,183,Número de estabelecimentos agropecuários,2006,0,Total,119107,Agricultura familiar,217022,https://apisidra.ibge.gov.br/values/t/1109/n2/all/v/183/p/2006/c218/0/c12896/all

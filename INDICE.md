@@ -80,6 +80,9 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Mobile Time, TIC Domicílios 2025](pesquisa/fontes/2025-mobiletime-tic-domicilios-2025.md) — 15% dos domicílios rurais têm computador contra 34% dos urbanos (gui-magalhaes)
 - [Sefaz-ES, NFF para produtor rural](pesquisa/fontes/2024-sefaz-es-nff-produtor-rural.md) — emissor de nota gratuito, sem certificado, no celular (gui-magalhaes)
 - [FBB/Conexsus, CrediAmbiental](pesquisa/fontes/2026-fbb-conexsus-crediambiental.md) — ativadores de crédito: R$ 4,0 mi para 473 famílias; autodescrição (gui-magalhaes)
+- [IBGE/SIDRA 6754, estabelecimentos por atividade e área](pesquisa/fontes/2019-ibge-sidra-estabelecimentos-tipologia-atividade-area.md) — 5,07 mi de estabelecimentos, 76,8% familiares, Brasil e regiões; denominador das taxas (gui-magalhaes)
+- [IBGE/SIDRA 6912, leite de vaca](pesquisa/fontes/2019-ibge-sidra-leite-de-vaca-tipologia.md) — 1,18 mi de estabelecimentos produziram leite (23,2%), 955 mil familiares (gui-magalhaes)
+- [IBGE/SIDRA Censo 2006, motivos da não obtenção (Brasil e regiões)](pesquisa/fontes/2006-ibge-sidra-motivos-nao-obtencao-financiamento.md) — tabelas 828, 1119 e 1887 por agricultura familiar, atividade e região; complementa a ficha de 2006 do fahgundin (gui-magalhaes)
 
 ## Barreiras
 
@@ -90,6 +93,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 
 - [Dados oficiais MT (IBGE + BCB)](pesquisa/dados/README.md) — CSVs reprodutíveis via scripts/coletar_dados_mt.py (fahgundin)
 - [Resumo em tabelas — MT](pesquisa/dados/tratados/resumo_mt.md) — todas as tabelas geradas por scripts/analisar_dados_mt.py (fahgundin)
+- [Censo Agro 2017 e 2006, Brasil e regiões](pesquisa/dados/censo-agro-2017-README.md) — 24 CSVs (brutos SIDRA e derivados com fórmula): perfil, taxa de financiamento, motivos de 2006, demanda reprimida; scripts/censo-agro-2017-*.py (gui-magalhaes)
 
 
 ## Análises
@@ -98,5 +102,6 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual MT](pesquisa/analises/regulamentacao-estadual-mt.md) — caminho de documentos até o crédito e o órgão de cada etapa (fahgundin)
 - [Mapa de órgãos MT](pesquisa/analises/mapa-orgaos-mt-credito-rural.md) — 16 órgãos e o papel de cada um; ATER x crédito por município (fahgundin)
 - [Plataformas existentes para o pequeno produtor e o que ainda falta](pesquisa/analises/plataformas-existentes-pequeno-produtor.md) — 19 iniciativas comparadas por categoria (regularização, gestão, crédito, outros apoios), barreiras atacadas e 7 lacunas de mercado; confiança média (gui-magalhaes)
+- [Panorama nacional do produtor: perfil, financiamento e motivos](pesquisa/analises/panorama-nacional-perfil-produtor.md) — ramo, área e região (Censo 2017), taxa de crédito, motivos de 2006 ordenados pela taxonomia, demanda reprimida e comparação com MT (gui-magalhaes)
 
 ## Entrevistas
