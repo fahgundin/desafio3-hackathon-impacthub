@@ -100,6 +100,7 @@ Metade dos que não obtiveram crédito disse que **não precisou** (50%). Entre 
 - Tamanho × acesso × motivo: os menores acessam menos e citam mais medo e falta de garantia.
 - Posse × acesso × motivo: ocupantes e comodatários são os mais excluídos e citam falta de garantia.
 - Atividade × acesso: horticultura, permanentes e extrativismo, que são da agricultura familiar diversificada, têm acesso de 4% a 10%.
+- ATER × acesso: só 12,5% da AF de MT recebia orientação técnica (4,5% do governo). Nos municípios com mais ATER, o acesso médio ao crédito é 21,1%, contra 12,6% nos de menos ATER (r = 0,34). Ver `mapa-orgaos-mt-credito-rural.md`.
 - Regulação × motivo: o peso da burocracia em MT é compatível com a cadeia CAR, Intermat, CAF e Empaer descrita em `regulamentacao-estadual-mt.md`.
 
 ## Implicações para a solução

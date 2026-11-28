@@ -47,7 +47,10 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Lei MT 12.386/2024 (FUNDAAF)](pesquisa/fontes/2024-mt-lei-12386-fundaaf.md) — fundo estadual da AF, Desenvolve Rural, exigência de título e CAR (fahgundin)
 - [Agroindústria familiar MT (SUSAF)](pesquisa/fontes/2024-mt-agroindustria-familiar-susaf.md) — Leis 10.502/2017, 12.387/2024, 13.460/2026 (fahgundin)
 - [Imprensa MT: CAR, Intermat e crédito](pesquisa/fontes/2026-imprensa-mt-car-titulacao-credito.md) — fila do CAR, titulação, bloqueios; confiança baixa (fahgundin)
-
+- [SEAF-MT: FUNDAAF 2026 e MT Produtivo](pesquisa/fontes/2026-seaf-mt-fundaaf-mt-produtivo.md) — 1.210 propostas, R$ 64 mi, Banco Mundial (fahgundin)
+- [FCO em MT (Sudeco/BB)](pesquisa/fontes/2024-sudeco-fco-mt.md) — R$ 18,5 bi em 36,9 mil operações 2019-2024; confiança baixa (fahgundin)
+- [Empaer-MT, ATER](pesquisa/fontes/2026-empaer-mt-ater.md) — capacidade da ATER pública e projetos de crédito (fahgundin)
+- [Conab, PAA em MT](pesquisa/fontes/2025-conab-paa-mt.md) — R$ 80 mi, 215 organizações 2023-2025 (fahgundin)
 
 ## Barreiras
 
@@ -64,6 +67,6 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 
 - [Panorama do crédito rural em MT](pesquisa/analises/panorama-credito-rural-mt.md) — tamanho, ramo, posse, motivos, municípios (fahgundin)
 - [Regulamentação estadual MT](pesquisa/analises/regulamentacao-estadual-mt.md) — caminho de documentos até o crédito e o órgão de cada etapa (fahgundin)
-
+- [Mapa de órgãos MT](pesquisa/analises/mapa-orgaos-mt-credito-rural.md) — 16 órgãos e o papel de cada um; ATER x crédito por município (fahgundin)
 
 ## Entrevistas

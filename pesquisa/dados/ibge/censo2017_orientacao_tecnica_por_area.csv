@@ -1,0 +1,1321 @@
+tabela,periodo,local_id,local,variavel,unidade,Tipologia,Origem da orientação técnica recebida,Grupos de área total,Grupos de atividade econômica,valor
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,118679
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,5073324
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,"Mais de 0 a menos de 0,1 ha",Total,719
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,"Mais de 0 a menos de 0,1 ha",Total,74379
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,1 a menos de 0,2 ha",Total,286
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,1 a menos de 0,2 ha",Total,54438
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,2 a menos de 0,5 ha",Total,580
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,2 a menos de 0,5 ha",Total,174299
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,5 a menos de 1 ha",Total,1057
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,"De 0,5 a menos de 1 ha",Total,303316
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 1 a menos de 2 ha,Total,2831
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 1 a menos de 2 ha,Total,468288
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 2 a menos de 3 ha,Total,2872
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 2 a menos de 3 ha,Total,336993
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 3 a menos de 4 ha,Total,1593
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 3 a menos de 4 ha,Total,260945
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 4 a menos de 5 ha,Total,2173
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 4 a menos de 5 ha,Total,220309
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 5 a menos de 10 ha,Total,5816
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 5 a menos de 10 ha,Total,650714
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 10 a menos de 20 ha,Total,11021
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 10 a menos de 20 ha,Total,730662
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 20 a menos de 50 ha,Total,28699
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 20 a menos de 50 ha,Total,855865
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 50 a menos de 100 ha,Total,23881
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 50 a menos de 100 ha,Total,394157
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 100 a menos de 200 ha,Total,13052
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 100 a menos de 200 ha,Total,218758
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 200 a menos de 500 ha,Total,9336
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 200 a menos de 500 ha,Total,147083
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 500 a menos de 1.000 ha,Total,4992
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 500 a menos de 1.000 ha,Total,54878
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 1.000 a menos de 2.500 ha,Total,5181
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 1.000 a menos de 2.500 ha,Total,34338
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 2.500 a menos de 10.000 ha,Total,3478
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 2.500 a menos de 10.000 ha,Total,14415
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 10.000 ha e mais,Total,866
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,De 10.000 ha e mais,Total,2450
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Total,Produtor sem área,Total,246
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Total,Produtor sem área,Total,77037
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,Total,Total,21998
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,Total,Total,1025443
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"Mais de 0 a menos de 0,1 ha",Total,23
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"Mais de 0 a menos de 0,1 ha",Total,4501
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,1 a menos de 0,2 ha",Total,16
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,1 a menos de 0,2 ha",Total,3171
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,2 a menos de 0,5 ha",Total,40
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,2 a menos de 0,5 ha",Total,8267
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,5 a menos de 1 ha",Total,50
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,"De 0,5 a menos de 1 ha",Total,17685
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 1 a menos de 2 ha,Total,167
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 1 a menos de 2 ha,Total,37856
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 2 a menos de 3 ha,Total,254
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 2 a menos de 3 ha,Total,38853
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 3 a menos de 4 ha,Total,161
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 3 a menos de 4 ha,Total,36439
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 4 a menos de 5 ha,Total,233
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 4 a menos de 5 ha,Total,37354
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 5 a menos de 10 ha,Total,615
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 5 a menos de 10 ha,Total,135459
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 10 a menos de 20 ha,Total,1288
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 10 a menos de 20 ha,Total,196248
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 20 a menos de 50 ha,Total,3472
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 20 a menos de 50 ha,Total,225360
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 50 a menos de 100 ha,Total,2926
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 50 a menos de 100 ha,Total,102104
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 100 a menos de 200 ha,Total,2066
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 100 a menos de 200 ha,Total,64629
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 200 a menos de 500 ha,Total,2649
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 200 a menos de 500 ha,Total,56169
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 500 a menos de 1.000 ha,Total,2073
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 500 a menos de 1.000 ha,Total,26132
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 1.000 a menos de 2.500 ha,Total,2900
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 1.000 a menos de 2.500 ha,Total,19853
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 2.500 a menos de 10.000 ha,Total,2342
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 2.500 a menos de 10.000 ha,Total,9708
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 10.000 ha e mais,Total,692
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,De 10.000 ha e mais,Total,1954
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,Produtor sem área,Total,31
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Recebe,Produtor sem área,Total,3701
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",Total,Total,4967
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",Total,Total,388077
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,2749
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,10
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,1661
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,15
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,4223
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,10994
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,86
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,23047
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,133
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,19720
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,81
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,17662
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,110
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,16286
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,296
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,58083
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,658
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,81651
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,1635
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,87709
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,881
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,32931
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,417
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,15620
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,313
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,9002
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,116
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,2607
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,102
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,1341
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,45
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,528
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,21
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,93
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,21
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,2170
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,Total,Total,12592
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,Total,Total,316394
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,987
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,825
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,1900
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,24
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,2746
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,43
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,5449
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,61
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,7040
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,53
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,6679
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,64
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,7777
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,182
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,28403
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,358
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,43107
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,998
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,60916
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,1322
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,38489
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,1064
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,31821
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,1783
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,34411
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,1570
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,19069
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,2336
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,16015
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,2063
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,8421
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 10.000 ha e mais,Total,631
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,De 10.000 ha e mais,Total,1783
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,Produtor sem área,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Própria ou do próprio produtor,Produtor sem área,Total,556
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,Total,Total,2083
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,Total,Total,251520
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,470
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,289
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,942
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,"De 0,5 a menos de 1 ha",Total,1910
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 1 a menos de 2 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 1 a menos de 2 ha,Total,4166
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 2 a menos de 3 ha,Total,21
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 2 a menos de 3 ha,Total,5683
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 3 a menos de 4 ha,Total,11
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 3 a menos de 4 ha,Total,5955
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 4 a menos de 5 ha,Total,20
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 4 a menos de 5 ha,Total,7061
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 5 a menos de 10 ha,Total,56
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 5 a menos de 10 ha,Total,29428
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 10 a menos de 20 ha,Total,168
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 10 a menos de 20 ha,Total,54284
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 20 a menos de 50 ha,Total,632
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 20 a menos de 50 ha,Total,69173
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 50 a menos de 100 ha,Total,456
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 50 a menos de 100 ha,Total,31730
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 100 a menos de 200 ha,Total,275
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 100 a menos de 200 ha,Total,18250
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 200 a menos de 500 ha,Total,176
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 200 a menos de 500 ha,Total,13699
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 500 a menos de 1.000 ha,Total,95
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 500 a menos de 1.000 ha,Total,4794
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 1.000 a menos de 2.500 ha,Total,97
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 1.000 a menos de 2.500 ha,Total,2460
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 2.500 a menos de 10.000 ha,Total,53
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 2.500 a menos de 10.000 ha,Total,617
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 10.000 ha e mais,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,De 10.000 ha e mais,Total,71
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Cooperativas,Produtor sem área,Total,538
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,Total,Total,1754
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,Total,Total,134950
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,169
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,228
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,539
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,917
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 1 a menos de 2 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 1 a menos de 2 ha,Total,2969
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 2 a menos de 3 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 2 a menos de 3 ha,Total,5122
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 3 a menos de 4 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 3 a menos de 4 ha,Total,5782
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 4 a menos de 5 ha,Total,23
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 4 a menos de 5 ha,Total,6283
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 5 a menos de 10 ha,Total,58
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 5 a menos de 10 ha,Total,24520
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 10 a menos de 20 ha,Total,56
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 10 a menos de 20 ha,Total,35430
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 20 a menos de 50 ha,Total,165
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 20 a menos de 50 ha,Total,33280
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 50 a menos de 100 ha,Total,214
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 50 a menos de 100 ha,Total,9268
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 100 a menos de 200 ha,Total,293
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 100 a menos de 200 ha,Total,4318
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 200 a menos de 500 ha,Total,239
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 200 a menos de 500 ha,Total,3053
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 500 a menos de 1.000 ha,Total,209
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 500 a menos de 1.000 ha,Total,1317
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,268
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,1037
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,151
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,470
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 10.000 ha e mais,Total,41
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,De 10.000 ha e mais,Total,101
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,Produtor sem área,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas integradoras,Produtor sem área,Total,147
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,Total,Total,835
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,Total,Total,28302
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,52
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,85
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,145
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,215
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,404
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,610
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,575
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,648
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,2982
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,12
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,5251
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,33
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,6951
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,74
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,3255
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,66
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,2126
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,138
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,2005
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,105
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,1051
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,166
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,1036
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,159
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,652
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 10.000 ha e mais,Total,59
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,De 10.000 ha e mais,Total,183
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,Produtor sem área,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Empresas privadas de planejamento,Produtor sem área,Total,76
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),Total,Total,86
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),Total,Total,8662
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,45
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,20
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,163
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,380
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,797
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,622
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,479
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,425
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,1287
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,1582
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,29
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,1612
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,622
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,255
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,29
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,176
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,69
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,34
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,26
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),De 10.000 ha e mais,Total,5
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Organização não-governamental (ONG),Produtor sem área,Total,63
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,Total,Total,347
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,Total,Total,7680
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,50
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,1 a menos de 0,2 ha",Total,25
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,2 a menos de 0,5 ha",Total,93
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,"De 0,5 a menos de 1 ha",Total,126
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 1 a menos de 2 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 1 a menos de 2 ha,Total,220
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 2 a menos de 3 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 2 a menos de 3 ha,Total,268
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 3 a menos de 4 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 3 a menos de 4 ha,Total,293
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 4 a menos de 5 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 4 a menos de 5 ha,Total,221
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 5 a menos de 10 ha,Total,17
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 5 a menos de 10 ha,Total,963
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 10 a menos de 20 ha,Total,59
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 10 a menos de 20 ha,Total,1421
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 20 a menos de 50 ha,Total,86
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 20 a menos de 50 ha,Total,1753
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 50 a menos de 100 ha,Total,58
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 50 a menos de 100 ha,Total,765
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 100 a menos de 200 ha,Total,17
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 100 a menos de 200 ha,Total,450
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 200 a menos de 500 ha,Total,32
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 200 a menos de 500 ha,Total,404
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 500 a menos de 1.000 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 500 a menos de 1.000 ha,Total,173
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 1.000 a menos de 2.500 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 1.000 a menos de 2.500 ha,Total,143
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 2.500 a menos de 10.000 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 2.500 a menos de 10.000 ha,Total,121
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 10.000 ha e mais,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,De 10.000 ha e mais,Total,41
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,Produtor sem área,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Sistema S,Produtor sem área,Total,150
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,Total,Total,1087
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,Total,Total,52117
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"Mais de 0 a menos de 0,1 ha",Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"Mais de 0 a menos de 0,1 ha",Total,462
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,1 a menos de 0,2 ha",Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,1 a menos de 0,2 ha",Total,258
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,2 a menos de 0,5 ha",Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,2 a menos de 0,5 ha",Total,919
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,5 a menos de 1 ha",Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,"De 0,5 a menos de 1 ha",Total,1480
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 1 a menos de 2 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 1 a menos de 2 ha,Total,2820
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 2 a menos de 3 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 2 a menos de 3 ha,Total,2648
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 3 a menos de 4 ha,Total,11
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 3 a menos de 4 ha,Total,2172
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 4 a menos de 5 ha,Total,15
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 4 a menos de 5 ha,Total,2144
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 5 a menos de 10 ha,Total,28
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 5 a menos de 10 ha,Total,7293
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 10 a menos de 20 ha,Total,77
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 10 a menos de 20 ha,Total,9159
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 20 a menos de 50 ha,Total,144
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 20 a menos de 50 ha,Total,10301
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 50 a menos de 100 ha,Total,130
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 50 a menos de 100 ha,Total,4511
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 100 a menos de 200 ha,Total,110
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 100 a menos de 200 ha,Total,2895
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 200 a menos de 500 ha,Total,166
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 200 a menos de 500 ha,Total,2417
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 500 a menos de 1.000 ha,Total,100
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 500 a menos de 1.000 ha,Total,1074
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 1.000 a menos de 2.500 ha,Total,137
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 1.000 a menos de 2.500 ha,Total,769
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 2.500 a menos de 10.000 ha,Total,82
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 2.500 a menos de 10.000 ha,Total,387
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 10.000 ha e mais,Total,29
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,De 10.000 ha e mais,Total,89
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Outra,Produtor sem área,Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Outra,Produtor sem área,Total,319
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,Total,Total,96681
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,Total,Total,4047881
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,696
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,69878
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,1 a menos de 0,2 ha",Total,270
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,1 a menos de 0,2 ha",Total,51267
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,2 a menos de 0,5 ha",Total,540
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,2 a menos de 0,5 ha",Total,166032
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,5 a menos de 1 ha",Total,1007
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,"De 0,5 a menos de 1 ha",Total,285631
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 1 a menos de 2 ha,Total,2664
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 1 a menos de 2 ha,Total,430432
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 2 a menos de 3 ha,Total,2618
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 2 a menos de 3 ha,Total,298140
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 3 a menos de 4 ha,Total,1432
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 3 a menos de 4 ha,Total,224506
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 4 a menos de 5 ha,Total,1940
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 4 a menos de 5 ha,Total,182955
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 5 a menos de 10 ha,Total,5201
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 5 a menos de 10 ha,Total,515255
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 10 a menos de 20 ha,Total,9733
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 10 a menos de 20 ha,Total,534414
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 20 a menos de 50 ha,Total,25227
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 20 a menos de 50 ha,Total,630505
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 50 a menos de 100 ha,Total,20955
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 50 a menos de 100 ha,Total,292053
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 100 a menos de 200 ha,Total,10986
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 100 a menos de 200 ha,Total,154129
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 200 a menos de 500 ha,Total,6687
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 200 a menos de 500 ha,Total,90914
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 500 a menos de 1.000 ha,Total,2919
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 500 a menos de 1.000 ha,Total,28746
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 1.000 a menos de 2.500 ha,Total,2281
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 1.000 a menos de 2.500 ha,Total,14485
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 2.500 a menos de 10.000 ha,Total,1136
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 2.500 a menos de 10.000 ha,Total,4707
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 10.000 ha e mais,Total,174
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,De 10.000 ha e mais,Total,496
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,Produtor sem área,Total,215
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Total,Não recebe,Produtor sem área,Total,73336
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,37044
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,1175916
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"Mais de 0 a menos de 0,1 ha",Total,223
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"Mais de 0 a menos de 0,1 ha",Total,18230
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,1 a menos de 0,2 ha",Total,105
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,1 a menos de 0,2 ha",Total,13855
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,2 a menos de 0,5 ha",Total,201
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,2 a menos de 0,5 ha",Total,41974
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,5 a menos de 1 ha",Total,321
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,"De 0,5 a menos de 1 ha",Total,66252
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 1 a menos de 2 ha,Total,866
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 1 a menos de 2 ha,Total,97583
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 2 a menos de 3 ha,Total,911
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 2 a menos de 3 ha,Total,66330
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 3 a menos de 4 ha,Total,478
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 3 a menos de 4 ha,Total,46601
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 4 a menos de 5 ha,Total,592
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 4 a menos de 5 ha,Total,39455
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 5 a menos de 10 ha,Total,1458
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 5 a menos de 10 ha,Total,105283
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 10 a menos de 20 ha,Total,2585
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 10 a menos de 20 ha,Total,107449
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 20 a menos de 50 ha,Total,4939
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 20 a menos de 50 ha,Total,130750
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 50 a menos de 100 ha,Total,3477
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 50 a menos de 100 ha,Total,93449
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 100 a menos de 200 ha,Total,1788
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 100 a menos de 200 ha,Total,101454
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 200 a menos de 500 ha,Total,4505
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 200 a menos de 500 ha,Total,119132
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 500 a menos de 1.000 ha,Total,4979
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 500 a menos de 1.000 ha,Total,54453
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 1.000 a menos de 2.500 ha,Total,5177
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 1.000 a menos de 2.500 ha,Total,34209
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 2.500 a menos de 10.000 ha,Total,3475
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 2.500 a menos de 10.000 ha,Total,14380
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 10.000 ha e mais,Total,864
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,De 10.000 ha e mais,Total,2434
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Produtor sem área,Total,100
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Produtor sem área,Total,22643
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,Total,Total,11787
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,Total,Total,317125
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"Mais de 0 a menos de 0,1 ha",Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"Mais de 0 a menos de 0,1 ha",Total,1112
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,1 a menos de 0,2 ha",Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,1 a menos de 0,2 ha",Total,820
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,2 a menos de 0,5 ha",Total,20
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,2 a menos de 0,5 ha",Total,2129
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,5 a menos de 1 ha",Total,17
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,"De 0,5 a menos de 1 ha",Total,4514
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 1 a menos de 2 ha,Total,58
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 1 a menos de 2 ha,Total,9039
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 2 a menos de 3 ha,Total,72
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 2 a menos de 3 ha,Total,8088
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 3 a menos de 4 ha,Total,50
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 3 a menos de 4 ha,Total,6683
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 4 a menos de 5 ha,Total,65
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 4 a menos de 5 ha,Total,6690
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 5 a menos de 10 ha,Total,169
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 5 a menos de 10 ha,Total,20604
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 10 a menos de 20 ha,Total,345
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 10 a menos de 20 ha,Total,25626
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 20 a menos de 50 ha,Total,586
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 20 a menos de 50 ha,Total,36041
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 50 a menos de 100 ha,Total,482
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 50 a menos de 100 ha,Total,37604
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 100 a menos de 200 ha,Total,403
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 100 a menos de 200 ha,Total,47515
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 200 a menos de 500 ha,Total,1490
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 200 a menos de 500 ha,Total,51922
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 500 a menos de 1.000 ha,Total,2069
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 500 a menos de 1.000 ha,Total,26085
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 1.000 a menos de 2.500 ha,Total,2899
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 1.000 a menos de 2.500 ha,Total,19834
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 2.500 a menos de 10.000 ha,Total,2341
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 2.500 a menos de 10.000 ha,Total,9705
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 10.000 ha e mais,Total,692
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,De 10.000 ha e mais,Total,1952
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,Produtor sem área,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Recebe,Produtor sem área,Total,1162
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",Total,Total,1256
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",Total,Total,80910
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,639
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,475
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,1160
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,2820
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,23
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,5474
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,34
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,4151
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,23
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,3325
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,23
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,2932
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,70
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,8690
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,162
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,10047
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,270
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,11954
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,127
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,8641
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,69
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,8106
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,144
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,7291
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,112
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,2576
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,102
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,1336
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,45
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,526
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,21
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,93
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,674
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,Total,Total,8743
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,Total,Total,162706
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,284
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,188
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,509
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,11
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,780
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,1726
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,25
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,2078
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,20
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,1809
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,25
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,2119
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,67
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,7050
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,126
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,9529
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,229
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,15895
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,278
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,17668
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,256
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,25074
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,1072
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,32493
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,1570
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,19057
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,2335
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,16001
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,2062
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,8419
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 10.000 ha e mais,Total,631
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,De 10.000 ha e mais,Total,1781
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,Produtor sem área,Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Própria ou do próprio produtor,Produtor sem área,Total,246
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,Total,Total,519
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,Total,Total,69225
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,57
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,71
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,187
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,"De 0,5 a menos de 1 ha",Total,408
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 1 a menos de 2 ha,Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 1 a menos de 2 ha,Total,926
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 2 a menos de 3 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 2 a menos de 3 ha,Total,1019
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 3 a menos de 4 ha,Total,952
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 4 a menos de 5 ha,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 4 a menos de 5 ha,Total,1000
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 5 a menos de 10 ha,Total,16
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 5 a menos de 10 ha,Total,3187
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 10 a menos de 20 ha,Total,32
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 10 a menos de 20 ha,Total,4519
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 20 a menos de 50 ha,Total,54
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 20 a menos de 50 ha,Total,7211
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 50 a menos de 100 ha,Total,34
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 50 a menos de 100 ha,Total,12052
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 100 a menos de 200 ha,Total,34
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 100 a menos de 200 ha,Total,16142
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 200 a menos de 500 ha,Total,80
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 200 a menos de 500 ha,Total,13437
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 500 a menos de 1.000 ha,Total,95
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 500 a menos de 1.000 ha,Total,4791
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 1.000 a menos de 2.500 ha,Total,97
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 1.000 a menos de 2.500 ha,Total,2460
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 2.500 a menos de 10.000 ha,Total,53
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 2.500 a menos de 10.000 ha,Total,617
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 10.000 ha e mais,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,De 10.000 ha e mais,Total,71
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Cooperativas,Produtor sem área,Total,118
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,Total,Total,926
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,Total,Total,21778
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,46
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,30
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,115
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,190
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 1 a menos de 2 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 1 a menos de 2 ha,Total,454
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 2 a menos de 3 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 2 a menos de 3 ha,Total,566
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 3 a menos de 4 ha,Total,566
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 4 a menos de 5 ha,Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 4 a menos de 5 ha,Total,609
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 5 a menos de 10 ha,Total,11
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 5 a menos de 10 ha,Total,1865
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 10 a menos de 20 ha,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 10 a menos de 20 ha,Total,2147
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 20 a menos de 50 ha,Total,28
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 20 a menos de 50 ha,Total,2598
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 50 a menos de 100 ha,Total,29
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 50 a menos de 100 ha,Total,3220
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 100 a menos de 200 ha,Total,34
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 100 a menos de 200 ha,Total,3534
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 200 a menos de 500 ha,Total,129
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 200 a menos de 500 ha,Total,2873
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 500 a menos de 1.000 ha,Total,209
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 500 a menos de 1.000 ha,Total,1317
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,268
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,1037
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,151
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,470
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 10.000 ha e mais,Total,41
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,De 10.000 ha e mais,Total,101
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,Produtor sem área,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas integradoras,Produtor sem área,Total,40
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,Total,Total,591
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,Total,Total,9771
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,10
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,9
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,32
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,41
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,98
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,131
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,95
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,110
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,342
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,445
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,675
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,1161
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,10
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,1801
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,73
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,1871
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,105
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,1051
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,166
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,1036
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,159
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,652
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 10.000 ha e mais,Total,59
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,De 10.000 ha e mais,Total,183
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Empresas privadas de planejamento,Produtor sem área,Total,28
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),Total,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),Total,Total,1933
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,12
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,5
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,42
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,113
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,205
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,133
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,100
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,89
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,231
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,269
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,268
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,135
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,101
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,88
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,67
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,34
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,26
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),De 10.000 ha e mais,Total,5
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Organização não-governamental (ONG),Produtor sem área,Total,10
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,Total,Total,152
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,Total,Total,2446
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,15
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,1 a menos de 0,2 ha",Total,8
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,2 a menos de 0,5 ha",Total,30
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,"De 0,5 a menos de 1 ha",Total,43
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 1 a menos de 2 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 1 a menos de 2 ha,Total,49
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 2 a menos de 3 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 2 a menos de 3 ha,Total,58
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 3 a menos de 4 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 3 a menos de 4 ha,Total,67
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 4 a menos de 5 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 4 a menos de 5 ha,Total,37
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 5 a menos de 10 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 5 a menos de 10 ha,Total,170
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 10 a menos de 20 ha,Total,28
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 10 a menos de 20 ha,Total,250
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 20 a menos de 50 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 20 a menos de 50 ha,Total,300
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 50 a menos de 100 ha,Total,16
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 50 a menos de 100 ha,Total,257
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 100 a menos de 200 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 100 a menos de 200 ha,Total,283
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 200 a menos de 500 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 200 a menos de 500 ha,Total,363
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 500 a menos de 1.000 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 500 a menos de 1.000 ha,Total,173
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 1.000 a menos de 2.500 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 1.000 a menos de 2.500 ha,Total,143
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 2.500 a menos de 10.000 ha,Total,19
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 2.500 a menos de 10.000 ha,Total,121
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 10.000 ha e mais,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,De 10.000 ha e mais,Total,41
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,Produtor sem área,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Sistema S,Produtor sem área,Total,38
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,Total,Total,556
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,Total,Total,15211
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"Mais de 0 a menos de 0,1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"Mais de 0 a menos de 0,1 ha",Total,108
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,1 a menos de 0,2 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,1 a menos de 0,2 ha",Total,68
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,2 a menos de 0,5 ha",Total,188
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,"De 0,5 a menos de 1 ha",Total,360
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 1 a menos de 2 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 1 a menos de 2 ha,Total,612
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 2 a menos de 3 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 2 a menos de 3 ha,Total,521
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 3 a menos de 4 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 3 a menos de 4 ha,Total,394
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 4 a menos de 5 ha,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 4 a menos de 5 ha,Total,372
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 5 a menos de 10 ha,Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 5 a menos de 10 ha,Total,1199
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 10 a menos de 20 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 10 a menos de 20 ha,Total,1326
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 20 a menos de 50 ha,Total,22
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 20 a menos de 50 ha,Total,1814
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 50 a menos de 100 ha,Total,21
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 50 a menos de 100 ha,Total,1676
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 100 a menos de 200 ha,Total,22
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 100 a menos de 200 ha,Total,1989
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 200 a menos de 500 ha,Total,86
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 200 a menos de 500 ha,Total,2169
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 500 a menos de 1.000 ha,Total,100
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 500 a menos de 1.000 ha,Total,1072
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 1.000 a menos de 2.500 ha,Total,137
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 1.000 a menos de 2.500 ha,Total,769
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 2.500 a menos de 10.000 ha,Total,82
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 2.500 a menos de 10.000 ha,Total,387
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 10.000 ha e mais,Total,29
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,De 10.000 ha e mais,Total,89
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,Produtor sem área,Total,5
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Outra,Produtor sem área,Total,98
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,Total,Total,25257
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,Total,Total,858791
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,216
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,17118
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,1 a menos de 0,2 ha",Total,97
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,1 a menos de 0,2 ha",Total,13035
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,2 a menos de 0,5 ha",Total,181
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,2 a menos de 0,5 ha",Total,39845
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,5 a menos de 1 ha",Total,304
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,"De 0,5 a menos de 1 ha",Total,61738
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 1 a menos de 2 ha,Total,808
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 1 a menos de 2 ha,Total,88544
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 2 a menos de 3 ha,Total,839
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 2 a menos de 3 ha,Total,58242
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 3 a menos de 4 ha,Total,428
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 3 a menos de 4 ha,Total,39918
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 4 a menos de 5 ha,Total,527
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 4 a menos de 5 ha,Total,32765
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 5 a menos de 10 ha,Total,1289
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 5 a menos de 10 ha,Total,84679
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 10 a menos de 20 ha,Total,2240
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 10 a menos de 20 ha,Total,81823
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 20 a menos de 50 ha,Total,4353
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 20 a menos de 50 ha,Total,94709
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 50 a menos de 100 ha,Total,2995
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 50 a menos de 100 ha,Total,55845
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 100 a menos de 200 ha,Total,1385
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 100 a menos de 200 ha,Total,53939
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 200 a menos de 500 ha,Total,3015
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 200 a menos de 500 ha,Total,67210
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 500 a menos de 1.000 ha,Total,2910
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 500 a menos de 1.000 ha,Total,28368
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 1.000 a menos de 2.500 ha,Total,2278
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 1.000 a menos de 2.500 ha,Total,14375
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 2.500 a menos de 10.000 ha,Total,1134
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 2.500 a menos de 10.000 ha,Total,4675
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 10.000 ha e mais,Total,172
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,De 10.000 ha e mais,Total,482
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,Produtor sem área,Total,86
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Não recebe,Produtor sem área,Total,21481
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,81635
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,3897408
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"Mais de 0 a menos de 0,1 ha",Total,496
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"Mais de 0 a menos de 0,1 ha",Total,56149
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,1 a menos de 0,2 ha",Total,181
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,1 a menos de 0,2 ha",Total,40583
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,2 a menos de 0,5 ha",Total,379
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,2 a menos de 0,5 ha",Total,132325
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,5 a menos de 1 ha",Total,736
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,"De 0,5 a menos de 1 ha",Total,237064
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 1 a menos de 2 ha,Total,1965
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 1 a menos de 2 ha,Total,370705
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 2 a menos de 3 ha,Total,1961
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 2 a menos de 3 ha,Total,270663
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 3 a menos de 4 ha,Total,1115
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 3 a menos de 4 ha,Total,214344
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 4 a menos de 5 ha,Total,1581
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 4 a menos de 5 ha,Total,180854
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 5 a menos de 10 ha,Total,4358
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 5 a menos de 10 ha,Total,545431
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 10 a menos de 20 ha,Total,8436
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 10 a menos de 20 ha,Total,623213
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 20 a menos de 50 ha,Total,23760
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 20 a menos de 50 ha,Total,725115
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 50 a menos de 100 ha,Total,20404
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 50 a menos de 100 ha,Total,300708
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 100 a menos de 200 ha,Total,11264
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 100 a menos de 200 ha,Total,117304
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 200 a menos de 500 ha,Total,4831
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 200 a menos de 500 ha,Total,27951
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 500 a menos de 1.000 ha,Total,13
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 500 a menos de 1.000 ha,Total,425
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 1.000 a menos de 2.500 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 1.000 a menos de 2.500 ha,Total,129
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 2.500 a menos de 10.000 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 2.500 a menos de 10.000 ha,Total,35
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 10.000 ha e mais,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,De 10.000 ha e mais,Total,16
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Produtor sem área,Total,146
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Produtor sem área,Total,54394
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,Total,Total,10211
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,Total,Total,708318
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"Mais de 0 a menos de 0,1 ha",Total,16
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"Mais de 0 a menos de 0,1 ha",Total,3389
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,1 a menos de 0,2 ha",Total,8
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,1 a menos de 0,2 ha",Total,2351
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,2 a menos de 0,5 ha",Total,20
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,2 a menos de 0,5 ha",Total,6138
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,5 a menos de 1 ha",Total,33
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,"De 0,5 a menos de 1 ha",Total,13171
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 1 a menos de 2 ha,Total,109
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 1 a menos de 2 ha,Total,28817
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 2 a menos de 3 ha,Total,182
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 2 a menos de 3 ha,Total,30765
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 3 a menos de 4 ha,Total,111
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 3 a menos de 4 ha,Total,29756
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 4 a menos de 5 ha,Total,168
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 4 a menos de 5 ha,Total,30664
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 5 a menos de 10 ha,Total,446
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 5 a menos de 10 ha,Total,114855
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 10 a menos de 20 ha,Total,943
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 10 a menos de 20 ha,Total,170622
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 20 a menos de 50 ha,Total,2886
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 20 a menos de 50 ha,Total,189319
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 50 a menos de 100 ha,Total,2444
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 50 a menos de 100 ha,Total,64500
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 100 a menos de 200 ha,Total,1663
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 100 a menos de 200 ha,Total,17114
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 200 a menos de 500 ha,Total,1159
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 200 a menos de 500 ha,Total,4247
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 500 a menos de 1.000 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 500 a menos de 1.000 ha,Total,47
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 1.000 a menos de 2.500 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 1.000 a menos de 2.500 ha,Total,19
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 2.500 a menos de 10.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 2.500 a menos de 10.000 ha,Total,3
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,De 10.000 ha e mais,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,Produtor sem área,Total,17
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Recebe,Produtor sem área,Total,2539
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",Total,Total,3711
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",Total,Total,307167
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","Mais de 0 a menos de 0,1 ha",Total,2110
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,1 a menos de 0,2 ha",Total,1186
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,2 a menos de 0,5 ha",Total,3063
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)","De 0,5 a menos de 1 ha",Total,8174
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,63
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 1 a menos de 2 ha,Total,17573
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,99
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 2 a menos de 3 ha,Total,15569
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,58
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 3 a menos de 4 ha,Total,14337
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,87
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 4 a menos de 5 ha,Total,13354
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,226
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 5 a menos de 10 ha,Total,49393
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,496
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 10 a menos de 20 ha,Total,71604
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,1365
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 20 a menos de 50 ha,Total,75755
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,754
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 50 a menos de 100 ha,Total,24290
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,348
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 100 a menos de 200 ha,Total,7514
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,169
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 200 a menos de 500 ha,Total,1711
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 500 a menos de 1.000 ha,Total,31
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 1.000 a menos de 2.500 ha,Total,5
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 2.500 a menos de 10.000 ha,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,12
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,"Governo (federal, estadual ou municipal)",Produtor sem área,Total,1496
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,Total,Total,3849
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,Total,Total,153688
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"Mais de 0 a menos de 0,1 ha",Total,703
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,1 a menos de 0,2 ha",Total,637
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,2 a menos de 0,5 ha",Total,1391
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,13
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,"De 0,5 a menos de 1 ha",Total,1966
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,24
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 1 a menos de 2 ha,Total,3723
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,36
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 2 a menos de 3 ha,Total,4962
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,33
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 3 a menos de 4 ha,Total,4870
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,39
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 4 a menos de 5 ha,Total,5658
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,115
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 5 a menos de 10 ha,Total,21353
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,232
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 10 a menos de 20 ha,Total,33578
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,769
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 20 a menos de 50 ha,Total,45021
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,1044
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 50 a menos de 100 ha,Total,20821
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,808
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 100 a menos de 200 ha,Total,6747
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,711
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 200 a menos de 500 ha,Total,1918
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 500 a menos de 1.000 ha,Total,12
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 1.000 a menos de 2.500 ha,Total,14
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 2.500 a menos de 10.000 ha,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,De 10.000 ha e mais,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,Produtor sem área,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Própria ou do próprio produtor,Produtor sem área,Total,310
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,Total,Total,1564
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,Total,Total,182295
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"Mais de 0 a menos de 0,1 ha",Total,413
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,1 a menos de 0,2 ha",Total,218
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,2 a menos de 0,5 ha",Total,755
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,"De 0,5 a menos de 1 ha",Total,1502
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 1 a menos de 2 ha,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 1 a menos de 2 ha,Total,3240
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 2 a menos de 3 ha,Total,17
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 2 a menos de 3 ha,Total,4664
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 3 a menos de 4 ha,Total,10
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 3 a menos de 4 ha,Total,5003
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 4 a menos de 5 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 4 a menos de 5 ha,Total,6061
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 5 a menos de 10 ha,Total,40
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 5 a menos de 10 ha,Total,26241
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 10 a menos de 20 ha,Total,136
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 10 a menos de 20 ha,Total,49765
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 20 a menos de 50 ha,Total,578
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 20 a menos de 50 ha,Total,61962
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 50 a menos de 100 ha,Total,422
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 50 a menos de 100 ha,Total,19678
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 100 a menos de 200 ha,Total,241
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 100 a menos de 200 ha,Total,2108
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 200 a menos de 500 ha,Total,96
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 200 a menos de 500 ha,Total,262
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 500 a menos de 1.000 ha,Total,3
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Cooperativas,Produtor sem área,Total,420
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,Total,Total,828
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,Total,Total,113172
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"Mais de 0 a menos de 0,1 ha",Total,123
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,1 a menos de 0,2 ha",Total,198
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,2 a menos de 0,5 ha",Total,424
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,"De 0,5 a menos de 1 ha",Total,727
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 1 a menos de 2 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 1 a menos de 2 ha,Total,2515
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 2 a menos de 3 ha,Total,15
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 2 a menos de 3 ha,Total,4556
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 3 a menos de 4 ha,Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 3 a menos de 4 ha,Total,5216
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 4 a menos de 5 ha,Total,16
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 4 a menos de 5 ha,Total,5674
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 5 a menos de 10 ha,Total,47
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 5 a menos de 10 ha,Total,22655
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 10 a menos de 20 ha,Total,47
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 10 a menos de 20 ha,Total,33283
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 20 a menos de 50 ha,Total,137
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 20 a menos de 50 ha,Total,30682
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 50 a menos de 100 ha,Total,185
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 50 a menos de 100 ha,Total,6048
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 100 a menos de 200 ha,Total,259
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 100 a menos de 200 ha,Total,784
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 200 a menos de 500 ha,Total,110
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 200 a menos de 500 ha,Total,180
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 500 a menos de 1.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas integradoras,Produtor sem área,Total,107
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,Total,Total,244
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,Total,Total,18531
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"Mais de 0 a menos de 0,1 ha",Total,42
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,1 a menos de 0,2 ha",Total,76
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,2 a menos de 0,5 ha",Total,113
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,"De 0,5 a menos de 1 ha",Total,174
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 1 a menos de 2 ha,Total,306
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 2 a menos de 3 ha,Total,479
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 3 a menos de 4 ha,Total,480
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,6
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 4 a menos de 5 ha,Total,538
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 5 a menos de 10 ha,Total,2640
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 10 a menos de 20 ha,Total,4806
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,30
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 20 a menos de 50 ha,Total,6276
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,68
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 50 a menos de 100 ha,Total,2094
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,56
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 100 a menos de 200 ha,Total,325
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,65
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 200 a menos de 500 ha,Total,134
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 500 a menos de 1.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,Produtor sem área,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Empresas privadas de planejamento,Produtor sem área,Total,48
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),Total,Total,68
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),Total,Total,6729
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"Mais de 0 a menos de 0,1 ha",Total,33
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,1 a menos de 0,2 ha",Total,15
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,2 a menos de 0,5 ha",Total,121
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),"De 0,5 a menos de 1 ha",Total,267
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 1 a menos de 2 ha,Total,592
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 2 a menos de 3 ha,Total,489
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 3 a menos de 4 ha,Total,379
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 4 a menos de 5 ha,Total,336
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 5 a menos de 10 ha,Total,1056
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 10 a menos de 20 ha,Total,1313
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,25
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 20 a menos de 50 ha,Total,1344
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 50 a menos de 100 ha,Total,487
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 100 a menos de 200 ha,Total,154
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,24
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 200 a menos de 500 ha,Total,88
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 500 a menos de 1.000 ha,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),Produtor sem área,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Organização não-governamental (ONG),Produtor sem área,Total,53
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,Total,Total,195
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,Total,Total,5234
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"Mais de 0 a menos de 0,1 ha",Total,35
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,1 a menos de 0,2 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,1 a menos de 0,2 ha",Total,17
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,2 a menos de 0,5 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,2 a menos de 0,5 ha",Total,63
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,5 a menos de 1 ha",Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,"De 0,5 a menos de 1 ha",Total,83
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 1 a menos de 2 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 1 a menos de 2 ha,Total,171
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 2 a menos de 3 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 2 a menos de 3 ha,Total,210
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 3 a menos de 4 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 3 a menos de 4 ha,Total,226
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 4 a menos de 5 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 4 a menos de 5 ha,Total,184
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 5 a menos de 10 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 5 a menos de 10 ha,Total,793
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 10 a menos de 20 ha,Total,31
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 10 a menos de 20 ha,Total,1171
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 20 a menos de 50 ha,Total,67
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 20 a menos de 50 ha,Total,1453
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 50 a menos de 100 ha,Total,42
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 50 a menos de 100 ha,Total,508
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 100 a menos de 200 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 100 a menos de 200 ha,Total,167
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 200 a menos de 500 ha,Total,18
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 200 a menos de 500 ha,Total,41
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 500 a menos de 1.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,Produtor sem área,Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Sistema S,Produtor sem área,Total,112
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,Total,Total,531
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,Total,Total,36906
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"Mais de 0 a menos de 0,1 ha",Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"Mais de 0 a menos de 0,1 ha",Total,354
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,1 a menos de 0,2 ha",Total,1
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,1 a menos de 0,2 ha",Total,190
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,2 a menos de 0,5 ha",Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,2 a menos de 0,5 ha",Total,731
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,5 a menos de 1 ha",Total,4
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,"De 0,5 a menos de 1 ha",Total,1120
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 1 a menos de 2 ha,Total,10
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 1 a menos de 2 ha,Total,2208
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 2 a menos de 3 ha,Total,14
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 2 a menos de 3 ha,Total,2127
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 3 a menos de 4 ha,Total,7
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 3 a menos de 4 ha,Total,1778
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 4 a menos de 5 ha,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 4 a menos de 5 ha,Total,1772
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 5 a menos de 10 ha,Total,20
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 5 a menos de 10 ha,Total,6094
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 10 a menos de 20 ha,Total,59
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 10 a menos de 20 ha,Total,7833
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 20 a menos de 50 ha,Total,122
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 20 a menos de 50 ha,Total,8487
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 50 a menos de 100 ha,Total,109
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 50 a menos de 100 ha,Total,2835
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 100 a menos de 200 ha,Total,88
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 100 a menos de 200 ha,Total,906
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 200 a menos de 500 ha,Total,80
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 200 a menos de 500 ha,Total,248
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 500 a menos de 1.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 500 a menos de 1.000 ha,Total,2
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 1.000 a menos de 2.500 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 2.500 a menos de 10.000 ha,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 10.000 ha e mais,Total,-
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,De 10.000 ha e mais,Total,-
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,Produtor sem área,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Outra,Produtor sem área,Total,221
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,Total,Total,71424
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,Total,Total,3189090
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,480
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"Mais de 0 a menos de 0,1 ha",Total,52760
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,1 a menos de 0,2 ha",Total,173
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,1 a menos de 0,2 ha",Total,38232
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,2 a menos de 0,5 ha",Total,359
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,2 a menos de 0,5 ha",Total,126187
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,5 a menos de 1 ha",Total,703
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,"De 0,5 a menos de 1 ha",Total,223893
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 1 a menos de 2 ha,Total,1856
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 1 a menos de 2 ha,Total,341888
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 2 a menos de 3 ha,Total,1779
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 2 a menos de 3 ha,Total,239898
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 3 a menos de 4 ha,Total,1004
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 3 a menos de 4 ha,Total,184588
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 4 a menos de 5 ha,Total,1413
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 4 a menos de 5 ha,Total,150190
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 5 a menos de 10 ha,Total,3912
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 5 a menos de 10 ha,Total,430576
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 10 a menos de 20 ha,Total,7493
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 10 a menos de 20 ha,Total,452591
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 20 a menos de 50 ha,Total,20874
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 20 a menos de 50 ha,Total,535796
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 50 a menos de 100 ha,Total,17960
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 50 a menos de 100 ha,Total,236208
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 100 a menos de 200 ha,Total,9601
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 100 a menos de 200 ha,Total,100190
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 200 a menos de 500 ha,Total,3672
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 200 a menos de 500 ha,Total,23704
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 500 a menos de 1.000 ha,Total,9
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 500 a menos de 1.000 ha,Total,378
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 1.000 a menos de 2.500 ha,Total,3
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 1.000 a menos de 2.500 ha,Total,110
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 2.500 a menos de 10.000 ha,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 2.500 a menos de 10.000 ha,Total,32
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 10.000 ha e mais,Total,2
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,De 10.000 ha e mais,Total,14
+6780,2017,51,Mato Grosso,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,Produtor sem área,Total,129
+6780,2017,1,Brasil,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Não recebe,Produtor sem área,Total,51855

@@ -24,6 +24,7 @@ Formato longo: uma linha por combinação de categorias, com colunas `tabela, pe
 | censo2017_financiados_por_finalidade_area | 6896 | × finalidade (custeio, investimento...) × área |
 | censo2017_municipios_mt_estab / _financiados | 6754 / 6895 | Os 141 municípios de MT × AF |
 | censo2017_valor_producao_por_tipo | 6897 | Valor da produção × tipo de produção × AF |
+| censo2017_orientacao_tecnica_por_area / _municipios_mt_ | 6780 | Orientação técnica recebida × origem (governo, cooperativa...) × AF × área; municípios de MT |
 | censo2006_motivo_nao_financiamento_* | 828, 1119 | **Motivo da não obtenção** × área, atividade, condição, AF (2006) |
 | pam_lavouras_mt | 5457 | Área, quantidade e valor por lavoura, MT, 2020–2024 |
 | ppm_rebanhos_mt | 3939 | Efetivo de rebanhos, MT, 2020–2024 |

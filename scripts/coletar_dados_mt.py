@@ -54,6 +54,13 @@ CONSULTAS_IBGE = {
     "censo2017_valor_producao_por_tipo": (
         6897, "2017", "40|1999", MT_BR,
         f"{TIPOLOGIA_AF}|12547[all]|218[46502]|12517[113601]"),
+    # Censo Agro 2017 — orientação técnica (ATER) por origem
+    "censo2017_orientacao_tecnica_por_area": (
+        6780, "2017", "183", MT_BR,
+        f"{TIPOLOGIA_AF}|12567[all]|220[all]|12517[113601]"),
+    "censo2017_municipios_mt_orientacao_tecnica": (
+        6780, "2017", "183", "N6[in N3[51]]",
+        f"{TIPOLOGIA_AF}|12567[41151,113111,112647,112649]|220[110085]|12517[113601]"),
     # Censo Agro 2006 — único censo com MOTIVO da não obtenção publicado
     "censo2006_motivo_nao_financiamento_area_atividade": (
         828, "2006", "1989", MT_BR,

@@ -192,6 +192,29 @@
 | Marcelândia - MT | 498 | 135 | 27,1% | 910 |
 
 
+## 7b. Orientação técnica recebida — AF (2017)
+
+| Local | Estab. AF | Recebe (qualquer) | Do governo | De cooperativa | De integradora | Própria |
+|---|---|---|---|---|---|---|
+| Mato Grosso | 81.635 | 12,5% | 4,5% | 1,9% | 1,0% | 4,7% |
+| Brasil | 3.897.408 | 18,2% | 7,9% | 4,7% | 2,9% | 3,9% |
+
+
+### Municípios de MT: ATER x acesso ao crédito (AF)
+
+Correlação de Pearson entre % de AF com orientação técnica e % de AF com financiamento, 127 municípios com 100 ou mais estab. AF:
+
+| Origem da orientação | r |
+|---|---|
+| Recebe | 0,34 |
+| Governo (federal, estadual ou municipal) | 0,22 |
+| Cooperativas | 0,26 |
+
+- 25% com menos ATER: ATER média 3,7%, acesso ao crédito médio 12,6%
+
+- 25% com mais ATER: ATER média 36,8%, acesso ao crédito médio 21,1%
+
+
 ## 8. Produção em MT — principais lavouras (PAM) e rebanhos (PPM)
 
 PAM 2024 (valor em R$ milhões):

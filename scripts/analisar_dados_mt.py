@@ -220,6 +220,49 @@ def main():
             nt = num(filtra(me, variavel=EST, local_id=r["local_id"], **{T: "Total"})[0]["valor"])
             w.writerow([r["local"], int(n), int(f), round(f / n, 4) if n else "", int(nt)])
 
+    # 7b. Orientação técnica (ATER) x acesso
+    ORI = "Origem da orientação técnica recebida"
+    ot = ler("censo2017_orientacao_tecnica_por_area")
+    p("\n## 7b. Orientação técnica recebida — AF (2017)\n")
+    lin = []
+    for loc in ["Mato Grosso", "Brasil"]:
+        b = {T: "Agricultura familiar - sim", A: "Total", "local": loc}
+        tot = num(filtra(ot, **b, **{ORI: "Total"})[0]["valor"])
+        row = [loc, fmt(tot)]
+        for o in ["Recebe", "Governo (federal, estadual ou municipal)", "Cooperativas", "Empresas integradoras", "Própria ou do próprio produtor"]:
+            row.append(pct(num(filtra(ot, **b, **{ORI: o})[0]["valor"]), tot))
+        lin.append(row)
+    p(tabela(["Local", "Estab. AF", "Recebe (qualquer)", "Do governo", "De cooperativa", "De integradora", "Própria"], lin))
+
+    p("\n### Municípios de MT: ATER x acesso ao crédito (AF)\n")
+    mo_ = ler("censo2017_municipios_mt_orientacao_tecnica")
+    pts = []
+    for r in filtra(me, variavel=EST, **{T: "Agricultura familiar - sim"}):
+        n = num(r["valor"])
+        if n < 100:
+            continue
+        f = num(filtra(mf, local_id=r["local_id"], **{T: "Agricultura familiar - sim"})[0]["valor"])
+        g = {o: num(filtra(mo_, local_id=r["local_id"], **{T: "Agricultura familiar - sim", ORI: o})[0]["valor"]) / n
+             for o in ["Recebe", "Governo (federal, estadual ou municipal)", "Cooperativas"]}
+        pts.append((r["local"], f / n, g))
+
+    def corr(xs, ys):
+        mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+        sxy = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
+        sx = sum((x - mx) ** 2 for x in xs) ** .5
+        sy = sum((y - my) ** 2 for y in ys) ** .5
+        return sxy / (sx * sy)
+    ys = [y for _, y, _ in pts]
+    lin = [[o, f"{corr([g[o] for _, _, g in pts], ys):.2f}".replace(".", ",")]
+           for o in ["Recebe", "Governo (federal, estadual ou municipal)", "Cooperativas"]]
+    p(f"Correlação de Pearson entre % de AF com orientação técnica e % de AF com financiamento, {len(pts)} municípios com 100 ou mais estab. AF:\n")
+    p(tabela(["Origem da orientação", "r"], lin))
+    qs = sorted(pts, key=lambda t: t[2]["Recebe"])
+    k = len(qs) // 4
+    for nome_q, grupo in [("25% com menos ATER", qs[:k]), ("25% com mais ATER", qs[-k:])]:
+        p(f"- {nome_q}: ATER média {pct(sum(g['Recebe'] for _, _, g in grupo), len(grupo))}, "
+          f"acesso ao crédito médio {pct(sum(y for _, y, _ in grupo), len(grupo))}\n")
+
     # 8. Produção: PAM e PPM
     p("\n## 8. Produção em MT — principais lavouras (PAM) e rebanhos (PPM)\n")
     pam = ler("pam_lavouras_mt")
