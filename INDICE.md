@@ -211,6 +211,8 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Pronaf por UF e cobertura CAF](pesquisa/dados/bcb/sicor_ufs_pronaf_anual.csv) — séries por UF e cobertura CAF/DAP em pesquisa/dados/mda/, via scripts/comparar_ufs_pronaf.py (fahgundin)
 - [Iniciativas por município de MT](pesquisa/dados/iniciativas/README.md) — CAF fev/25 e out/26, PNAE 2021–22 e regiões IBGE; cruzado em tratados/iniciativas_x_exclusao_municipios_mt.csv (fahgundin)
 - [Outro motivo por recorte (Censo 2006)](pesquisa/dados/censo-agro-2006-outro-motivo-README.md) — CSV via scripts/censo-agro-2006-outro-motivo.py (cuasare)
+- [Matriz de regulamentação estadual (27 UFs)](pesquisa/dados/regulamentacao/README.md) — 13 instrumentos codificados por UF; cruzada em tratados/regulamentacao_x_indicadores_ufs.csv via scripts/cruzar_regulamentacao_ufs.py (fahgundin)
+- [Censo Agro por UF: crédito, ATER e motivos da AF](pesquisa/dados/README.md) — censo2017_ufs_af_credito_ater.csv e censo2006_ufs_af_motivos.csv, via scripts/coletar_censo_ufs.py (fahgundin)
 
 ## Análises
 
@@ -253,6 +255,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Minas Gerais](pesquisa/analises/regulamentacao-estadual-mg.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Espírito Santo](pesquisa/analises/regulamentacao-estadual-es.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Rio de Janeiro](pesquisa/analises/regulamentacao-estadual-rj.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [**Regulamentação estadual das 27 UFs × crédito**](pesquisa/analises/regulamentacao-estadual-27-ufs.md) — síntese: nenhum fundo de aval operando, subvenção só atende quem já contrata, ATER pesa mais que o nº de normas, MT com normas e pior queda (fahgundin)
 
 ## Entrevistas
 

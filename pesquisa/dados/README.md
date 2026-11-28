@@ -31,6 +31,14 @@ Formato longo: uma linha por combinação de categorias, com colunas `tabela, pe
 
 Tipologia: `Total`, `Agricultura familiar - sim`, `Agricultura familiar - não` (Lei 11.326).
 
+### Por UF (scripts/coletar_censo_ufs.py, API apisidra, extraído em 2026-11-28)
+
+| arquivo | origem | conteúdo |
+|---|---|---|
+| ibge/censo2017_ufs_af_credito_ater.csv | SIDRA 6754, 6895, 6780 (tipologia 46304, agricultura familiar) | Estabelecimentos da AF, quantos obtiveram financiamento e quantos recebem orientação técnica (total e do governo), com %, por UF |
+| ibge/censo2006_ufs_af_motivos.csv | SIDRA 1119 (só agricultura familiar) | Estabelecimentos da AF que não obtiveram financiamento, por motivo e UF |
+| tratados/regulamentacao_x_indicadores_ufs.csv | scripts/cruzar_regulamentacao_ufs.py | Matriz de regulamentação estadual (regulamentacao/) com os indicadores acima, o SICOR 2021/2025 e a cobertura do CAF |
+
 ## bcb/ — SICOR (Matriz de Dados do Crédito Rural, API Olinda)
 
 | Arquivo | Endpoint | Conteúdo |
