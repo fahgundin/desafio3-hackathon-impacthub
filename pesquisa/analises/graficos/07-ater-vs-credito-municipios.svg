@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" role="img" style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+<title>Onde há mais assistência técnica, há mais crédito</title>
+<desc>Fonte: IBGE, Censo Agropecuário 2017 (SIDRA 6780, 6754 e 6895) [2017-ibge-censo-agropecuario]</desc>
+<rect width="820" height="520" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Onde há mais assistência técnica, há mais crédito</text>
+<text x="24.0" y="56.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Municípios de MT (n = 127, com 100+ estab. familiares), 2017. Correlação r = 0,34 — não prova causa</text>
+<text x="24.0" y="504.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Fonte: IBGE, Censo Agropecuário 2017 (SIDRA 6780, 6754 e 6895) [2017-ibge-censo-agropecuario]</text>
+<line x1="70.0" y1="90.0" x2="70.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<line x1="160.0" y1="90.0" x2="160.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="160.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="250.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">20%</text>
+<line x1="340.0" y1="90.0" x2="340.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="340.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">30%</text>
+<line x1="430.0" y1="90.0" x2="430.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="430.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">40%</text>
+<line x1="520.0" y1="90.0" x2="520.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="520.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">50%</text>
+<line x1="610.0" y1="90.0" x2="610.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="610.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">60%</text>
+<line x1="700.0" y1="90.0" x2="700.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="700.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">70%</text>
+<line x1="790.0" y1="90.0" x2="790.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="790.0" y="456.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">80%</text>
+<line x1="70.0" y1="440.0" x2="790.0" y2="440.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62.0" y="444.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="70.0" y1="362.2" x2="790.0" y2="362.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62.0" y="366.2" font-size="11" fill="#666666" text-anchor="end" font-weight="400">10%</text>
+<line x1="70.0" y1="284.4" x2="790.0" y2="284.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62.0" y="288.4" font-size="11" fill="#666666" text-anchor="end" font-weight="400">20%</text>
+<line x1="70.0" y1="206.7" x2="790.0" y2="206.7" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62.0" y="210.7" font-size="11" fill="#666666" text-anchor="end" font-weight="400">30%</text>
+<line x1="70.0" y1="128.9" x2="790.0" y2="128.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62.0" y="132.9" font-size="11" fill="#666666" text-anchor="end" font-weight="400">40%</text>
+<text x="430.0" y="476.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">% de estab. familiares com orientação técnica</text>
+<text transform="translate(18,265.0) rotate(-90)" font-size="12" fill="#191919" text-anchor="middle">% de estab. familiares com financiamento</text>
+<circle cx="195.5" cy="396.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Acorizal: ATER 13,9%, crédito 5,6% (337 estab. AF)</title></circle>
+<circle cx="186.8" cy="282.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Água Boa: ATER 13,0%, crédito 20,3% (601 estab. AF)</title></circle>
+<circle cx="215.0" cy="293.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Alta Floresta: ATER 16,1%, crédito 18,8% (1.198 estab. AF)</title></circle>
+<circle cx="168.2" cy="379.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Alto Araguaia: ATER 10,9%, crédito 7,7% (284 estab. AF)</title></circle>
+<circle cx="173.3" cy="338.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Alto Boa Vista: ATER 11,5%, crédito 13,1% (183 estab. AF)</title></circle>
+<circle cx="95.5" cy="418.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Alto Garças: ATER 2,8%, crédito 2,8% (106 estab. AF)</title></circle>
+<circle cx="154.8" cy="379.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Alto Paraguai: ATER 9,4%, crédito 7,8% (446 estab. AF)</title></circle>
+<circle cx="154.4" cy="303.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Apiacás: ATER 9,4%, crédito 17,6% (437 estab. AF)</title></circle>
+<circle cx="362.9" cy="236.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Araputanga: ATER 32,5%, crédito 26,2% (507 estab. AF)</title></circle>
+<circle cx="249.1" cy="322.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Arenápolis: ATER 19,9%, crédito 15,2% (211 estab. AF)</title></circle>
+<circle cx="118.9" cy="354.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Aripuanã: ATER 5,4%, crédito 11,0% (1.527 estab. AF)</title></circle>
+<circle cx="155.9" cy="411.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Barão de Melgaço: ATER 9,5%, crédito 3,7% (629 estab. AF)</title></circle>
+<circle cx="121.2" cy="370.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Barra do Bugres: ATER 5,7%, crédito 8,9% (369 estab. AF)</title></circle>
+<circle cx="135.6" cy="383.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Barra do Garças: ATER 7,3%, crédito 7,3% (439 estab. AF)</title></circle>
+<circle cx="82.4" cy="307.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Bom Jesus do Araguaia: ATER 1,4%, crédito 17,0% (724 estab. AF)</title></circle>
+<circle cx="122.2" cy="151.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Brasnorte: ATER 5,8%, crédito 37,1% (707 estab. AF)</title></circle>
+<circle cx="157.5" cy="278.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Cáceres: ATER 9,7%, crédito 20,7% (2.603 estab. AF)</title></circle>
+<circle cx="155.4" cy="336.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Campinápolis: ATER 9,5%, crédito 13,3% (622 estab. AF)</title></circle>
+<circle cx="229.1" cy="387.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Campo Verde: ATER 17,7%, crédito 6,7% (894 estab. AF)</title></circle>
+<circle cx="96.5" cy="375.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Canabrava do Norte: ATER 2,9%, crédito 8,3% (578 estab. AF)</title></circle>
+<circle cx="357.7" cy="255.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Canarana: ATER 32,0%, crédito 23,8% (122 estab. AF)</title></circle>
+<circle cx="195.2" cy="272.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Carlinda: ATER 13,9%, crédito 21,5% (1.100 estab. AF)</title></circle>
+<circle cx="121.5" cy="362.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Castanheira: ATER 5,7%, crédito 9,9% (1.240 estab. AF)</title></circle>
+<circle cx="163.0" cy="403.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Chapada dos Guimarães: ATER 10,3%, crédito 4,7% (803 estab. AF)</title></circle>
+<circle cx="349.5" cy="299.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Cláudia: ATER 31,1%, crédito 18,1% (409 estab. AF)</title></circle>
+<circle cx="139.2" cy="356.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Cocalinho: ATER 7,7%, crédito 10,8% (195 estab. AF)</title></circle>
+<circle cx="154.7" cy="223.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Colíder: ATER 9,4%, crédito 27,9% (1.382 estab. AF)</title></circle>
+<circle cx="82.4" cy="275.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Colniza: ATER 1,4%, crédito 21,1% (2.759 estab. AF)</title></circle>
+<circle cx="200.9" cy="339.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Comodoro: ATER 14,5%, crédito 13,0% (825 estab. AF)</title></circle>
+<circle cx="107.6" cy="301.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Confresa: ATER 4,2%, crédito 17,8% (1.939 estab. AF)</title></circle>
+<circle cx="475.0" cy="274.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Conquista D&#x27;Oeste: ATER 45,0%, crédito 21,2% (160 estab. AF)</title></circle>
+<circle cx="83.9" cy="342.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Cotriguaçu: ATER 1,5%, crédito 12,5% (1.554 estab. AF)</title></circle>
+<circle cx="195.4" cy="390.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Cuiabá: ATER 13,9%, crédito 6,4% (811 estab. AF)</title></circle>
+<circle cx="95.2" cy="418.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Curvelândia: ATER 2,8%, crédito 2,8% (393 estab. AF)</title></circle>
+<circle cx="76.3" cy="438.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Denise: ATER 0,7%, crédito 0,2% (426 estab. AF)</title></circle>
+<circle cx="281.3" cy="299.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Diamantino: ATER 23,5%, crédito 18,1% (524 estab. AF)</title></circle>
+<circle cx="333.4" cy="328.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Dom Aquino: ATER 29,3%, crédito 14,3% (328 estab. AF)</title></circle>
+<circle cx="240.7" cy="346.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Feliz Natal: ATER 19,0%, crédito 12,1% (174 estab. AF)</title></circle>
+<circle cx="419.1" cy="123.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Figueirópolis D&#x27;Oeste: ATER 38,8%, crédito 40,6% (593 estab. AF)</title></circle>
+<circle cx="293.1" cy="298.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Gaúcha do Norte: ATER 24,8%, crédito 18,2% (242 estab. AF)</title></circle>
+<circle cx="132.6" cy="331.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>General Carneiro: ATER 7,0%, crédito 13,9% (187 estab. AF)</title></circle>
+<circle cx="319.2" cy="302.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Glória D&#x27;Oeste: ATER 27,7%, crédito 17,7% (260 estab. AF)</title></circle>
+<circle cx="399.7" cy="265.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Guarantã do Norte: ATER 36,6%, crédito 22,5% (1.051 estab. AF)</title></circle>
+<circle cx="129.5" cy="373.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Guiratinga: ATER 6,6%, crédito 8,6% (348 estab. AF)</title></circle>
+<circle cx="463.8" cy="229.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Indiavaí: ATER 43,8%, crédito 27,1% (144 estab. AF)</title></circle>
+<circle cx="308.8" cy="279.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Itanhangá: ATER 26,5%, crédito 20,7% (1.142 estab. AF)</title></circle>
+<circle cx="536.7" cy="287.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Itiquira: ATER 51,9%, crédito 19,6% (189 estab. AF)</title></circle>
+<circle cx="102.2" cy="406.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Jaciara: ATER 3,6%, crédito 4,4% (503 estab. AF)</title></circle>
+<circle cx="175.0" cy="410.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Jangada: ATER 11,7%, crédito 3,8% (420 estab. AF)</title></circle>
+<circle cx="199.5" cy="300.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Jauru: ATER 14,4%, crédito 17,9% (827 estab. AF)</title></circle>
+<circle cx="128.7" cy="345.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Juara: ATER 6,5%, crédito 12,2% (1.149 estab. AF)</title></circle>
+<circle cx="114.6" cy="351.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Juína: ATER 5,0%, crédito 11,4% (1.957 estab. AF)</title></circle>
+<circle cx="88.3" cy="332.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Juruena: ATER 2,0%, crédito 13,8% (738 estab. AF)</title></circle>
+<circle cx="213.8" cy="252.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Juscimeira: ATER 16,0%, crédito 24,1% (726 estab. AF)</title></circle>
+<circle cx="164.2" cy="322.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Lambari D&#x27;Oeste: ATER 10,5%, crédito 15,1% (258 estab. AF)</title></circle>
+<circle cx="589.8" cy="245.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Lucas do Rio Verde: ATER 57,8%, crédito 25,0% (116 estab. AF)</title></circle>
+<circle cx="105.0" cy="409.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Luciara: ATER 3,9%, crédito 3,9% (103 estab. AF)</title></circle>
+<circle cx="264.1" cy="256.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Vila Bela da Santíssima Trindade: ATER 21,6%, crédito 23,6% (1.048 estab. AF)</title></circle>
+<circle cx="180.2" cy="229.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Marcelândia: ATER 12,2%, crédito 27,1% (498 estab. AF)</title></circle>
+<circle cx="122.2" cy="214.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Matupá: ATER 5,8%, crédito 29,0% (707 estab. AF)</title></circle>
+<circle cx="139.4" cy="320.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Mirassol d&#x27;Oeste: ATER 7,7%, crédito 15,3% (1.129 estab. AF)</title></circle>
+<circle cx="170.0" cy="306.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nobres: ATER 11,1%, crédito 17,2% (441 estab. AF)</title></circle>
+<circle cx="308.0" cy="181.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nortelândia: ATER 26,4%, crédito 33,2% (295 estab. AF)</title></circle>
+<circle cx="144.1" cy="414.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nossa Senhora do Livramento: ATER 8,2%, crédito 3,3% (1.129 estab. AF)</title></circle>
+<circle cx="112.6" cy="330.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Bandeirantes: ATER 4,7%, crédito 14,0% (1.353 estab. AF)</title></circle>
+<circle cx="164.1" cy="358.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Nazaré: ATER 10,5%, crédito 10,5% (153 estab. AF)</title></circle>
+<circle cx="85.9" cy="334.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Lacerda: ATER 1,8%, crédito 13,5% (510 estab. AF)</title></circle>
+<circle cx="390.9" cy="207.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Santa Helena: ATER 35,7%, crédito 29,8% (258 estab. AF)</title></circle>
+<circle cx="157.0" cy="351.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Brasilândia: ATER 9,7%, crédito 11,3% (300 estab. AF)</title></circle>
+<circle cx="122.8" cy="192.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Canaã do Norte: ATER 5,9%, crédito 31,8% (1.262 estab. AF)</title></circle>
+<circle cx="436.3" cy="243.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Mutum: ATER 40,7%, crédito 25,3% (285 estab. AF)</title></circle>
+<circle cx="137.7" cy="264.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Olímpia: ATER 7,5%, crédito 22,6% (319 estab. AF)</title></circle>
+<circle cx="482.6" cy="268.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Ubiratã: ATER 45,8%, crédito 22,1% (493 estab. AF)</title></circle>
+<circle cx="136.1" cy="213.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Xavantina: ATER 7,3%, crédito 29,1% (940 estab. AF)</title></circle>
+<circle cx="139.9" cy="243.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Novo Mundo: ATER 7,8%, crédito 25,3% (863 estab. AF)</title></circle>
+<circle cx="150.9" cy="294.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Novo Horizonte do Norte: ATER 9,0%, crédito 18,7% (445 estab. AF)</title></circle>
+<circle cx="114.9" cy="370.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Novo São Joaquim: ATER 5,0%, crédito 9,0% (602 estab. AF)</title></circle>
+<circle cx="121.1" cy="284.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Paranaíta: ATER 5,7%, crédito 20,0% (1.180 estab. AF)</title></circle>
+<circle cx="199.5" cy="358.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Paranatinga: ATER 14,4%, crédito 10,5% (667 estab. AF)</title></circle>
+<circle cx="151.1" cy="313.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Novo Santo Antônio: ATER 9,0%, crédito 16,2% (111 estab. AF)</title></circle>
+<circle cx="227.4" cy="352.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Pedra Preta: ATER 17,5%, crédito 11,3% (692 estab. AF)</title></circle>
+<circle cx="129.7" cy="274.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Peixoto de Azevedo: ATER 6,6%, crédito 21,3% (1.416 estab. AF)</title></circle>
+<circle cx="88.9" cy="272.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Planalto da Serra: ATER 2,1%, crédito 21,6% (190 estab. AF)</title></circle>
+<circle cx="105.3" cy="390.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Poconé: ATER 3,9%, crédito 6,4% (1.684 estab. AF)</title></circle>
+<circle cx="188.8" cy="337.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Pontal do Araguaia: ATER 13,2%, crédito 13,2% (144 estab. AF)</title></circle>
+<circle cx="217.0" cy="278.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Pontes e Lacerda: ATER 16,3%, crédito 20,8% (912 estab. AF)</title></circle>
+<circle cx="132.4" cy="415.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Porto Alegre do Norte: ATER 6,9%, crédito 3,1% (635 estab. AF)</title></circle>
+<circle cx="257.2" cy="304.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Porto dos Gaúchos: ATER 20,8%, crédito 17,4% (149 estab. AF)</title></circle>
+<circle cx="215.5" cy="323.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Porto Esperidião: ATER 16,2%, crédito 15,0% (866 estab. AF)</title></circle>
+<circle cx="752.3" cy="352.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Porto Estrela: ATER 75,8%, crédito 11,3% (186 estab. AF)</title></circle>
+<circle cx="184.5" cy="307.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Poxoréu: ATER 12,7%, crédito 17,0% (951 estab. AF)</title></circle>
+<circle cx="331.0" cy="271.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Querência: ATER 29,0%, crédito 21,6% (462 estab. AF)</title></circle>
+<circle cx="193.1" cy="365.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São José dos Quatro Marcos: ATER 13,7%, crédito 9,5% (1.258 estab. AF)</title></circle>
+<circle cx="363.1" cy="333.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Reserva do Cabaçal: ATER 32,6%, crédito 13,7% (175 estab. AF)</title></circle>
+<circle cx="124.0" cy="294.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Ribeirão Cascalheira: ATER 6,0%, crédito 18,7% (583 estab. AF)</title></circle>
+<circle cx="177.7" cy="260.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Ribeirãozinho: ATER 12,0%, crédito 23,1% (117 estab. AF)</title></circle>
+<circle cx="101.2" cy="386.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Rio Branco: ATER 3,5%, crédito 6,9% (202 estab. AF)</title></circle>
+<circle cx="113.4" cy="277.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Santo Afonso: ATER 4,8%, crédito 20,9% (249 estab. AF)</title></circle>
+<circle cx="159.1" cy="363.0" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São José do Povo: ATER 9,9%, crédito 9,9% (384 estab. AF)</title></circle>
+<circle cx="216.6" cy="190.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São José do Rio Claro: ATER 16,3%, crédito 32,1% (442 estab. AF)</title></circle>
+<circle cx="112.4" cy="399.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São José do Xingu: ATER 4,7%, crédito 5,2% (191 estab. AF)</title></circle>
+<circle cx="248.8" cy="354.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São Pedro da Cipa: ATER 19,9%, crédito 11,0% (146 estab. AF)</title></circle>
+<circle cx="219.0" cy="218.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Rondolândia: ATER 16,6%, crédito 28,5% (302 estab. AF)</title></circle>
+<circle cx="262.6" cy="376.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Rondonópolis: ATER 21,4%, crédito 8,2% (1.519 estab. AF)</title></circle>
+<circle cx="89.9" cy="376.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Rosário Oeste: ATER 2,2%, crédito 8,2% (1.042 estab. AF)</title></circle>
+<circle cx="183.8" cy="337.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Santa Cruz do Xingu: ATER 12,6%, crédito 13,2% (174 estab. AF)</title></circle>
+<circle cx="183.5" cy="295.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Salto do Céu: ATER 12,6%, crédito 18,6% (436 estab. AF)</title></circle>
+<circle cx="108.4" cy="403.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Santa Terezinha: ATER 4,3%, crédito 4,7% (656 estab. AF)</title></circle>
+<circle cx="131.4" cy="373.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Santo Antônio de Leverger: ATER 6,8%, crédito 8,5% (1.465 estab. AF)</title></circle>
+<circle cx="113.9" cy="316.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>São Félix do Araguaia: ATER 4,9%, crédito 15,9% (717 estab. AF)</title></circle>
+<circle cx="84.1" cy="308.3" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Serra Nova Dourada: ATER 1,6%, crédito 16,9% (319 estab. AF)</title></circle>
+<circle cx="375.4" cy="331.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Sinop: ATER 33,9%, crédito 14,0% (557 estab. AF)</title></circle>
+<circle cx="507.9" cy="219.4" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Sorriso: ATER 48,7%, crédito 28,4% (335 estab. AF)</title></circle>
+<circle cx="247.4" cy="336.9" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Tabaporã: ATER 19,7%, crédito 13,3% (558 estab. AF)</title></circle>
+<circle cx="190.0" cy="376.7" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Tangará da Serra: ATER 13,3%, crédito 8,1% (1.155 estab. AF)</title></circle>
+<circle cx="747.1" cy="321.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Tapurah: ATER 75,2%, crédito 15,2% (105 estab. AF)</title></circle>
+<circle cx="359.6" cy="279.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Terra Nova do Norte: ATER 32,2%, crédito 20,7% (1.069 estab. AF)</title></circle>
+<circle cx="124.2" cy="427.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Torixoréu: ATER 6,0%, crédito 1,6% (249 estab. AF)</title></circle>
+<circle cx="304.2" cy="290.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>União do Sul: ATER 26,0%, crédito 19,2% (146 estab. AF)</title></circle>
+<circle cx="184.3" cy="344.8" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Vale de São Domingos: ATER 12,7%, crédito 12,2% (433 estab. AF)</title></circle>
+<circle cx="224.5" cy="374.2" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Várzea Grande: ATER 17,2%, crédito 8,5% (402 estab. AF)</title></circle>
+<circle cx="462.9" cy="316.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Vera: ATER 43,7%, crédito 15,9% (252 estab. AF)</title></circle>
+<circle cx="103.4" cy="329.5" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Vila Rica: ATER 3,7%, crédito 14,2% (1.077 estab. AF)</title></circle>
+<circle cx="265.8" cy="250.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Guarita: ATER 21,8%, crédito 24,4% (501 estab. AF)</title></circle>
+<circle cx="328.3" cy="338.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Marilândia: ATER 28,7%, crédito 13,0% (115 estab. AF)</title></circle>
+<circle cx="189.0" cy="343.6" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Maringá: ATER 13,2%, crédito 12,4% (121 estab. AF)</title></circle>
+<circle cx="179.5" cy="311.1" r="4.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1.5"><title>Nova Monte Verde: ATER 12,2%, crédito 16,6% (567 estab. AF)</title></circle>
+<text x="83.3" y="432.2" font-size="10" fill="#666666" text-anchor="start" font-weight="400">Denise</text>
+<text x="131.2" y="421.5" font-size="10" fill="#666666" text-anchor="start" font-weight="400">Torixoréu</text>
+<text x="426.1" y="117.9" font-size="10" fill="#666666" text-anchor="start" font-weight="400">Figueirópolis D&#x27;Oeste</text>
+<text x="129.2" y="145.8" font-size="10" fill="#666666" text-anchor="start" font-weight="400">Brasnorte</text>
+</svg>
