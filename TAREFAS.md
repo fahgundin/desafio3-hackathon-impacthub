@@ -36,3 +36,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Eixo ambiental F5: regularização no Centro-Oeste (MT, MS, GO, DF): exigências, órgãos, documentos e impeditivos típicos do pequeno — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Eixo ambiental F2: catálogo de documentos fundiários e cadastrais (matrícula, CCIR, ITR, SIGEF, posse, assentamento, contratos, certidões) e o que cada um destrava — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Registrar pesquisa da solucao (chatbot, publico idoso, WhatsApp) e teste do RAImundo — cuasare/claude-code — 2026-11-28
+- [x] Proposta de solução: WhatsApp + painel de acompanhamento do crédito — fahgundin/claude-code — 2026-11-28
