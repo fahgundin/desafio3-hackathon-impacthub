@@ -7,7 +7,6 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Pesquisa de patrimonio e papelada (garantias, regularizacao-fundiaria, documentacao, informalidade) — cuasare/claude-code — desde 2026-11-27
 - [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 - [ ] SICOR por município de MT x Censo 2017 (exclusão persiste?) — fahgundin/claude-code (subagente) — desde 2026-11-27
-- [ ] PROJETO.md (linha central do projeto) e análise crítica da ideia: pontos de fricção, o que ficou de fora e perguntas sem resposta — gui-magalhaes/claude-code — desde 2026-11-28
 
 ## Concluídas
 
@@ -38,3 +37,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Eixo ambiental F2: catálogo de documentos fundiários e cadastrais (matrícula, CCIR, ITR, SIGEF, posse, assentamento, contratos, certidões) e o que cada um destrava — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Registrar pesquisa da solucao (chatbot, publico idoso, WhatsApp) e teste do RAImundo — cuasare/claude-code — 2026-11-28
 - [x] Proposta de solução: WhatsApp + painel de acompanhamento do crédito — fahgundin/claude-code — 2026-11-28
+- [x] PROJETO.md (linha central do projeto) e análise crítica da ideia: pontos de fricção, o que ficou de fora e perguntas sem resposta — gui-magalhaes/claude-code — 2026-11-28
