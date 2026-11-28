@@ -28,6 +28,10 @@ Análise do acesso ao Pronaf com recomendações, incluindo simplificação docu
 - Cerca de 40% das famílias das cadeias da sociobiodiversidade na Amazônia não possuem CAF ativo.
 - Aponta certidões, comprovação de renda e garantias como exigências complexas e custosas; mulheres com maior dificuldade de obter documentação.
 - Recomenda simplificar o CAF em territórios de titulação coletiva e permitir emissão coletiva por cooperativas e associações.
+- PDF p. 3 e 13: recomenda simplificar documentação e garantias, permitindo garantias mobiliárias, fundos de aval e crédito em grupo.
+- PDF p. 10: produtores menores e de regiões mais pobres enfrentam burocracia, documentação, dificuldade em fornecer garantias, maior risco climático e baixa presença de agências.
+- PDF p. 12: bancos priorizam produtores mais capitalizados e com garantias; exigências de garantias reais, certidões e comprovação de renda são complexas e custosas, especialmente sem título da terra ou histórico bancário.
+- PDF p. 14: recomenda mecanismos de garantia específicos para cooperativas e organizações de povos tradicionais.
 
 ## Barreiras relacionadas
 
@@ -35,4 +39,4 @@ documentacao, garantias, informalidade, assistencia-tecnica, discriminacao
 
 ## Limitações
 
-Lida a página-resumo via transcrição automática; o relatório completo em PDF não foi aberto. A não adesão de 79% não se deve só à documentação. A origem primária do dado de 40% não foi verificada.
+Lida a página-resumo via transcrição automática e trechos do PDF (p. 3, 10, 12, 13 e 14: <https://www.climatepolicyinitiative.org/wp-content/uploads/2026/05/Quem-Mais-Precisa-Menos-Acessa.pdf>, acesso em 2026-11-27); o relatório não foi lido por inteiro. A não adesão de 79% não se deve só à documentação. A origem primária do dado de 40% não foi verificada.

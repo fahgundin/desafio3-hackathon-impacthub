@@ -23,3 +23,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Síntese dos motivos de não acesso ao crédito em MT — fahgundin/claude-code — 2026-11-27
 - [x] Gráficos (SVG) das análises de MT — fahgundin/claude-code — 2026-11-27
 - [x] Iniciativas já executadas por município de MT x exclusão do crédito — fahgundin/claude-code (subagente) — 2026-11-27
+- [x] Entender o "Outro motivo" do Censo 2006 e HTML com graficos dos motivos — cuasare/claude-code — 2026-11-27

@@ -7,7 +7,7 @@ criado: 2026-11-27
 atualizado: 2026-11-27
 status: rascunho
 confianca: media
-fontes: [2025-mda-portaria-19-caf, 2026-cmn-resolucao-5323-pronaf, 2025-cmn-voto-35-fim-dap, 2017-presidencia-decreto-9064-agricultura-familiar, 2025-govbr-servico-inscricao-caf, 2026-govbr-servico-acesso-pronaf, 2026-mda-transparencia-caf-planilhas, 2026-mda-relatorio-gestao-2025, 2019-ibge-censo-agro-2017-agricultura-familiar, 2018-tcu-relatorio-politicas-pronaf-dap, 2022-cna-fim-emissao-dap, 2023-cna-pane-caf, 2025-ati-caritas-caf-rio-doce, 2026-cpi-pronaf-inclusivo, 2025-ojoioeotrigo-pronaf-documentos, 2026-impactanordeste-caf-sociobioeconomia, 2024-mda-mulheres-rurais-audiencia-senado, 2024-mda-plano-trabalho-mutiroes-documentacao, 2024-agenciagov-censo-2022-registro-nascimento, 2026-agenciabrasil-sub-registro-nascimentos-2024]
+fontes: [2025-mda-portaria-19-caf, 2026-cmn-resolucao-5323-pronaf, 2025-cmn-voto-35-fim-dap, 2017-presidencia-decreto-9064-agricultura-familiar, 2025-govbr-servico-inscricao-caf, 2026-govbr-servico-acesso-pronaf, 2026-mda-transparencia-caf-planilhas, 2026-mda-relatorio-gestao-2025, 2019-ibge-censo-agro-2017-agricultura-familiar, 2018-tcu-relatorio-politicas-pronaf-dap, 2022-cna-fim-emissao-dap, 2023-cna-pane-caf, 2025-ati-caritas-caf-rio-doce, 2026-cpi-pronaf-inclusivo, 2025-ojoioeotrigo-pronaf-documentos, 2026-impactanordeste-caf-sociobioeconomia, 2024-mda-mulheres-rurais-audiencia-senado, 2024-mda-plano-trabalho-mutiroes-documentacao, 2024-agenciagov-censo-2022-registro-nascimento, 2026-agenciabrasil-sub-registro-nascimentos-2024, 2006-ibge-censo-agro-motivo-sem-financiamento]
 tags: [documentacao, caf, dap, pronaf, registro-civil]
 ---
 
@@ -100,6 +100,10 @@ Os CAF **inativos** passaram de 117.422 (06/01/2026) para 471.430 (01/10/2026) [
 - Há também riscos no sentido oposto (cadastro indevido): a CGU recomendou controles contra inclusão de titulares de CAF em associações sem anuência, e o TCU abriu em 2025 fiscalização da confiabilidade da base [2026-mda-relatorio-gestao-2025, PDF p. 51].
 
 Contexto: só cerca de 21% dos agricultores familiares acessaram crédito do Pronaf em 2024/25 [2026-cpi-pronaf-inclusivo]. **Esse percentual não mede a documentação**: reúne todos os motivos, inclusive quem não quis crédito.
+
+**Entre quem precisava** (Censo 2006, agricultura familiar) [2006-ibge-censo-agro-motivo-sem-financiamento]: não há categoria de documentação. Aqui, "quem precisava" é quem não obteve financiamento e **não** respondeu "não precisou" (cálculo nosso; inclui medo de dívidas e "outro motivo", e não significa que o pedido foi negado). Desse grupo, 16,8% responderam "burocracia" e 25,9% "outro motivo".
+
+> Interpretação: problemas de documento podem estar dentro dessas duas respostas, mas o Censo não permite saber. Os dados são anteriores ao CAF.
 
 ### 5. Documentação civil
 

@@ -8,7 +8,7 @@ atualizado: 2026-11-27
 status: rascunho
 confianca: alta
 fontes: []
-tags: [regularizacao-fundiaria, pronaf, posseiro, garantias, norma]
+tags: [regularizacao-fundiaria, pronaf, posseiro, garantias, informalidade, norma]
 ---
 
 ## Referência
@@ -28,6 +28,9 @@ Define quem é beneficiário do Pronaf quanto à relação com a terra e regras 
 - MCR 10-2-1-"c": não deter, a qualquer título, mais de 4 módulos fiscais (com exceção para formas coletivas).
 - MCR 10-1 (Disposições Gerais): o contrato entre proprietário e beneficiário não precisa de registro em cartório, e a documentação é dispensada para posseiros com a posse registrada na DAP (depois substituída pelo CAF, ver [2026-cmn-resolucao-5323-pronaf]).
 - MCR 10-1 (Disposições Gerais): nos Grupos A, A/C e B, Pronaf Floresta, Semiárido e Jovem, com risco da União ou dos Fundos Constitucionais, deve ser exigida apenas a garantia pessoal do proponente.
+- MCR 10-1-10 (risco da operação, recursos controlados): integral dos Fundos Constitucionais ou da União nas linhas listadas (entre elas Floresta, Semiárido, microcrédito Grupo B e PNCF/PNRA, conforme a fonte do recurso); 50% do banco e 50% do fundo em outras linhas com FNO, FNE ou FCO; integral das instituições financeiras nas demais operações, salvo contrato ou portaria em contrário.
+- MCR 10-1-16 e 10-1-18: nas operações com recursos do FNO, FNE e FCO, inclusive microcrédito Grupo B, há remuneração adicional ao banco quando é aplicada a metodologia do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO).
+- MCR 10-5-1-"a" (Pronaf Mais Alimentos): o projeto técnico pode ser substituído, a critério da instituição, por proposta simplificada quando as inversões envolvem técnicas simples e bem assimiladas, entre outros casos.
 
 ## Barreiras relacionadas
 
@@ -35,4 +38,4 @@ regularizacao-fundiaria, garantias, documentacao
 
 ## Limitações
 
-Texto de 2021. O Capítulo 10 foi alterado várias vezes (por exemplo, pela Resolução CMN 5.323/2026, que trocou DAP por CAF no MCR 10-2). Limites de renda e valores desta versão estão desatualizados e não foram usados. **LACUNA:** confirmar no MCR vigente se a regra de garantia pessoal permanece igual.
+Texto de 2021. O Capítulo 10 foi alterado várias vezes (por exemplo, pela Resolução CMN 5.323/2026, que trocou DAP por CAF no MCR 10-2). Limites de renda e valores desta versão estão desatualizados e não foram usados. A regra de garantia pessoal foi redigida de novo pela Resolução CMN 5.230 (ver [2025-cmn-resolucao-5230-pronaf-garantia-pessoal]). **LACUNA:** confirmar a redação no MCR consolidado, que não abriu.

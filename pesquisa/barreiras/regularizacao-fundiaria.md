@@ -7,7 +7,7 @@ criado: 2026-11-27
 atualizado: 2026-11-27
 status: rascunho
 confianca: media
-fontes: [2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2020-cmn-resolucao-4883-condicoes-basicas-credito-rural, 2025-cmn-resolucao-5258-car-unidades-conservacao, 2021-cmn-resolucao-4889-pronaf-mcr-10, 2026-cmn-resolucao-5323-pronaf, 2025-mda-portaria-19-caf, 2012-presidencia-lei-12651-codigo-florestal, 1996-presidencia-lei-9393-itr, 1966-presidencia-lei-4947-ccir, 2026-bnb-conformidade-socioambiental, 2022-incra-pronaf-car-assentados, 2019-ibge-censo-agro-2017-resultados-definitivos, 2019-ibge-sidra-condicao-produtor-financiamento, 2021-incra-assentamentos-censo-agro-2017, 2021-ipea-posse-da-terra-credito-rural, 2023-ipea-regularizacao-fundiaria-td-2851, 2015-forest-trends-rural-credit-brazil, 2001-embrapa-titulo-da-terra-amazonia]
+fontes: [2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2020-cmn-resolucao-4883-condicoes-basicas-credito-rural, 2025-cmn-resolucao-5258-car-unidades-conservacao, 2021-cmn-resolucao-4889-pronaf-mcr-10, 2026-cmn-resolucao-5323-pronaf, 2025-mda-portaria-19-caf, 2012-presidencia-lei-12651-codigo-florestal, 1996-presidencia-lei-9393-itr, 1966-presidencia-lei-4947-ccir, 2026-bnb-conformidade-socioambiental, 2022-incra-pronaf-car-assentados, 2019-ibge-censo-agro-2017-resultados-definitivos, 2019-ibge-sidra-condicao-produtor-financiamento, 2021-incra-assentamentos-censo-agro-2017, 2021-ipea-posse-da-terra-credito-rural, 2023-ipea-regularizacao-fundiaria-td-2851, 2015-forest-trends-rural-credit-brazil, 2001-embrapa-titulo-da-terra-amazonia, 2006-ibge-censo-agro-motivo-sem-financiamento]
 tags: [regularizacao-fundiaria, car, ccir, itr, pronaf, assentados, quilombolas, posseiro, arrendatario]
 ---
 
@@ -77,10 +77,25 @@ Parcela que obteve financiamento (cálculo do agente sobre tabelas do SIDRA) [20
 
 - Ocupantes ficam abaixo dos proprietários nas cinco grandes regiões [2019-ibge-sidra-condicao-produtor-financiamento].
 - Há exceções: arrendatários no Sul (34,4%) superam proprietários (30,1%), e assentados sem título no Sudeste (15,8%) superam proprietários (14,7%) [2019-ibge-sidra-condicao-produtor-financiamento].
-- **83,8% dos proprietários familiares também não obtiveram financiamento** (cálculo: 100% - 16,2%) [2019-ibge-sidra-condicao-produtor-financiamento].
+- **83,8% dos proprietários familiares também não obtiveram financiamento** (cálculo: 100% - 16,2%) [2019-ibge-sidra-condicao-produtor-financiamento]. Esse número **inclui quem não precisava de crédito** (ver abaixo).
 - Em outra medição, estabelecimentos da reforma agrária obtiveram financiamento em 11,4% dos casos, contra 13,3% dos vizinhos semelhantes [2021-incra-assentamentos-censo-agro-2017].
 
 > Interpretação: ocupar terra sem vínculo formal acompanha menor acesso, mas o título sozinho não explica a falta de crédito. Os números não separam quem pediu e foi negado de quem não pediu.
+
+### Entre quem precisava de crédito (Censo 2006)
+
+O Censo 2017 não diz quem precisava. O de 2006 diz [2006-ibge-censo-agro-motivo-sem-financiamento]. Aqui, "quem precisava" é quem não obteve financiamento e **não** respondeu "não precisou" (cálculo nosso; inclui medo de dívidas e "outro motivo", e não significa que o pedido foi negado).
+
+| Condição (agricultura familiar) | % dos sem financiamento que precisava | Destes, citaram falta de garantia |
+|---|---|---|
+| Proprietário | 46,5% | 2,9% |
+| Arrendatário | 52,6% | 5,2% |
+| Produtor sem área | 54,4% | 6,4% |
+| Parceiro | 60,7% | 5,7% |
+| Ocupante | 62,1% | 6,3% |
+| Assentado sem titulação definitiva | 68,3% | 5,2% |
+
+> Interpretação: entre os sem crédito, quem tem vínculo mais frágil com a terra dizia com menos frequência que não precisava. Isso reforça a barreira, mas não prova que a causa seja a terra, e os dados são anteriores ao CAR obrigatório.
 
 ### Efeito da titulação: favorável e contrário
 

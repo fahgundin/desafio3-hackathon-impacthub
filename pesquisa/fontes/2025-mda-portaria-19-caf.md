@@ -34,6 +34,9 @@ Norma que define quem se inscreve no Cadastro Nacional da Agricultura Familiar (
 - Inscrição gratuita (art. 20). A Unidade Operacional representada por sindicato pode optar por inscrever apenas filiados (art. 21).
 - Os dados são validados contra outras bases públicas; inconsistência impede a conclusão da inscrição até ser saneada e, se insuperável, a inscrição não é concluída (art. 22, p. 12).
 - DAPs seguem válidas pelo prazo do próprio documento, considerando as prorrogações das Portarias MDA 13, 19 e 20 de 2024 (art. 47, p. 18). Expirada a DAP, é preciso requerer o CAF; sem isso a família não é reconhecida como agricultura familiar (art. 48).
+- Renda bruta familiar (art. 5º, § 3º): considera os 12 meses anteriores ao pedido de inscrição; soma valor bruto da produção do estabelecimento, receita líquida de integradoras e rendas de fora, excluídos benefícios sociais, proventos previdenciários rurais, gratificações de dirigente sindical e recursos de proteção contra perdas climáticas.
+- Dedução (art. 5º, § 4º): se a renda do estabelecimento passa de R$ 1.000 no ano, até R$ 20.000 de renda externa podem ser deduzidos no cálculo do requisito de metade da renda.
+- Anexo I (p. 20): a autodeclaração de renda detalha produtos e valores dos últimos 12 meses e as rendas obtidas fora do estabelecimento.
 
 ## Barreiras relacionadas
 

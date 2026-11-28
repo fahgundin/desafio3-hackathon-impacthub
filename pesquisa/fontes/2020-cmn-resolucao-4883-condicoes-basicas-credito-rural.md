@@ -1,5 +1,5 @@
 ---
-titulo: "Resolução CMN 4.883/2020 - beneficiários e condições básicas do crédito rural (MCR 1 e 2)"
+titulo: "Resolução CMN 4.883/2020 - beneficiários, condições básicas e formalização do crédito rural (MCR 1, 2 e 3)"
 tipo: fonte
 autor: cuasare
 agente: claude-code
@@ -8,7 +8,7 @@ atualizado: 2026-11-27
 status: rascunho
 confianca: alta
 fontes: []
-tags: [regularizacao-fundiaria, car, arrendatario, mcr, norma]
+tags: [regularizacao-fundiaria, car, arrendatario, garantias, informalidade, mcr, norma]
 ---
 
 ## Referência
@@ -29,10 +29,18 @@ Traz as exigências gerais sobre vínculo do tomador com a terra, documentos no 
 - MCR 2-1-12: recibo de inscrição no CAR é condição geral. Assentados A e A/C: CAR do lote ou, na falta, do perímetro do assentamento com o nome na relação de beneficiários. Povos tradicionais em UC de uso sustentável: CAR da unidade. Quilombolas e territórios coletivos: CAR do território. Povos indígenas em terras indicadas pela Funai: dispensados, se não forem proprietários de imóveis rurais.
 - MCR 2-1-13: itens 11 e 12 valem também para parceiros, meeiros e arrendatários.
 - MCR 2-1-14: pescadores artesanais não proprietários e extrativistas não proprietários e não ocupantes de UC têm dispensas.
+- MCR 1-2-5-"c" (Beneficiários): para classificar o porte, a receita bruta é apurada por escrituração contábil (pessoa jurídica) ou por Livro Caixa do Produtor Rural, DIRPF ou balanço (pessoa física); usa-se receita estimada para produtor iniciante, em expansão da atividade ou quando esses documentos não puderem ser utilizados.
+- MCR 2-1-4: a instituição financeira deve usar o cadastro normal do cliente para conceder crédito rural.
+- MCR 2-1-21: "A escolha das garantias é de livre convenção entre o financiado e o financiador, que devem ajustá-las de acordo com a natureza e o prazo do crédito, observada a legislação própria de cada tipo e eventual exigência específica da linha de financiamento."
+- MCR 2-2-1: o crédito rural subordina-se à apresentação de orçamento, plano ou projeto, salvo em operações de desconto.
+- MCR 2-2-11: a instituição pode exigir avaliação, vistoria, exame de escrita, estudo de viabilidade, plano ou projeto sempre que julgar necessário.
+- MCR 2-2-13: cabe à instituição assegurar que o crédito é oportuno, suficiente e adequado.
+- MCR 2-6-1: prazo e cronograma de reembolso são fixados em função da capacidade de pagamento do beneficiário.
+- MCR 3-1-1 e 3-1-4: títulos CRP (penhor), CRH (hipoteca), CRPH (ambos), CCB e contrato (com ou sem garantia) e NCR (sem garantia real).
 
 ## Barreiras relacionadas
 
-regularizacao-fundiaria, documentacao, burocracia
+regularizacao-fundiaria, documentacao, garantias, informalidade, burocracia
 
 ## Limitações
 
