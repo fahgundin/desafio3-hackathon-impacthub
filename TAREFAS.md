@@ -8,6 +8,7 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 - [ ] SICOR por município de MT x Censo 2017 (exclusão persiste?) — fahgundin/claude-code (subagente) — desde 2026-11-27
 - [ ] Existe software que resolva o acesso ao credito? (exterior, ferramentas para intermediarios, startups e score rural, lacunas da analise de plataformas) — cuasare/claude-code (subagentes) — desde 2026-11-28
+- [ ] Embargos do Ibama x crédito da AF no Brasil (UF e municípios) — fahgundin/claude-code — desde 2026-11-28
 
 ## Concluídas
 
