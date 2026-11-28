@@ -525,6 +525,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Proposta: WhatsApp + painel para acompanhar o acesso ao crédito (nome provisório)](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md) — ficha da família com duas janelas (agricultor no WhatsApp, intermediário no painel), checagens automáticas e alertas de prazo; complementa o chatbot de cuasare; hipóteses a validar (fahgundin)
 - [Validação da ideia "plataforma de adequação ambiental" e ajustes](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#validação-da-variante-plataforma-de-adequação-ambiental-28112026) — válida com ajustes: prontidão documental para crédito + regularização, gancho de 2028, técnico no processo; seção da proposta WhatsApp + painel (fahgundin)
 - [Escopo documental da plataforma: todos os documentos em 7 camadas](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#escopo-documental-todos-os-documentos-em-camadas) — pessoais, CAF, terra, ambientais, fiscais, sanitários e crédito, com links para os catálogos de gui-magalhaes e a barreira de documentação (fahgundin)
+- [Validação do escopo "todos os documentos"](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#validação-do-escopo-ampliado-todos-os-documentos-28112026) — certo como visão, grande para MVP: camadas 1–3 + CAR/embargo primeiro, perfil filtra, um passo por vez; apoiado no teste do RAImundo (fahgundin)
 
 ## Entrevistas
 

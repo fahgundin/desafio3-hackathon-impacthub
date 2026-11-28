@@ -162,6 +162,47 @@ O checklist da família segue a ordem em que os documentos destravam o crédito.
 - quais documentos de cada camada podem ser checados automaticamente (bases públicas) e quais só com o documento enviado pela família;
 - o custo e o prazo de cada documento em MT; o catálogo de gui-magalhaes traz parte disso.
 
+### Validação do escopo ampliado: todos os documentos (28/11/2026)
+Validação de mesa, contra o repositório, sem entrevistas.
+
+**Veredito:** o escopo amplo está certo como **visão**. Como **MVP**, é grande demais. Mantém-se a cobertura completa, mas a entrega é por camadas e a família vê **um passo por vez**.
+
+**O que sustenta o escopo amplo:**
+- **A trava é a cadeia inteira, não um documento.**
+  - Burocracia é o motivo de 33% em MT e 8% no país [2006-ibge-sidra-motivos-nao-obtencao-financiamento].
+  - O gov.br descreve etapas sequenciais com até 1 mês de espera cada [2026-govbr-servico-acesso-pronaf].
+  - Um CPF divergente trava o CAF da família inteira [2025-mda-portaria-19-caf].
+  - Só ambiental, só CAF ou só terra deixaria buracos.
+- **Ninguém confere o caminho inteiro.**
+  - No teste do time, o RAImundo explicou CAF, renda e posse, mas **deixou o CAR fora do passo a passo** (`teste-raimundo-documentacao`).
+  - Nenhuma plataforma mapeada integra a jornada (`plataformas-existentes-pequeno-produtor`).
+  > Interpretação: a conferência completa é justamente o diferencial.
+- **Documentos de venda geram renda comprovada.** A nota fiscal e a GTA (camadas 5 e 6) ligam a solução às barreiras `informalidade` e `comercializacao`, além do crédito.
+
+**Riscos do escopo amplo:**
+- **Sobrecarga para quem mais precisa.**
+  - Em 2017, 26% dos dirigentes familiares não sabiam ler nem escrever, e 49% tinham mais de 55 anos [2021-ipea-perfil-dirigentes-agricultura-familiar].
+  - O RAImundo fez seis perguntas de uma vez, com jargão (`teste-raimundo-documentacao`).
+  - Uma lista com 7 camadas repete o problema.
+- **Pouca coisa é checável automaticamente.**
+  - Dá para checar o embargo (Ibama, dados abertos) e talvez a situação do CAR e do CAF.
+  - Título, CCIR, nota fiscal, GTA e certidões dependem de a família enviar o documento ou de alguém conferir.
+  - Quanto maior o escopo, mais trabalho humano.
+- **Cada camada tem um órgão diferente,** com regras estaduais próprias (`regulamentacao-estadual-27-ufs`). Manter as regras de 27 UFs atualizadas é caro. Por isso, começar só com MT.
+- **Duplicar quem já explica.** Explicar documentos o RAImundo já faz. O valor tem de estar em acompanhar e conferir, não em explicar.
+
+**Ajustes adotados:**
+1. **Ordem de entrega por evidência:**
+   - **MVP:** camadas 1 a 3 (pessoais, CAF e terra) mais o núcleo da 4 (CAR e embargo). Elas valem para toda família e são a base de qualquer pedido.
+   - **Fase 2:** o resto da camada 4 (PRA, PRAD, Prodes, para 2027–2028) e as camadas 5 e 6 (fiscais e sanitárias, renda comprovada).
+   - **Camada 7** (projeto, banco e seguro): fica com o técnico, e a plataforma só registra o status.
+2. **Perfil primeiro, lista depois.** Três ou quatro perguntas simples (cria animal? a terra é sua, arrendada ou ocupada? vende com nota?) filtram as camadas que valem para a família.
+3. **Um passo por vez.** A família vê só o próximo documento, onde resolver e o que levar, por áudio. O painel do técnico mostra a lista completa.
+4. **Checagem automática onde há base pública,** e foto do documento conferida pelo técnico no resto.
+5. **Só MT no começo,** com as regras e os órgãos do estado (Empaer, Intermat, SEMA, INDEA, Sefaz).
+
+> Interpretação: o escopo "todos os documentos" funciona se a família nunca enxergar todos de uma vez. A amplitude fica no sistema e no painel do técnico; para o agricultor, é sempre o próximo passo.
+
 **Perguntas para as entrevistas:**
 - O produtor sabe a situação do próprio CAR? Já recebeu notificação?
 - Ele sabe do prazo de 2028? Isso o faria agir agora?
