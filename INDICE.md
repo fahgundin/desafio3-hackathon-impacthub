@@ -24,10 +24,27 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [TED MDA/Incra 2024](pesquisa/fontes/2024-mda-plano-trabalho-mutiroes-documentacao.md) — histórico do programa de documentação (cuasare)
 - [Censo 2022](pesquisa/fontes/2024-agenciagov-censo-2022-registro-nascimento.md) — registro de nascimento (cuasare)
 - [Agência Brasil 2026](pesquisa/fontes/2026-agenciabrasil-sub-registro-nascimentos-2024.md) — sub-registro de nascimentos em 2024 (cuasare)
+- [MCR 2-9, impedimentos socioambientais](pesquisa/fontes/2026-bcb-mcr-2-9-impedimentos-atualizacao-756.md) — vetos por CAR, território, embargo e desmatamento (cuasare)
+- [Resolução CMN 4.883/2020](pesquisa/fontes/2020-cmn-resolucao-4883-condicoes-basicas-credito-rural.md) — CAR, documentos no Bioma Amazônia, arrendatários (cuasare)
+- [Resolução CMN 5.258/2025](pesquisa/fontes/2025-cmn-resolucao-5258-car-unidades-conservacao.md) — CAR de povos tradicionais em unidades de conservação (cuasare)
+- [Resolução CMN 4.889/2021](pesquisa/fontes/2021-cmn-resolucao-4889-pronaf-mcr-10.md) — posseiros e arrendatários como beneficiários; garantia pessoal em algumas linhas (cuasare)
+- [Código Florestal (Lei 12.651/2012)](pesquisa/fontes/2012-presidencia-lei-12651-codigo-florestal.md) — CAR obrigatório, que não é título (cuasare)
+- [Lei do ITR (9.393/1996)](pesquisa/fontes/1996-presidencia-lei-9393-itr.md) — comprovação no crédito rural, dispensada no Pronaf (cuasare)
+- [Lei 4.947/1966](pesquisa/fontes/1966-presidencia-lei-4947-ccir.md) — CCIR para hipotecar e arrendar (cuasare)
+- [BNB, conformidade socioambiental](pesquisa/fontes/2026-bnb-conformidade-socioambiental.md) — critérios de um banco, em parte mais rígidos que o MCR (cuasare)
+- [Incra 2022](pesquisa/fontes/2022-incra-pronaf-car-assentados.md) — CAR de perímetro no Pronaf para assentados (cuasare)
+- [Censo Agro 2017, resultados definitivos](pesquisa/fontes/2019-ibge-censo-agro-2017-resultados-definitivos.md) — classificação da condição do produtor (cuasare)
+- [SIDRA 6753 e 6895](pesquisa/fontes/2019-ibge-sidra-condicao-produtor-financiamento.md) — financiamento por condição da terra e região (cuasare)
+- [Incra 2021](pesquisa/fontes/2021-incra-assentamentos-censo-agro-2017.md) — reforma agrária no Censo 2017 (cuasare)
+- [Ipea, posse da terra e crédito](pesquisa/fontes/2021-ipea-posse-da-terra-credito-rural.md) — efeito da propriedade no acesso ao crédito (cuasare)
+- [Ipea TD 2851](pesquisa/fontes/2023-ipea-regularizacao-fundiaria-td-2851.md) — regularização fundiária (cuasare)
+- [Forest Trends 2015](pesquisa/fontes/2015-forest-trends-rural-credit-brazil.md) — crédito rural no Brasil (cuasare)
+- [Embrapa 2001](pesquisa/fontes/2001-embrapa-titulo-da-terra-amazonia.md) — título da terra na Amazônia (só o resumo foi lido) (cuasare)
 
 ## Barreiras
 
 - [Documentação: CAF, antiga DAP e documentos](pesquisa/barreiras/documentacao.md) — exigências, transição, números do CAF, dificuldades e lacunas; confiança média (cuasare)
+- [Regularização fundiária e cadastral](pesquisa/barreiras/regularizacao-fundiaria.md) — exigências, vetos territoriais, Censo 2017 e evidências a favor e contra a titulação; confiança média (cuasare)
 
 ## Dados
 
