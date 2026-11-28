@@ -9,6 +9,7 @@ Vários integrantes trabalham aqui com seus próprios agentes (Claude Code, Code
 - **Foco atual:** agricultores (com ênfase em agricultura familiar e pequenos produtores) que **não conseguem acesso a crédito** para seu empreendimento.
 - **Objetivo:** mapear a **abrangência de motivos** (barreiras), documentar com fontes, cruzar informações e produzir análises que embasem uma solução para o hackathon.
 - **Idioma:** português do Brasil em todos os documentos, commits e nomes de arquivos (sem acentos nos nomes de arquivos).
+- **Eixo ambiental (pesquisa separada):** crédito, financiamento e custeio para programas e ações com benefício ambiental: subsídios e pagamentos que recompensam práticas sustentáveis, linhas de crédito verde, OSCs e iniciativas existentes e como elas se financiam. Mora em `pesquisa/eixo-ambiental/` para poder ser lido ou ignorado sem afetar a pesquisa principal. A ponte entre os dois eixos é a **regularização** (ambiental, fundiária e legal) como condição de acesso ao crédito.
 
 Se o foco mudar, atualize esta seção no mesmo commit em que a mudança for decidida.
 
@@ -24,6 +25,11 @@ pesquisa/
   dados/                  ← dados brutos ou tratados (CSV/JSON) + README de origem
   analises/               ← análises que cruzam fontes, barreiras e dados
   entrevistas/            ← relatos de campo (anonimizados)
+  eixo-ambiental/         ← eixo ambiental, separado da pesquisa principal (ver seção 1)
+    README.md             ← escopo, frentes e tags do eixo
+    iniciativas/          ← uma ficha por iniciativa, programa, OSC ou fundo
+    analises/             ← análises do eixo
+    dados/                ← dados do eixo + README de origem
 TAREFAS.md                ← quem está fazendo o quê (reserve antes de começar)
 INDICE.md                 ← índice de tudo que existe; atualize sempre que criar arquivo
 DECISOES.md               ← registro de decisões do time (append-only)
@@ -59,6 +65,8 @@ tags: [garantias, pronaf, regularizacao-fundiaria]
 **Barreira** (`pesquisa/barreiras/`): `## Descrição`, `## Evidências` (cada item cita a fonte `[id-da-fonte]`), `## Quem é mais afetado` (região, gênero, renda, perfil), `## Barreiras relacionadas`, `## Possíveis soluções/alavancas`, `## Lacunas` (o que ainda não sabemos).
 
 **Análise** (`pesquisa/analises/`): `## Pergunta`, `## Método`, `## Achados`, `## Cruzamentos` (quais barreiras/fontes/dados foram combinados), `## Implicações para a solução`, `## Limitações`.
+
+**Iniciativa** (`pesquisa/eixo-ambiental/iniciativas/`, `tipo: iniciativa`, nome do arquivo = nome da iniciativa em kebab-case): `## O que é`, `## Quem opera e como se financia`, `## Público e exigências` (inclusive CAR, CAF, título e outras exigências de regularização), `## Alcance e resultados`, `## Ligação com crédito e regularização`, `## Dificuldades`, `## Lacunas`. As fontes do eixo ambiental continuam em `pesquisa/fontes/`, pois os ids são compartilhados por todo o repositório.
 
 ## 4. Regras de rigor (obrigatórias)
 

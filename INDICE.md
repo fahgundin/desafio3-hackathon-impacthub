@@ -117,3 +117,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Boas práticas estaduais](pesquisa/analises/boas-praticas-estaduais-credito-af.md) — 12 instrumentos de outros estados comparados com MT (fahgundin)
 
 ## Entrevistas
+
+## Eixo ambiental
+
+- [README do eixo ambiental](pesquisa/eixo-ambiental/README.md) — escopo, quatro frentes (crédito verde, PSA e subsídios, OSCs, regularização como porta de entrada) e tags (gui-magalhaes)
