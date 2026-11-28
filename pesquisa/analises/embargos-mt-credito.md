@@ -58,13 +58,13 @@ O crédito AF de 2017 é ponderado pelos estabelecimentos familiares de cada mun
 
 - Municípios com mais embargos ativos: Colniza (1.104), Aripuanã (455), Querência (296), Nova Bandeirantes (294) e Juína (293).
 - Feliz Natal tem 60 embargos por 100 estabelecimentos.
-- Correlação entre embargos por 100 estabelecimentos e a taxa de crédito da AF em 2017: **+0,18** (n = 141). Ou seja, há um pouco **mais** embargo onde há **mais** crédito.
+- Correlação entre embargos por 100 estabelecimentos e a taxa de crédito da AF em 2017: **+0,18** (n = 141). Ou seja, há um pouco **mais** embargo onde uma parcela **maior** da AF obteve financiamento (uso do crédito, não oferta).
 
 ## Cruzamentos
 - **O embargo não explica onde falta crédito em MT.**
   - A Baixada Cuiabana tem a menor taxa de crédito da AF entre os recortes (9,9%, com municípios entre 3% e 6%) e também o menor número de embargos (1,2 por 100 estabelecimentos).
   - O Araguaia é o caso misto: tem crédito abaixo da média (14,7%) e muito embargo (8 por 100 estabelecimentos). Ali o embargo pode pesar junto com a falta de ATER pública, que é de 2,2% [iniciativas-vs-exclusao-mt].
-  - O embargo está na fronteira do desmatamento (Norte e Araguaia), onde o crédito é até maior.
+  - O embargo está na fronteira do desmatamento (Norte e Araguaia), onde a parcela da AF que obteve financiamento é até maior.
 - **Onde atinge, o bloqueio é total.**
   - **ESTIMATIVA:** são 5.316 pessoas físicas com embargo ativo do Ibama, contra 118.679 estabelecimentos no Censo 2017. Isso dá cerca de 4,5%. As unidades são diferentes (pessoa × estabelecimento), e embargos estaduais fora do cadastro do Ibama não entram na conta.
   - Nos municípios do Norte, a proporção sobe para 12 a 60 por 100 estabelecimentos.

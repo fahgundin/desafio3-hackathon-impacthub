@@ -67,7 +67,7 @@ A tabela completa está em `embargos_ufs.csv`. Spearman entre UFs: **−0,41**.
 
 ## Cruzamentos
 - **No retrato nacional, embargo e falta de crédito andam juntos.** O quintil de menor crédito tem 31% dos embargos e 38% da área embargada. Entre UFs, a correlação é −0,41.
-- **Dentro de cada região, a relação some ou se inverte.** No Norte, municípios com embargo têm **mais** crédito (8,4% contra 3,4%). Nas outras regiões, a correlação fica entre −0,22 e +0,07.
+- **Dentro de cada região, a relação some ou se inverte.** No Norte, nos municípios com embargo, uma parcela **maior** dos estabelecimentos familiares obteve financiamento em 2017 (8,4% contra 3,4%, medianas). É **uso** do crédito, não oferta: o Censo não separa quem não pediu de quem pediu e teve o crédito negado. Nas outras regiões, a correlação fica entre −0,22 e +0,07.
   > Interpretação: o padrão nacional é efeito de região. A Amazônia tem, ao mesmo tempo, muito embargo e pouco crédito, mas não porque um cause o outro. Lá, o embargo marca a **fronteira de desmatamento com atividade econômica**, onde também há mais crédito. Os municípios amazônicos com menos crédito são os mais isolados, com pouco desmatamento e pouco embargo. É o mesmo padrão encontrado em MT [embargos-mt-credito].
 - **O tamanho também não permite que o embargo explique a exclusão em massa.** Cerca de 59 mil pessoas físicas embargadas, contra 3,3 milhões de estabelecimentos familiares sem financiamento.
 - **Onde existe, o embargo é um veto total para quem o tem.** Para esse grupo, as saídas são as exceções do MCR 2-9 [2026-cmn-embargos-credito-rural]:
