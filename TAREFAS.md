@@ -11,7 +11,6 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Eixo ambiental E2: Código Florestal na prática (CAR, PRA, APP, Reserva Legal, regras para até 4 módulos fiscais, Lei 15.190/2025 de licenciamento; só nível federal, estados ficam com fahgundin) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Eixo ambiental E3: exigências ambientais de mercado que chegam ao produtor (EUDR, moratória da soja, rastreabilidade do gado) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Existe software que resolva o acesso ao credito? (exterior, ferramentas para intermediarios, startups e score rural, lacunas da analise de plataformas) — cuasare/claude-code (subagentes) — desde 2026-11-28
-- [ ] Áreas embargadas em MT (Ibama dados abertos + SEMA) x crédito por município — fahgundin/claude-code — desde 2026-11-28
 
 ## Concluídas
 
@@ -29,3 +28,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Eixo ambiental A: crédito verde no crédito rural (Pronaf Floresta/Agroecologia/Bioeconomia, RenovAgro/ABC+, bônus do Plano Safra, Fundo Clima) — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Eixo ambiental C: OSCs e fundos que apoiam a transição sustentável, como se financiam e dificuldades — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Panorama nacional: perfil do pequeno produtor (atividade, área, região), motivos de não obter crédito (Censo Agro) e volume de crédito rural/Pronaf (SICOR, nível Brasil/região; MT fica com fahgundin) — gui-magalhaes/claude-code — 2026-11-28
+- [x] Áreas embargadas em MT (Ibama + SEMA) x crédito por município — fahgundin/claude-code — 2026-11-28

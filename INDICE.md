@@ -296,6 +296,8 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [SOBER 2015, Pronaf medido por CPF](pesquisa/fontes/2015-sober-burigo-pronaf-cpf-sobreposicao.md) — 1,42 contrato por CPF em 2013 (gui-magalhaes)
 - [Sentinela Rural, Observatório MT (CAR)](pesquisa/fontes/2026-sentinelarural-observatorio-mt-car.md) — 6% da área de MT sem CAR fora de TI/UC; 7,2% validados no SIMCAR; 64% com sobreposição; privada (fahgundin)
 - [Ibama, termos de embargo (MT)](pesquisa/fontes/2026-ibama-termos-de-embargo.md) — 8.116 embargos ativos, 6.105 pessoas, 1,52 mi ha; metade dos termos com menos de 50 ha (fahgundin)
+- [SEMA-MT, áreas embargadas](pesquisa/fontes/2026-sema-mt-areas-embargadas.md) — lista pública não obtida; casos de pequenos produtores e decisões do TJMT; confiança baixa (fahgundin)
+- [MCR 2-9, embargos e crédito rural](pesquisa/fontes/2026-cmn-embargos-credito-rural.md) — veto se o embargo está no cadastro do Ibama; exceções dos itens 11 a 13 (fahgundin)
 
 ## Barreiras
 
@@ -360,6 +362,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Rio de Janeiro](pesquisa/analises/regulamentacao-estadual-rj.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [**Regulamentação estadual das 27 UFs × crédito**](pesquisa/analises/regulamentacao-estadual-27-ufs.md) — síntese: nenhum fundo de aval operando, subvenção só atende quem já contrata, ATER pesa mais que o nº de normas, MT com normas e pior queda (fahgundin)
 - [Panorama nacional do crédito rural e do Pronaf](pesquisa/analises/panorama-nacional-credito-rural.md) — Pronaf com 85% dos contratos e 20% do valor; crescimento puxado pelo microcrédito Grupo B; concentração no Sul; anunciado x contratado; beneficiários estimados (gui-magalhaes)
+- [Áreas embargadas em MT e crédito](pesquisa/analises/embargos-mt-credito.md) — 6,1 mil pessoas e 1,5 mi ha com embargo ativo do Ibama; concentrado no Norte e no Araguaia, não explica a Baixada; janela até jun/2027 para os pequenos (fahgundin)
 
 ## Entrevistas
 
