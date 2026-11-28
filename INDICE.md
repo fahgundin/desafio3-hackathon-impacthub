@@ -145,6 +145,12 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Alagoas — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-al-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Sergipe — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-se-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Bahia — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-ba-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Goiás — legislação estadual da agricultura familiar, terras, PRA, agroindústria e licenciamento (compilado)](pesquisa/fontes/2026-go-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Goiás — Seapa, Emater e GoiásFomento: linha estadual de crédito, Regulariza Campo e nota fiscal do produtor](pesquisa/fontes/2026-go-seapa-emater-credito-titulacao.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Mato Grosso do Sul — Agraer e Semadesc: projetos Pronaf, CAF, titulação de assentamentos, selo da AF e nota fiscal do produtor (compilado)](pesquisa/fontes/2026-ms-agraer-semadesc-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Imasul (MS) — adesão ao AnalisaCAR e programa MS Mais Sustentável (CAR-MS e PRA)](pesquisa/fontes/2021-imasul-ms-car-analisacar-pra.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Distrito Federal — FDR, Emater-DF, Seagri (DCAA, PAPA-DF), Terracap/ETR e PRA-DF (compilado)](pesquisa/fontes/2026-df-fdr-emater-seagri-credito-rural.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Mato Grosso — licenciamento simplificado da AF (Lei 13.349/2026), regularização ambiental (LC 830/2025), compras da AF (Lei 10.638/2017) e NFA-e do microprodutor](pesquisa/fontes/2026-mt-legislacao-licenciamento-compras-nfa.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Barreiras
 
@@ -186,6 +192,9 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar em Alagoas](pesquisa/analises/regulamentacao-estadual-al.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar em Sergipe](pesquisa/analises/regulamentacao-estadual-se.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar na Bahia](pesquisa/analises/regulamentacao-estadual-ba.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Goiás](pesquisa/analises/regulamentacao-estadual-go.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Mato Grosso do Sul](pesquisa/analises/regulamentacao-estadual-ms.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação distrital que condiciona o acesso ao crédito rural da agricultura familiar no Distrito Federal](pesquisa/analises/regulamentacao-estadual-df.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Entrevistas
 
