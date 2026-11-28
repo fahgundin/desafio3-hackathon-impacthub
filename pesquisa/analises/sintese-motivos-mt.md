@@ -129,6 +129,8 @@ Medo de dívida / inadimplência anterior ──► nem tenta ─┘
 > Interpretação: basta um elo falhar para o crédito não sair. O mais excluído costuma acumular vários: é pequeno, sem título, com produção diversificada, longe da cidade e sem técnico. Atacar um elo só, por exemplo baixando juros como fazem PR e SC, tende a ter pouco efeito sobre quem está fora.
 
 ## Implicações para a solução
+> O detalhamento, motivo por motivo (o que já existe, o que falta em MT, ideias e matriz), está em `solucoes-por-motivo-mt.md`.
+
 1. **Atacar o processo, não só o produto.** Um "navegador" que acompanhe a cadeia CAF → terra → CAR → projeto → banco, com um agente humano ou comunitário na ponta.
 2. **Garantia para quem não tem título:** aval coletivo, recebíveis de compras públicas e cooperativas, e o FUNDAAF operando como fundo de aval com convênio bancário de verdade.
 3. **Escalar a ATER para projetos de crédito:** projeto técnico assistido por tecnologia, com o extensionista revisando em vez de escrever do zero.

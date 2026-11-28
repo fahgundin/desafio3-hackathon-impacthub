@@ -120,6 +120,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Boas práticas estaduais](pesquisa/analises/boas-praticas-estaduais-credito-af.md) — 12 instrumentos de outros estados comparados com MT (fahgundin)
 - [Queda do Pronaf em MT vs UFs](pesquisa/analises/queda-pronaf-mt-vs-ufs.md) — hipótese DAP→CAF inconclusiva; queda específica de MT, cobertura de 34% (fahgundin)
 - [**Síntese: por que o agricultor familiar de MT não acessa crédito**](pesquisa/analises/sintese-motivos-mt.md) — 6 eixos encadeados e implicações para a solução; ponto de entrada para o pitch (fahgundin)
+- [**Soluções por motivo — MT**](pesquisa/analises/solucoes-por-motivo-mt.md) — o que existe, o que falta em MT e ideias para cada motivo; matriz motivo × solução (fahgundin)
 
 ## Entrevistas
 
