@@ -19,6 +19,7 @@ Como o crédito, o financiamento e o custeio chegam (ou não chegam) a programas
 | E1. Legislação: normas ambientais do crédito rural | O que as normas do CMN e do BCB exigem ou premiam no aspecto ambiental, desde quando, para quem, e que efeito tiveram? | `analises/legislacao-normas-ambientais-credito-rural.md` | Nenhuma: normas são fichas de fonte em `pesquisa/fontes/` |
 | E2. Legislação: Código Florestal na prática | O que o Código Florestal e a lei geral de licenciamento exigem do pequeno produtor, que regras especiais ele tem e onde a implementação trava? | `analises/legislacao-codigo-florestal-na-pratica.md` | Nenhuma |
 | E3. Legislação: exigências ambientais de mercado | Que exigências de compradores e mercados (lei antidesmatamento da UE, moratória da soja, rastreabilidade do gado) chegam ao pequeno produtor? | `analises/legislacao-exigencias-de-mercado.md` | Nenhuma |
+| F. Catálogo de exigências de regularização | Quais documentos e quais impeditivos de regularização, ambientais e fundiários, o pequeno produtor enfrenta, com foco em Norte e Centro-Oeste? | `analises/catalogo-documentos-ambientais.md`, `analises/catalogo-documentos-fundiarios.md`, `analises/mapa-impeditivos-regularizacao.md`, `analises/regularizacao-regiao-norte.md`, `analises/regularizacao-regiao-centro-oeste.md` | Nenhuma: documentos e normas são fichas de fonte em `pesquisa/fontes/` |
 
 Uma iniciativa pertence à frente do seu **núcleo**. As outras frentes a citam pelo caminho da ficha, sem criar outra.
 

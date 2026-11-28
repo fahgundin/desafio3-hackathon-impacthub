@@ -7,6 +7,11 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Pesquisa de patrimonio e papelada (garantias, regularizacao-fundiaria, documentacao, informalidade) — cuasare/claude-code — desde 2026-11-27
 - [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 - [ ] SICOR por município de MT x Censo 2017 (exclusão persiste?) — fahgundin/claude-code (subagente) — desde 2026-11-27
+- [ ] Eixo ambiental F1: catálogo de documentos ambientais e de licenciamento exigidos do pequeno produtor (CAR, PRA, RL/APP, ASV, licença ou dispensa, outorga, certidões): quem emite, quem exige, custo, prazo — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
+- [ ] Eixo ambiental F2: catálogo de documentos fundiários e cadastrais (matrícula, CCIR, ITR, SIGEF, posse, assentamento, contratos, certidões) e o que cada um destrava — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
+- [ ] Eixo ambiental F3: mapa dos impeditivos de regularização que tocam o ambiental (sobreposições, embargos, desmatamento, CAR cancelado, dívida ativa) e como cada um se resolve — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
+- [ ] Eixo ambiental F4: regularização no Norte (AC, AM, AP, PA, RO, RR, TO): exigências, órgãos, documentos e impeditivos típicos do pequeno — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
+- [ ] Eixo ambiental F5: regularização no Centro-Oeste (MT, MS, GO, DF): exigências, órgãos, documentos e impeditivos típicos do pequeno — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 
 ## Concluídas
 
