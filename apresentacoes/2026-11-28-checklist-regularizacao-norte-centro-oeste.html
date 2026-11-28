@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist de regularização</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb; --surface-2: #f3f2ee;
+  --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --border: rgba(11,11,11,0.10);
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --neg: #e34948;
+  --accent-wash: #e8f1fc; --warn-wash: #fdf1e3; --ok-wash: #e6f5ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+    --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+    --accent-wash: #16263a; --warn-wash: #2e2216; --ok-wash: #12281f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+  --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+  --accent-wash: #16263a; --warn-wash: #2e2216; --ok-wash: #12281f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--page); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 80px; }
+.eyebrow { color: var(--muted); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; }
+h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 24px; margin: 56px 0 6px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 0 0 4px; }
+p.lede { color: var(--ink-2); font-size: 18px; max-width: 780px; margin: 0; }
+p.sub { color: var(--ink-2); margin: 0 0 20px; max-width: 780px; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+nav.toc a { font-size: 14px; color: var(--ink-2); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
+nav.toc a:hover { color: var(--ink); border-color: var(--axis); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 28px 0 0; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.tile .v { font-size: 32px; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+.tile .l { color: var(--ink-2); font-size: 14px; margin-top: 6px; }
+.tile .s { color: var(--muted); font-size: 12px; margin-top: 8px; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; min-width: 0; }
+.card .cap { color: var(--ink-2); font-size: 14px; margin: 0 0 14px; }
+.card .src { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
+
+.hbar .row { display: grid; grid-template-columns: minmax(70px, 28%) 1fr 84px; align-items: center; gap: 10px; padding: 3px 0; cursor: default; }
+.hbar .lbl { font-size: 13px; color: var(--ink-2); }
+.hbar .track { position: relative; height: 14px; }
+.hbar .bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; min-width: 2px; }
+.hbar .val { font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 8px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--ink-2); font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+details.tbl { margin-top: 12px; }
+details.tbl summary { font-size: 13px; color: var(--muted); cursor: pointer; }
+
+.doc { background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--s1); border-radius: 12px; padding: 16px; }
+.doc.t2 { border-top-color: var(--s3); }
+.doc.t3 { border-top-color: var(--s2); }
+.doc.t4 { border-top-color: var(--neg); }
+.doc.t5 { border-top-color: var(--axis); }
+.doc .n { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .03em; text-transform: uppercase; }
+.doc ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--ink-2); }
+.doc li { margin: 4px 0; }
+.doc .who { font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filters button { font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--axis); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent-wash); color: var(--ink); border-color: var(--s1); font-weight: 650; }
+tr.hidden { display: none; }
+td.imp { font-weight: 650; min-width: 150px; }
+.pill { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--axis); margin: 1px 4px 1px 0; white-space: nowrap; }
+.pill.no { border-color: var(--s1); }
+.pill.co { border-color: var(--s2); }
+.pill.br { border-color: var(--axis); }
+.pill.la { border-style: dashed; color: var(--muted); }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+ul.clean { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 14px; }
+ul.clean li { margin: 6px 0; }
+.note { background: var(--warn-wash); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+.note b { color: var(--ink); }
+.read { background: var(--accent-wash); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+.read b { color: var(--ink); }
+.tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--ink-2); margin-left: 6px; vertical-align: 2px; font-weight: 500; }
+
+/* checklist */
+.tabs { display: flex; gap: 8px; margin: 0 0 14px; flex-wrap: wrap; }
+.tabs button { font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--axis); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--accent-wash); color: var(--ink); border-color: var(--s1); font-weight: 650; }
+.progress { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font-size: 14px; color: var(--ink-2); }
+.progress .bar { flex: 1; height: 8px; background: var(--grid); border-radius: 4px; overflow: hidden; }
+.progress .fill { height: 100%; width: 0; background: var(--s3); transition: width .15s; }
+ul.check { list-style: none; margin: 0; padding: 0; }
+ul.check li { border-bottom: 1px solid var(--grid); }
+ul.check label { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 10px 2px; cursor: pointer; align-items: start; }
+ul.check input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--s3); }
+ul.check .t { font-size: 15px; }
+ul.check .w { display: block; font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+ul.check .cond { display: inline-block; font-size: 11px; font-weight: 650; padding: 0 7px; border-radius: 999px; border: 1px solid var(--s2); margin-right: 6px; vertical-align: 1px; }
+ul.check input:checked + span .t { color: var(--muted); text-decoration: line-through; }
+.consult { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; margin-top: 14px; }
+.consult div { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; font-size: 13px; color: var(--ink-2); }
+.consult b { display: block; color: var(--ink); font-size: 13.5px; }
+
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--ink); color: var(--surface); font-size: 12px; line-height: 1.4; padding: 6px 9px; border-radius: 6px; max-width: 260px; opacity: 0; transition: opacity .08s; }
+footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 16px; }
+footer code { font-size: 12px; }
+@media (max-width: 640px) { .hbar .row { grid-template-columns: minmax(60px, 26%) 1fr 76px; } }
+@media print {
+  body { background: #fff; color: #000; }
+  nav.toc, .filters, .tabs, #tip { display: none !important; }
+  .card, .doc, .tile { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<main>
+
+<header>
+  <p class="eyebrow">Desafio 3 · Hackathon Impact Hub · eixo ambiental · pesquisa até 28/11/2026</p>
+  <h1>Checklist de regularização do pequeno produtor</h1>
+  <p class="lede">Quais documentos o pequeno produtor precisa reunir, quais impeditivos ambientais e fundiários podem barrá-lo e o que é próprio do Norte e do Centro-Oeste. A página termina num checklist para os dois casos mais comuns: com título e sem título.</p>
+  <nav class="toc" aria-label="Seções">
+    <a href="#docs">Documentos</a>
+    <a href="#impeditivos">Impeditivos</a>
+    <a href="#regioes">Norte e Centro-Oeste</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#solucao">Ligação com a solução</a>
+    <a href="#limites">Limites</a>
+  </nav>
+  <div class="tiles">
+    <div class="tile"><div class="v">33</div><div class="l">documentos nos catálogos: 11 ambientais e de licenciamento e 22 fundiários e cadastrais (o CAR aparece nos dois)</div><div class="s">Catálogos F1 e F2</div></div>
+    <div class="tile"><div class="v">17</div><div class="l">impeditivos mapeados, cada um com como consultar e o que resolve</div><div class="s">Mapa de impeditivos (F3)</div></div>
+    <div class="tile"><div class="v">14</div><div class="l">tipos de comprovante de terra aceitos no CAF; basta um</div><div class="s">Portaria MDA 19/2025, art. 8º</div></div>
+    <div class="tile"><div class="v">03/01/2028</div><div class="l">data em que o Prodes passa a valer para imóveis de até 4 módulos fiscais</div><div class="s">Res. CMN 5.303/2026</div></div>
+  </div>
+</header>
+
+<section id="docs">
+  <h2>1. Os documentos, por tipo</h2>
+  <p class="sub">São cinco famílias de documento. O CAR é o único que aparece em todos os destinos: crédito, juros menores, pagamento ambiental e dispensa de licenciamento.</p>
+  <div class="grid3">
+    <div class="doc">
+      <div class="n">1 · Pessoais e da família</div>
+      <h3>Quem é o produtor</h3>
+      <ul>
+        <li>RG ou CNH e CPF de quem declara e de cada membro com 16 anos ou mais</li>
+        <li>Comprovante de residência em nome de um integrante</li>
+        <li>Prova de renda: IRPF, bloco de produtor, nota fiscal ou autodeclaração (renda familiar abaixo de R$ 82 mil)</li>
+        <li><b>CAF ativo</b> (validade de 3 anos; 5 anos na região Norte)</li>
+      </ul>
+      <div class="who">Exige: CAF e Pronaf. Trava: CPF irregular ou dado divergente entre bases impede concluir o CAF.</div>
+    </div>
+    <div class="doc t2">
+      <div class="n">2 · A terra</div>
+      <h3>Propriedade, posse e contrato</h3>
+      <ul>
+        <li>Matrícula (certidão de inteiro teor), título definitivo, CDRU, CCU</li>
+        <li>Licença de ocupação, requerimento de regularização, TAUS</li>
+        <li>Declaração de ocupação (Anexo V) e de consentimento (Anexo VI)</li>
+        <li>Contrato de arrendamento, parceria, comodato ou meação, e carta de anuência do dono</li>
+      </ul>
+      <div class="who">Exige: CAF (um de 14 comprovantes) e banco. Trava: muita posse não tem registro, e contrato depende da vontade do dono.</div>
+    </div>
+    <div class="doc t3">
+      <div class="n">3 · Cadastros fundiários e fiscais</div>
+      <h3>Imóvel na base do governo</h3>
+      <ul>
+        <li>CCIR (exigido para hipotecar ou arrendar)</li>
+        <li>ITR e quitação dos últimos 5 exercícios (o Pronaf é dispensado)</li>
+        <li>CNIR e SNCR: vinculação cadastral</li>
+        <li>Georreferenciamento e SIGEF, só em atos de registro</li>
+      </ul>
+      <div class="who">Trava: sem vinculação ao CNIR o CCIR pode não ser emitido, e os prazos de vinculação (2021 e 2022) já passaram.</div>
+    </div>
+    <div class="doc t4">
+      <div class="n">4 · Ambientais</div>
+      <h3>CAR e o que vem depois</h3>
+      <ul>
+        <li><b>CAR</b>: recibo, demonstrativo e condição (ativo, pendente, suspenso, cancelado)</li>
+        <li>PRA, termo de compromisso e Prada, se há passivo de Reserva Legal ou APP</li>
+        <li>Autorização de supressão de vegetação (ASV) ou documento equivalente</li>
+        <li>Licença ou declaração de dispensa (Lei 15.190), e Termo de Compromisso Ambiental</li>
+        <li>Outorga de água, em irrigação</li>
+      </ul>
+      <div class="who">Trava: só 9% do CAR do país está validado (MT 21%); a notificação é única e o CAR é cancelado se a correção não vier.</div>
+    </div>
+    <div class="doc t5">
+      <div class="n">5 · Certidões e consultas</div>
+      <h3>Prova de que não há impeditivo</h3>
+      <ul>
+        <li>Consulta de embargo (lista do Ibama)</li>
+        <li>Autos de infração e multas</li>
+        <li>Certidões negativas (Receita, estado, município)</li>
+        <li>Certidão estadual de regularidade ambiental, quando existir</li>
+      </ul>
+      <div class="who">Trava: o pequeno sem assessoria não sabe se está na lista do Ibama. Exigência de Cadin e certidões nos bancos é lacuna.</div>
+    </div>
+  </div>
+  <div class="read"><b>Leitura do time:</b> para quem tem título, o gargalo costuma ser o CAR e o passivo ambiental. Para quem não tem, é provar a posse e ter o CAR do lote ou do perímetro. Em nenhum dos casos o título sozinho resolve: para o pequeno de até 4 módulos, a propriedade é impenhorável, então titular não cria garantia real.</div>
+  <p class="src" style="color:var(--muted);font-size:12px;margin-top:10px">Fontes: catálogos de documentos ambientais e fundiários (pesquisa/eixo-ambiental/analises/), Portaria MDA 19/2025, Res. CMN 4.883/2020, 4.889/2021 e 5.323/2026. Os catálogos marcam como lacuna o custo e o prazo da maioria dos documentos.</p>
+</section>
+
+<section id="impeditivos">
+  <h2>2. Os impeditivos, com a rota de saída</h2>
+  <p class="sub">Doze dos dezessete impeditivos mapeados, os que tocam o ambiental. Filtre por região para ver o que pesa mais no Norte e no Centro-Oeste.</p>
+  <div class="card">
+    <div class="filters" role="group" aria-label="Filtrar por região">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="no" aria-pressed="false">Norte</button>
+      <button type="button" data-f="co" aria-pressed="false">Centro-Oeste</button>
+    </div>
+    <div class="tablewrap"><table id="t-imp">
+      <thead><tr><th>Impeditivo</th><th>Como o produtor consulta</th><th>O que bloqueia</th><th>O que resolve</th><th>Pesa mais em</th></tr></thead>
+      <tbody>
+        <tr data-r="no co br"><td class="imp">CAR não inscrito</td><td>car.gov.br, pelo número ou mapa; app Meu Imóvel Rural</td><td>Crédito, dispensa de licenciamento e PSA</td><td>Inscrição no CAR, com registro simplificado para a pequena propriedade</td><td><span class="pill br">Todo o país</span></td></tr>
+        <tr data-r="no co"><td class="imp">CAR suspenso ou cancelado</td><td>car.gov.br, situação do cadastro</td><td>Crédito, dispensa de licenciamento e PSA</td><td>Projeto de regularização e termo de compromisso para voltar a ativo</td><td><span class="pill no">AM: cerca de 6,5 mil suspensos</span><span class="pill co">MT</span></td></tr>
+        <tr data-r="no co br"><td class="imp">CAR notificado, sem resposta</td><td>car.gov.br e contato com o órgão estadual</td><td>Não veda por si, mas sem resposta a inscrição é cancelada; sem validação não há juros menores</td><td>Responder à notificação; retificar</td><td><span class="pill br">Todo o país: 50% a 80% dos cadastros em análise aguardam o produtor</span></td></tr>
+        <tr data-r="co"><td class="imp">Sobreposição de CAR</td><td>car.gov.br; mapa de sobreposição do Meu Imóvel Rural</td><td>Validação e juros menores; o banco pode não aceitar o CAR</td><td>Retificação do perímetro (mutirões, RetifiCAR)</td><td><span class="pill co">MT: cerca de 30% dos cadastros</span><span class="pill no">PA: cerca de 115 mil em assentamentos federais</span></td></tr>
+        <tr data-r="no co"><td class="imp">Embargo do Ibama</td><td>Dados abertos do Ibama (termos de embargo)</td><td>Crédito no imóvel, se o embargo constar da lista do Ibama</td><td>Pagar multa, protocolar projeto de recuperação e isolar a área (exceção até 30/06/2027); desembargo</td><td><span class="pill no">RO, AM, AC, RR</span><span class="pill co">MT: 8.116 ativos</span></td></tr>
+        <tr data-r="co"><td class="imp">Embargo estadual fora do cadastro do Ibama</td><td>Sem consulta pública da SEMA-MT</td><td>Pela regra lida, não bloqueia o crédito (lacuna de registro)</td><td>Desembargo estadual, PRA com CAR validado ou via judicial</td><td><span class="pill co">MT</span><span class="pill la">interpretação</span></td></tr>
+        <tr data-r="no co"><td class="imp">Terra indígena</td><td>Camada de polígonos da Funai</td><td>Crédito, salvo ao próprio povo; o BNB veta também terra em estudo</td><td>Não há documento do produtor; o banco pode negar mesmo com CAR validado</td><td><span class="pill no">AM, RR, PA</span><span class="pill co">MT</span></td></tr>
+        <tr data-r="no"><td class="imp">Floresta pública não destinada (tipo B)</td><td>Cadastro Nacional de Florestas Públicas, do SFB</td><td>Crédito no imóvel, salvo matriculado ou de até 15 módulos com vegetação nativa</td><td>Matrícula em cartório, ou comprovar vegetação nativa mantida</td><td><span class="pill no">AM, PA, RO, AC</span><span class="pill la">sem hectares</span></td></tr>
+        <tr data-r="no co br"><td class="imp">Supressão após 31/07/2019 (Prodes)</td><td>Sem consulta individual confirmada; o sinal vem do banco</td><td>Crédito de recursos controlados e direcionados; até 4 módulos a partir de 03/01/2028</td><td>ASV, UAS, PRAD, termo do PRA, TAC, laudo ou Termo de Compromisso Ambiental</td><td><span class="pill br">Todo o país</span></td></tr>
+        <tr data-r="no co"><td class="imp">Passivo de Reserva Legal e APP sem PRA</td><td>Órgão estadual; status "em regularização" no CAR</td><td>Impede o imóvel de ser "regular" para a dispensa de licenciamento</td><td>Adesão ao PRA ou Prada e termo de compromisso; ART em RO, PA e TO</td><td><span class="pill co">MT: 3.229 termos em 2025</span><span class="pill no">PA: 1.199</span></td></tr>
+        <tr data-r="no co"><td class="imp">Terra devoluta, gleba pública ou assentamento sem título</td><td>SNCR e SIGEF, via Meu Imóvel Rural; órgão fundiário</td><td>Garantia real; no Pronaf, posseiro e assentado são beneficiários</td><td>Título ou CCIR (Incra, Intermat); Terra Cidadã</td><td><span class="pill no">Norte</span><span class="pill co">MT: 2.138 títulos rurais em 2019-2025</span></td></tr>
+        <tr data-r="no"><td class="imp">Falta do documento extra no bioma Amazônia</td><td>Sem consulta; o produtor leva o documento ao banco</td><td>Contratação em município do bioma</td><td>CAF com posse, matrícula, CCIR ou contrato de ocupação</td><td><span class="pill no">Norte</span><span class="pill co">MT amazônico</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fonte: mapa de impeditivos de regularização (F3), com as fichas de cada norma e base. Ficam de fora do filtro cinco impeditivos: unidade de conservação, quilombo, multas, dívida ativa e proprietário diferente do tomador. Cadin, dívida ativa e quilombo são lacuna: nenhuma norma ou base lida.</p>
+  </div>
+  <div class="note"><b>Ressalva sobre as bases de consulta.</b> As fichas sobre Funai, ICMBio, SFB e a consulta pública do CAR foram escritas a partir de resumos de busca, sem abrir a página oficial, e estão marcadas com confiança baixa. O significado oficial de "suspenso" e "cancelado" no CAR e a consulta ao Prodes por imóvel não foram confirmados.</div>
+</section>
+
+<section id="regioes">
+  <h2>3. Norte e Centro-Oeste em números</h2>
+  <p class="sub">O Norte concentra embargos; Mato Grosso concentra os problemas de CAR e de titulação. Os números abaixo mostram onde o impeditivo ambiental pesa mais.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Embargos do Ibama por 100 estabelecimentos familiares</h3>
+      <p class="cap">Termos ativos, extração de 28/11/2026</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Norte</span><span><i style="background:var(--s2)"></i>Centro-Oeste</span></div>
+      <div id="c-emb"></div>
+      <p class="src">AP, MS, GO e DF não constam da tabela. Em MT, 53% dos 8.116 termos têm menos de 50 ha, mas somam só 4% da área embargada; nenhuma base marca se o embargado é agricultor familiar. Fonte: Ibama, dados abertos, tratados pelo fahgundin.</p>
+    </div>
+    <div class="card">
+      <h3>CAR e PRA por estado</h3>
+      <p class="cap">Situação do cadastro e termos de PRA assinados em 2025</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>UF</th><th>Embargos ativos</th><th>CAR</th><th class="n">Termos de PRA</th></tr></thead>
+        <tbody>
+          <tr><td>MT</td><td>8.116</td><td>21% validado</td><td class="n">3.229</td></tr>
+          <tr><td>MS</td><td>—</td><td>16% validado</td><td class="n">1.552</td></tr>
+          <tr><td>PA</td><td>17.921</td><td>11% validado; 72% com análise iniciada</td><td class="n">1.199</td></tr>
+          <tr><td>RO</td><td>10.903</td><td>31% analisado*</td><td class="n">386*</td></tr>
+          <tr><td>AM</td><td>9.614</td><td>40% analisado*</td><td class="n">3*</td></tr>
+          <tr><td>AC</td><td>4.215</td><td>26% analisado*</td><td class="n">977*</td></tr>
+          <tr><td>RR</td><td>2.264</td><td>1,6% analisado*</td><td class="n">n/i</td></tr>
+          <tr><td>TO</td><td>2.113</td><td>0,4% analisado*</td><td class="n">n/i</td></tr>
+        </tbody>
+      </table></div>
+      <p class="src">*Números transcritos de gráfico do relatório da CPI/PUC-Rio, marcados como "a conferir no PDF". "n/i": não informado. GO, DF e AP sem dado. Fonte: CPI/PUC-Rio, Onde Estamos 2025; Ibama.</p>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="card">
+      <h3>O que é próprio do Norte</h3>
+      <ul class="clean">
+        <li><b>Documento extra no bioma Amazônia:</b> o crédito exige um documento de domínio ou ocupação. A redação lida de 2020 ainda cita a DAP, extinta; o texto vigente não foi lido.</li>
+        <li><b>Reserva Legal de 80%</b> em floresta na Amazônia Legal.</li>
+        <li><b>Prada com ART</b> obrigatória em RO, PA e TO: custo técnico a mais. A versão simplificada para até 4 módulos aparece só em AL, ES e MA.</li>
+        <li><b>CAF não é o gargalo:</b> os CAF ativos somam cerca de 481 mil, contra 480.575 estabelecimentos familiares do Censo (conta relativa). O que trava vem depois: CAR, título e projeto.</li>
+        <li><b>Floresta+ fase 1 aceita possuidor,</b> com CAR inscrito; a fase 2 exige CAR validado.</li>
+        <li>O Pronaf cresceu 92% no Norte de 2021 a 2025; só RO caiu (−8%). A hipótese da fronteira amazônica vale para RO, não para a região toda.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>O que é próprio do Centro-Oeste</h3>
+      <ul class="clean">
+        <li><b>Lei 13.349/2026 (MT):</b> licenciamento simplificado da agricultura familiar, com CAR regular, sem embargo vigente e declaração de conformidade. O limite de área depende de regulamentação não encontrada.</li>
+        <li><b>Decisão do TJMT (31/07/2025):</b> embargo em imóvel de até 4 módulos exige "especial cautela", mas a multa foi mantida.</li>
+        <li><b>Garantia:</b> o FUNDAAF, de MT, exige título ou certidão do Intermat; a linha estadual de GO exige comprovante de propriedade.</li>
+        <li><b>Titulação:</b> 2.138 títulos rurais em MT de 2019 a 2025 (TJMT); a imprensa cita 551 escrituras em 2026, números não reconciliados.</li>
+        <li><b>Pantanal:</b> nenhuma regra própria nem dado de CAR, titulação ou crédito. Lacuna.</li>
+        <li>O CAF de MT passou de 34% de cobertura (fev/2025) para cerca de 58% (out/2026).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="checklist">
+  <h2>4. O checklist</h2>
+  <p class="sub">Dois casos típicos do pequeno produtor. Marque o que já tem; o progresso fica no seu navegador. Os itens vêm das normas e dos catálogos acima.</p>
+  <div class="card">
+    <div class="tabs" role="tablist" aria-label="Situação do produtor">
+      <button type="button" role="tab" id="tab-com" aria-selected="true" aria-controls="lista" data-case="com">Com título (matrícula, CCIR ou ITR)</button>
+      <button type="button" role="tab" id="tab-sem" aria-selected="false" aria-controls="lista" data-case="sem">Sem título (posse, assentamento, arrendamento)</button>
+    </div>
+    <div class="progress"><span id="prog-txt">0 de 0</span><div class="bar"><div class="fill" id="prog-fill"></div></div></div>
+    <ul class="check" id="lista" role="tabpanel" aria-labelledby="tab-com"></ul>
+
+    <div class="consult">
+      <div><b>Situação do CAR</b>car.gov.br, pelo número do recibo. O app Meu Imóvel Rural também checa impedimentos do manual de crédito.</div>
+      <div><b>Embargo</b>Dados abertos do Ibama (termos de embargo). O arquivo bruto traz CPF e nome: consulte, mas não guarde.</div>
+      <div><b>Quilombo, terra indígena, unidade de conservação</b>Bases da Funai e do ICMBio; para quilombo, não há base pública confirmada.</div>
+    </div>
+    <p class="src">Fontes: análises de regularização no Norte e no Centro-Oeste, catálogos de documentos e mapa de impeditivos. Este checklist é um resumo de pesquisa, não orientação oficial: o banco e a Rede CAF decidem o que aceitam. Itens marcados "lacuna" não têm fonte confirmada.</p>
+  </div>
+</section>
+
+<section id="solucao">
+  <h2>5. Ligação com a solução</h2>
+  <p class="sub">O checklist mostra o que uma ferramenta de apoio ao pequeno produtor e a quem o atende poderia fazer. São hipóteses de desenho do time.</p>
+  <div class="card">
+    <div class="tablewrap"><table>
+      <thead><tr><th>A ferramenta poderia</th><th>Porque</th><th>Elo com o ambiental</th></tr></thead>
+      <tbody>
+        <tr><td><b>Montar o checklist certo</b> pelo caso do produtor (com título, sem título, assentado, arrendatário) e pela UF</td><td>Os documentos mudam por condição, e no Norte há o documento extra do bioma Amazônia</td><td>Evita que o pequeno chegue ao banco sem o CAR ou sem o documento de posse</td></tr>
+        <tr><td><b>Checar impeditivos antes do banco:</b> situação do CAR, embargo, sobreposição, supressão após 2019</td><td>O pequeno sem assessoria não sabe se está na lista do Ibama nem se o CAR foi suspenso</td><td>Mantém o crédito condicionado ao ambiental sem excluir por falta de informação</td></tr>
+        <tr><td><b>Avisar da notificação do CAR</b> e do cancelamento</td><td>De 50% a 80% dos cadastros em análise aguardam o produtor</td><td>Mais CAR validado, base do PSA, dos juros menores e da dispensa de licenciamento</td></tr>
+        <tr><td><b>Apontar o documento que resolve</b> cada pendência (ASV, PRAD, termo do PRA, TAC, Termo de Compromisso Ambiental)</td><td>O Prodes chega ao pequeno em 03/01/2028 e a exceção do embargo acaba em 30/06/2027</td><td>Recomposição e regularização do passivo, em vez de bloqueio</td></tr>
+        <tr><td><b>Apoiar o intermediário</b> (técnico, sindicato, OSC, cooperativa)</td><td>Os modelos que funcionam têm um agente local; o Amazonas mantém um balcão com CAF, CAR e projeto no mesmo lugar</td><td>Escala o apoio à regularização ambiental</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Todas as colunas além da primeira são leituras do time. Fontes: mapa de impeditivos, regularização no Norte e no Centro-Oeste, regularização como porta de entrada.</p>
+  </div>
+</section>
+
+<section id="limites">
+  <h2>6. Limites e o que falta</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Limites desta pesquisa</h3>
+      <ul class="clean">
+        <li>Custo e prazo da maioria dos documentos: nenhuma fonte lida.</li>
+        <li>Herança e inventário (imóvel de falecido), Cadin e dívida ativa no crédito, quilombos: lacuna.</li>
+        <li>Números de CAR de AC, AM, AP, RO, RR e TO vêm de gráfico, a conferir no PDF.</li>
+        <li>O prazo de 31/12/2025 para aderir ao PRA, no caso de até 4 módulos, veio de resumo da lei e precisa ser conferido no texto literal.</li>
+        <li>O manual de crédito rural consolidado não foi aberto: a aplicação de alguns itens ao Pronaf é inferência.</li>
+        <li>Não há dado de quantos pequenos foram barrados por cada impeditivo.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Próximos passos sugeridos</h3>
+      <ul class="clean">
+        <li>Validar o checklist com um gerente de banco e um técnico de ATER do Norte e de MT.<span class="tag">hipótese</span></li>
+        <li>Conferir o texto literal da Lei 12.651, art. 29, § 4º.<span class="tag">conferir</span></li>
+        <li>Obter a regulamentação da Lei 13.349/2026 e a lista de documentos do licenciamento simplificado.<span class="tag">lacuna</span></li>
+        <li>Levantar, por banco, o que se exige além do manual (BB, Basa, Sicoob, bancos estaduais).<span class="tag">lacuna</span></li>
+        <li>Testar o checklist com produtores em um território piloto de MT.<span class="tag">hipótese</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>, pasta <code>pesquisa/eixo-ambiental/analises/</code>: <code>catalogo-documentos-ambientais</code>, <code>catalogo-documentos-fundiarios</code>, <code>mapa-impeditivos-regularizacao</code>, <code>regularizacao-regiao-norte</code>, <code>regularizacao-regiao-centro-oeste</code> (gui-magalhaes), com dados de <code>pesquisa/dados/ibama/</code> (fahgundin). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>. Leituras do time e o checklist são hipóteses de pesquisa, não orientação oficial.
+</footer>
+</main>
+
+<script>
+(function () {
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+
+  // ---- gráfico de barras: embargos por 100 estabelecimentos familiares ----
+  var emb = [
+    ['Roraima', 17.3, 'no', '2.264 embargos'],
+    ['Rondônia', 14.7, 'no', '10.903 embargos'],
+    ['Amazonas', 13.7, 'no', '9.614 embargos'],
+    ['Acre', 13.6, 'no', '4.215 embargos'],
+    ['Mato Grosso', 9.9, 'co', '8.116 embargos'],
+    ['Pará', 7.5, 'no', '17.921 embargos'],
+    ['Tocantins', 4.7, 'no', '2.113 embargos']
+  ];
+  var max = 20;
+  var f = function (v) { return v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }); };
+  var html = '<div class="hbar">' + emb.map(function (d) {
+    var color = d[2] === 'co' ? 'var(--s2)' : 'var(--s1)';
+    var tip = esc(d[0]) + ': <b>' + f(d[1]) + ' por 100</b><br>' + esc(d[3]);
+    return '<div class="row" data-tip="' + esc(tip) + '"><span class="lbl">' + esc(d[0]) + '</span><span class="track"><span class="bar" style="width:' + (d[1] / max * 100) + '%;background:' + color + '"></span></span><span class="val">' + f(d[1]) + '</span></div>';
+  }).join('') + '</div>';
+  html += '<details class="tbl"><summary>Ver tabela</summary><div class="tablewrap"><table><thead><tr><th>UF</th><th class="n">Por 100 estab.</th><th>Termos ativos</th></tr></thead><tbody>' +
+    emb.map(function (d) { return '<tr><td>' + esc(d[0]) + '</td><td class="n">' + f(d[1]) + '</td><td>' + esc(d[3].replace(' embargos', '')) + '</td></tr>'; }).join('') + '</tbody></table></div></details>';
+  document.getElementById('c-emb').innerHTML = html;
+
+  // ---- filtro de impeditivos ----
+  var buttons = document.querySelectorAll('.filters button');
+  var rows = document.querySelectorAll('#t-imp tbody tr');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var k = b.getAttribute('data-f');
+      rows.forEach(function (r) {
+        var rs = r.getAttribute('data-r').split(' ');
+        r.classList.toggle('hidden', k !== 'todos' && rs.indexOf(k) === -1);
+      });
+    });
+  });
+
+  // ---- checklist ----
+  var items = {
+    com: [
+      ['RG ou CNH e CPF do declarante e dos membros com 16 anos ou mais', 'Para o CAF e o crédito. CPF irregular ou dado divergente impede concluir o CAF.'],
+      ['Comprovante de residência em nome de um integrante', 'Para o CAF.'],
+      ['Prova da terra: matrícula, CCIR ou ITR', 'Um dos 14 comprovantes do CAF. Para hipotecar, o CCIR é exigido.'],
+      ['Prova de renda: IRPF, bloco de produtor, nota fiscal ou autodeclaração', 'Autodeclaração vale para renda familiar abaixo de R$ 82 mil.'],
+      ['CAF ativo', 'Obrigatório para o Pronaf. Validade de 3 anos; 5 anos na região Norte.'],
+      ['CAR inscrito, sem embargo e sem sobreposição que bloqueie a validação', 'Piso do crédito. CAR analisado dá juros menores, mas o desconto não vale para o Pronaf.'],
+      ['Certidão de cartório (documento de domínio)', '<span class="cond">Bioma Amazônia</span>Exigência adicional do crédito em municípios do bioma. O texto vigente do manual não foi lido.'],
+      ['Documento sobre supressão de vegetação após 31/07/2019: ASV, UAS, PRAD, termo do PRA, TAC, laudo ou Termo de Compromisso Ambiental', '<span class="cond">Se houve supressão</span>Verificação para imóvel de até 4 módulos a partir de 03/01/2028.'],
+      ['PRA ou Prada e termo de compromisso, com ART', '<span class="cond">Se há passivo</span>ART é obrigatória em RO, PA e TO.'],
+      ['Projeto técnico ou proposta de crédito', 'Em MT, em geral elaborado pela Empaer.'],
+      ['GTA e registro sanitário; registro de agroindústria', '<span class="cond">Se vende animal ou produto processado</span>Lacuna de fonte: vem de análise estadual sem ficha própria.'],
+      ['Garantia: CCIR para hipoteca, ou garantia pessoal em linhas do Pronaf que a aceitam', 'O FUNDAAF (MT) exige título ou certidão do Intermat.']
+    ],
+    sem: [
+      ['RG ou CNH e CPF do declarante e dos membros com 16 anos ou mais', 'Para o CAF e o crédito.'],
+      ['Comprovante de residência em nome de um integrante', 'Para o CAF. Quem mora em terra de terceiros pode não ter conta em nome da família (hipótese).'],
+      ['Comprovante de posse: autodeclaração de ocupação (Anexo V) ou declaração de consentimento (Anexo VI)', 'Um dos 14 comprovantes do CAF. A declaração de ocupação exige não ser proprietário e 12 meses de ocupação.'],
+      ['Contrato escrito ou carta de anuência do dono', '<span class="cond">Arrendatário, parceiro, comodatário</span>Não precisa de registro em cartório. Dispensado para posseiro com posse registrada no CAF.'],
+      ['Documento do Incra ou do órgão estadual no lugar do título', '<span class="cond">Assentado</span>O tipo exato por assentamento não foi conferido no manual consolidado.'],
+      ['CAF ativo', 'Obrigatório para o Pronaf. No Pronaf B, o CAF basta para provar o vínculo com a terra; nas demais linhas, o banco decide.'],
+      ['CAR do lote ou do perímetro do assentamento', 'Aceito em todas as linhas do Pronaf para assentados. Perímetros coletivos ficam sujeitos ao Prodes em 03/01/2028.'],
+      ['Documento de ocupação, protocolo estadual ou requerimento de regularização', '<span class="cond">Bioma Amazônia</span>Exigência adicional; para terra da União, o requerimento de regularização.'],
+      ['Documento sobre supressão de vegetação após 31/07/2019', '<span class="cond">Se houve supressão</span>ASV, UAS, PRAD, termo do PRA, TAC, laudo ou Termo de Compromisso Ambiental.'],
+      ['Relação do Incra ou declaração do gestor da unidade de conservação', '<span class="cond">Pronaf A, A/C ou povos tradicionais</span>Para povos tradicionais em unidade, o nome no CAR da unidade ou na base do ICMBio.'],
+      ['Garantia pessoal, quando a linha a aceita', 'Sem título ou CCIR não há hipoteca.'],
+      ['Possuidor com CAR inscrito pode entrar no Floresta+ fase 1', '<span class="cond">Pagamento ambiental</span>A fase 2 exige CAR validado.']
+    ]
+  };
+  var current = 'com';
+  var ul = document.getElementById('lista');
+  var txt = document.getElementById('prog-txt');
+  var fill = document.getElementById('prog-fill');
+  var key = function (c) { return 'checklist-regularizacao-' + c; };
+  var load = function (c) { try { return JSON.parse(localStorage.getItem(key(c))) || {}; } catch (e) { return {}; } };
+  var save = function (c, s) { try { localStorage.setItem(key(c), JSON.stringify(s)); } catch (e) { /* sem armazenamento: segue sem salvar */ } };
+
+  function render() {
+    var state = load(current);
+    ul.innerHTML = items[current].map(function (it, i) {
+      return '<li><label><input type="checkbox" data-i="' + i + '"' + (state[i] ? ' checked' : '') + '><span><span class="t">' + esc(it[0]) + '</span><span class="w">' + it[1] + '</span></span></label></li>';
+    }).join('');
+    ul.setAttribute('aria-labelledby', 'tab-' + current);
+    update();
+  }
+  function update() {
+    var boxes = ul.querySelectorAll('input[type=checkbox]');
+    var n = 0; boxes.forEach(function (b) { if (b.checked) n++; });
+    txt.textContent = n + ' de ' + boxes.length + ' itens marcados';
+    fill.style.width = (boxes.length ? n / boxes.length * 100 : 0) + '%';
+  }
+  ul.addEventListener('change', function (e) {
+    if (!e.target.matches('input[type=checkbox]')) return;
+    var s = load(current); s[e.target.getAttribute('data-i')] = e.target.checked; save(current, s); update();
+  });
+  document.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      current = b.getAttribute('data-case');
+      document.querySelectorAll('.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  render();
+
+  // ---- tooltip ----
+  var tip = document.getElementById('tip');
+  document.addEventListener('mousemove', function (e) {
+    var t = e.target.closest ? e.target.closest('[data-tip]') : null;
+    if (!t) { tip.style.opacity = 0; return; }
+    tip.innerHTML = t.getAttribute('data-tip');
+    var x = e.clientX + 14, y = e.clientY + 14, r = tip.getBoundingClientRect();
+    if (x + r.width > window.innerWidth - 8) x = e.clientX - r.width - 14;
+    if (y + r.height > window.innerHeight - 8) y = e.clientY - r.height - 14;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.style.opacity = 1;
+  });
+})();
+</script>
+</body>
+</html>
