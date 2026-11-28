@@ -5,6 +5,7 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 ## Em andamento
 
 - [ ] Pesquisa de patrimonio e papelada (garantias, regularizacao-fundiaria, documentacao, informalidade) — cuasare/claude-code — desde 2026-11-27
+- [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 
 ## Concluídas
 
