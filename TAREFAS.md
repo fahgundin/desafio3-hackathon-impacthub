@@ -12,6 +12,7 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Eixo ambiental B: subsídios e pagamentos por resultado ambiental (PSA, Bolsa Verde, Floresta+, ICMS ecológico, CPR Verde, carbono) — gui-magalhaes/claude-code (subagente) — desde 2026-11-27
 - [ ] Eixo ambiental C: OSCs e fundos que apoiam a transição sustentável, como se financiam e dificuldades — gui-magalhaes/claude-code (subagente) — desde 2026-11-27
 - [ ] Eixo ambiental D: regularização (CAR, PRA, título, licenças) como porta de entrada para crédito e pagamentos ambientais — gui-magalhaes/claude-code (subagente) — desde 2026-11-27
+- [ ] Regulamentação estadual das 27 UFs (terras, CAR/PRA, ATER, fundos, agroindústria, nota fiscal, compras públicas) cruzada com SICOR, CAF e Censo — fahgundin/claude-code (subagentes por região) — desde 2026-11-28
 
 ## Concluídas
 
