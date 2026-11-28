@@ -136,6 +136,11 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Carrer et al. 2018](pesquisa/fontes/2018-carrer-credito-ilp-anpec.md) — motivos de produtores de SP sem crédito (cuasare)
 - [Schinatto e Carrara 2021](pesquisa/fontes/2021-schinatto-carrara-pronaf-assentamento-primavera.md) — Pronaf em assentamento de Rondonópolis-MT (cuasare)
 - [Copetti 2008](pesquisa/fontes/2008-copetti-pronaf-alegria-rs.md) — por que agricultores de Alegria-RS não acessam o Pronaf (cuasare)
+- [Maranhão — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-ma-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Piauí — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-pi-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Ceará — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-ce-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Rio Grande do Norte — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-rn-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Paraíba — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-pb-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Barreiras
 
@@ -168,6 +173,11 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Iniciativas vs exclusão, municípios de MT](pesquisa/analises/iniciativas-vs-exclusao-mt.md) — iniciativas chegam menos onde falta crédito; 58% do CAF é de assentados; municípios esquecidos (fahgundin)
 - [O que há por trás de "Outro motivo"](pesquisa/analises/outro-motivo-censo-2006.md) — definição do IBGE, cruzamentos e hipóteses; confiança baixa nas hipóteses (cuasare)
 - [HTML: por que o agricultor familiar não fez financiamento](pesquisa/analises/motivos-sem-financiamento.html) — gráficos e pontos em aberto; gerado por scripts/gerar-html-motivos.py (cuasare)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar no Maranhão](pesquisa/analises/regulamentacao-estadual-ma.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar no Piauí](pesquisa/analises/regulamentacao-estadual-pi.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar no Ceará](pesquisa/analises/regulamentacao-estadual-ce.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar no Rio Grande do Norte](pesquisa/analises/regulamentacao-estadual-rn.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar na Paraíba](pesquisa/analises/regulamentacao-estadual-pb.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Entrevistas
 
