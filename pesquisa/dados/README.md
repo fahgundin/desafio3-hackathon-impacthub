@@ -38,6 +38,14 @@ Tipologia: `Total`, `Agricultura familiar - sim`, `Agricultura familiar - não` 
 | sicor_mt_programa_subprograma | `ProgramaSubprogramaRegiaoUF` | Contratos e valores de custeio, investimento, comercialização e industrialização em MT, por mês, programa, subprograma e fonte, de 2020 em diante |
 
 Detalhes da API que o script já contorna: espaços devem ir como `%20` (não `+`), `$skip=0` provoca HTTP 500 e páginas acima de cerca de 5.000 registros também.
+| sicor_ufs_pronaf / sicor_ufs_pronaf_anual | Microdados SICOR (arquivos), não a API | Contratos e valor do Pronaf e do Pronaf Custeio por UF, mensal e anual, 2020–2026. Gerado por `scripts/comparar_ufs_pronaf.py`. Diverge cerca de 7% da API, com a mesma tendência |
+
+## mda/ — CAF e DAP ativos (planilhas de transparência do MDA)
+
+- `caf_dap_ativos_por_uf.csv`: CAFs e DAPs válidos por UF ao longo do tempo.
+- `cobertura_caf_por_uf.csv`: cobertura = documentos válidos ÷ estabelecimentos familiares do Censo 2017.
+
+Os dois são gerados por `scripts/comparar_ufs_pronaf.py --caf <pasta>`. As planilhas brutas (21 arquivos) e os microdados do SICOR (cerca de 420 MB) **não são versionados**. O script indica de onde baixá-los.
 
 ## tratados/
 

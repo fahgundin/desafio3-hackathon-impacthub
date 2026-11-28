@@ -94,6 +94,9 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Pronaf Mulher 2025/26 (MDA)](pesquisa/fontes/2026-mda-plano-safra-25-26-pronaf-mulher.md) — +106%; mulheres com 41% das operações (fahgundin)
 - [CPI 2025, CAR por estado](pesquisa/fontes/2025-cpi-onde-estamos-car-relatorio-estados.md) — validação do CAR: ES 65%, MT 21% (fahgundin)
 - [PL 2213/2025, FGO Pronaf](pesquisa/fontes/2025-camara-pl-2213-fgo-pronaf.md) — até R$ 500 mi em garantias; situação não confirmada (fahgundin)
+- [BCB SICOR microdados, Pronaf por UF](pesquisa/fontes/2026-bcb-sicor-microdados-pronaf-ufs.md) — Pronaf por UF 2020–2026; MT é a pior UF, −34% (fahgundin)
+- [Suspensão do Plano Safra fev/2025](pesquisa/fontes/2025-mf-suspensao-plano-safra-equalizacao.md) — Selic, LOA, Pronaf Custeio poupado (fahgundin)
+- [Inadimplência Pronaf vs agro (imprensa)](pesquisa/fontes/2026-imprensa-inadimplencia-pronaf.md) — cerca de 3% no BB contra cerca de 7% no agro; confiança baixa (fahgundin)
 
 ## Barreiras
 
@@ -105,7 +108,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Dados oficiais MT (IBGE + BCB)](pesquisa/dados/README.md) — CSVs reprodutíveis via scripts/coletar_dados_mt.py (fahgundin)
 - [Resumo em tabelas — MT](pesquisa/dados/tratados/resumo_mt.md) — todas as tabelas geradas por scripts/analisar_dados_mt.py (fahgundin)
 - [Censo Agro 2017 e 2006, Brasil e regiões](pesquisa/dados/censo-agro-2017-README.md) — 24 CSVs (brutos SIDRA e derivados com fórmula): perfil, taxa de financiamento, motivos de 2006, demanda reprimida; scripts/censo-agro-2017-*.py (gui-magalhaes)
-
+- [Pronaf por UF e cobertura CAF](pesquisa/dados/bcb/sicor_ufs_pronaf_anual.csv) — séries por UF e cobertura CAF/DAP em pesquisa/dados/mda/, via scripts/comparar_ufs_pronaf.py (fahgundin)
 
 ## Análises
 
@@ -115,6 +118,8 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Plataformas existentes para o pequeno produtor e o que ainda falta](pesquisa/analises/plataformas-existentes-pequeno-produtor.md) — 19 iniciativas comparadas por categoria (regularização, gestão, crédito, outros apoios), barreiras atacadas e 7 lacunas de mercado; confiança média (gui-magalhaes)
 - [Panorama nacional do produtor: perfil, financiamento e motivos](pesquisa/analises/panorama-nacional-perfil-produtor.md) — ramo, área e região (Censo 2017), taxa de crédito, motivos de 2006 ordenados pela taxonomia, demanda reprimida e comparação com MT (gui-magalhaes)
 - [Boas práticas estaduais](pesquisa/analises/boas-praticas-estaduais-credito-af.md) — 12 instrumentos de outros estados comparados com MT (fahgundin)
+- [Queda do Pronaf em MT vs UFs](pesquisa/analises/queda-pronaf-mt-vs-ufs.md) — hipótese DAP→CAF inconclusiva; queda específica de MT, cobertura de 34% (fahgundin)
+- [**Síntese: por que o agricultor familiar de MT não acessa crédito**](pesquisa/analises/sintese-motivos-mt.md) — 6 eixos encadeados e implicações para a solução; ponto de entrada para o pitch (fahgundin)
 
 ## Entrevistas
 
