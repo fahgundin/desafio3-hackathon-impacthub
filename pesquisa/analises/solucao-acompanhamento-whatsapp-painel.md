@@ -7,7 +7,7 @@ criado: 2026-11-28
 atualizado: 2026-11-28
 status: rascunho
 confianca: media
-fontes: [2006-ibge-sidra-motivos-nao-obtencao-financiamento, 2026-govbr-servico-acesso-pronaf, 2025-govbr-servico-inscricao-caf, 2025-mda-portaria-19-caf, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2026-cmn-embargos-credito-rural, 2026-ibama-termos-de-embargo, 2025-cpi-onde-estamos-car-relatorio-completo, 2026-sentinelarural-observatorio-mt-car, 2025-agenciagov-internet-rural-pnad, 2025-mobiletime-tic-domicilios-2025, 2025-agenciagov-contrata-brasil-paa, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2025-embrapa-raimundo-assistente-whatsapp, 2026-azapai-raimundo-pagina, 2026-meta-precos-whatsapp-business, 2026-meta-termos-whatsapp-business-platform, 2017-ibge-censo-agropecuario, 2025-cmn-voto-82-prodes-escalonamento]
+fontes: [2025-cna-retificar-cop30, 2026-broto-agricultura-familiar, 2006-ibge-sidra-motivos-nao-obtencao-financiamento, 2026-govbr-servico-acesso-pronaf, 2025-govbr-servico-inscricao-caf, 2025-mda-portaria-19-caf, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2026-cmn-embargos-credito-rural, 2026-ibama-termos-de-embargo, 2025-cpi-onde-estamos-car-relatorio-completo, 2026-sentinelarural-observatorio-mt-car, 2025-agenciagov-internet-rural-pnad, 2025-mobiletime-tic-domicilios-2025, 2025-agenciagov-contrata-brasil-paa, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2025-embrapa-raimundo-assistente-whatsapp, 2026-azapai-raimundo-pagina, 2026-meta-precos-whatsapp-business, 2026-meta-termos-whatsapp-business-platform, 2017-ibge-censo-agropecuario, 2025-cmn-voto-82-prodes-escalonamento]
 tags: [solucao, burocracia, assistencia-tecnica, documentacao, educacao-financeira, regularizacao-fundiaria, whatsapp, mato-grosso]
 ---
 
@@ -96,6 +96,58 @@ Ainda não decidido pelo time. Sugestões do agente, a conferir em registro de m
 | **Trilha do Crédito** | A jornada em etapas, com alguém guiando |
 | **Roça Pronta** | Pronta para pedir crédito |
 | **Ponte** | Liga o agricultor a quem o leva ao banco |
+
+### Validação da variante "plataforma de adequação ambiental" (28/11/2026)
+Ideia testada: *"plataforma que ajuda pequenos produtores rurais a se adequarem à legislação ambiental e a obter a documentação necessária"*. A validação é de mesa, contra os dados do repositório. Ainda não houve entrevista.
+
+**Veredito:** válida, com ajustes de foco e de momento. Ataca um problema real e sem dono. Mas a barreira ambiental ainda não é a que barra a maioria hoje; vira barreira geral em 2028 (`regularizacao-credito-e-meio-ambiente`).
+
+**O que sustenta:**
+- **Prazo concreto.** A partir de 03/01/2028, imóveis de até 4 módulos fiscais passam pela checagem do Prodes [2026-bcb-mcr-2-9-impedimentos-atualizacao-756]. 85% dos imóveis "potencialmente impedidos" são pequenos [2025-cmn-voto-82-prodes-escalonamento].
+- **Problema sem dono:**
+  - Só cerca de 9% do CAR do país está validado.
+  - Em vários estados, 50% a 80% dos cadastros em análise aguardam o produtor, e a notificação é única [2025-cpi-onde-estamos-car-relatorio-completo].
+  - Em MT, 64% dos cadastros têm sobreposição relevante e 18% estão suspensos ou pendentes [2026-sentinelarural-observatorio-mt-car].
+- **Avisar funciona:** SP (FaleCAR) e o Acre (contato ativo) avançaram avisando o produtor [2025-cpi-onde-estamos-car-relatorio-completo].
+- **Ganho ambiental e elo com o clima:** o PRA e o PRAD recompõem APP e Reserva Legal, e o CAR abre a porta para PSA e Floresta+ (`regularizacao-credito-e-meio-ambiente`).
+
+**O que enfraquece:**
+- **Hoje o ambiental barra poucos.** Basta o CAR inscrito, e o embargo atinge cerca de 59 mil pessoas físicas, concentradas na fronteira amazônica [2026-ibama-termos-de-embargo]. As barreiras com mais evidência são medo de dívida, burocracia e falta de alguém na ponta.
+- **Urgência baixa até 2028.** É difícil engajar o produtor ou fazê-lo pagar antes de sentir a dor.
+- **A plataforma não faz o trabalho técnico:**
+  - PRA e PRAD exigem técnico (catálogo de gui-magalhaes);
+  - corrigir sobreposição exige georreferenciamento e, às vezes, o vizinho;
+  - a validação depende da análise do estado.
+- **Só o ambiental é estreito demais para o crédito.** Para o Pronaf, o agricultor também precisa de CAF, cuja cobertura é de 30% a 58% no Sul, Sudeste e Centro-Oeste, e de documento da terra.
+- **Já há quem atue:**
+  - RetifiCAR (CNA/Senar): 5.658 atendidos e 454 validados, com consultor pago pela CNA;
+  - serviços de CAR no Broto;
+  - Sentinela Rural (relatórios pagos por imóvel);
+  - consultorias e Emater.
+  - Nenhum deles integra a jornada até o crédito para o pequeno (`plataformas-existentes-pequeno-produtor`).
+
+**Ajustes adotados nesta proposta:**
+1. **Escopo:** de "adequação ambiental" para **"prontidão documental para crédito e regularização ambiental"**. Um checklist único com CAF, documento da terra, CAR, embargo e Prodes, em que cada documento tem um motivo claro: destravar o crédito.
+2. **Gancho de urgência:** *"seu crédito pode ser bloqueado em 2028; regularize agora"*, somado à exceção dos embargos pequenos, que vale até 30/06/2027.
+3. **Público inicial:**
+   - pequenos de até 4 módulos fiscais em áreas sob Prodes: Amazônia, norte de MT e Araguaia;
+   - famílias com CAR suspenso ou pendente.
+4. **Pessoa no processo:** a plataforma faz triagem, checklist, alertas e encaminhamento. O técnico (Empaer, sindicato, cooperativa ou consultor credenciado) faz o PRA, o PRAD e o projeto. É o desenho "WhatsApp + painel" acima.
+5. **Métricas:**
+   - cadastros sem pendência;
+   - termos de PRA assinados;
+   - embargos com saída encaminhada;
+   - hectares em recuperação;
+   - contratos de crédito liberados.
+
+**Perguntas para as entrevistas:**
+- O produtor sabe a situação do próprio CAR? Já recebeu notificação?
+- Ele sabe do prazo de 2028? Isso o faria agir agora?
+- Alguém já teve crédito negado por CAR, embargo ou documento da terra?
+- Quanto paga hoje a despachante ou consultor de CAR?
+- A Empaer ou o sindicato usaria uma ferramenta que organiza a fila de regularização?
+
+> Interpretação: como "plataforma ambiental" isolada, a ideia chega cedo e sozinha. Como **plataforma de prontidão para o crédito que começa pela regularização ambiental e documental, com um técnico no processo**, ela ataca a burocracia hoje, antecipa a trava de 2028 e liga crédito e clima.
 
 ## Cruzamentos
 - **Barreiras:** `burocracia` e `documentacao` (checklist e prazos), `assistencia-tecnica` (painel do intermediário), `educacao-financeira` e medo de dívida (escalar para uma pessoa), `regularizacao-fundiaria` (CAR, embargo, Prodes).

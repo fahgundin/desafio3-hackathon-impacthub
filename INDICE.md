@@ -523,6 +523,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Chatbot no WhatsApp para a papelada, foco no idoso](pesquisa/analises/solucao-chatbot-whatsapp-publico-idoso.md) — público, regras, restrições e hipóteses de solução; direção em discussão (cuasare)
 - [Teste do RAImundo](pesquisa/analises/teste-raimundo-documentacao.md) — acertos e falhas (omitiu CAR e Pronaf B); um único teste (cuasare)
 - [Proposta: WhatsApp + painel para acompanhar o acesso ao crédito (nome provisório)](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md) — ficha da família com duas janelas (agricultor no WhatsApp, intermediário no painel), checagens automáticas e alertas de prazo; complementa o chatbot de cuasare; hipóteses a validar (fahgundin)
+- [Validação da ideia "plataforma de adequação ambiental" e ajustes](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#validação-da-variante-plataforma-de-adequação-ambiental-28112026) — válida com ajustes: prontidão documental para crédito + regularização, gancho de 2028, técnico no processo; seção da proposta WhatsApp + painel (fahgundin)
 
 ## Entrevistas
 
