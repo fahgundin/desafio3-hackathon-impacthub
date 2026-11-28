@@ -7,7 +7,7 @@ criado: 2026-11-28
 atualizado: 2026-11-28
 status: rascunho
 confianca: media
-fontes: [2025-cna-retificar-cop30, 2026-broto-agricultura-familiar, 2006-ibge-sidra-motivos-nao-obtencao-financiamento, 2026-govbr-servico-acesso-pronaf, 2025-govbr-servico-inscricao-caf, 2025-mda-portaria-19-caf, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2026-cmn-embargos-credito-rural, 2026-ibama-termos-de-embargo, 2025-cpi-onde-estamos-car-relatorio-completo, 2026-sentinelarural-observatorio-mt-car, 2025-agenciagov-internet-rural-pnad, 2025-mobiletime-tic-domicilios-2025, 2025-agenciagov-contrata-brasil-paa, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2025-embrapa-raimundo-assistente-whatsapp, 2026-azapai-raimundo-pagina, 2026-meta-precos-whatsapp-business, 2026-meta-termos-whatsapp-business-platform, 2017-ibge-censo-agropecuario, 2025-cmn-voto-82-prodes-escalonamento]
+fontes: [2025-bcb-proagro-resumo-instrucoes, 2025-cna-retificar-cop30, 2026-broto-agricultura-familiar, 2006-ibge-sidra-motivos-nao-obtencao-financiamento, 2026-govbr-servico-acesso-pronaf, 2025-govbr-servico-inscricao-caf, 2025-mda-portaria-19-caf, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2026-cmn-embargos-credito-rural, 2026-ibama-termos-de-embargo, 2025-cpi-onde-estamos-car-relatorio-completo, 2026-sentinelarural-observatorio-mt-car, 2025-agenciagov-internet-rural-pnad, 2025-mobiletime-tic-domicilios-2025, 2025-agenciagov-contrata-brasil-paa, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2025-embrapa-raimundo-assistente-whatsapp, 2026-azapai-raimundo-pagina, 2026-meta-precos-whatsapp-business, 2026-meta-termos-whatsapp-business-platform, 2017-ibge-censo-agropecuario, 2025-cmn-voto-82-prodes-escalonamento]
 tags: [solucao, burocracia, assistencia-tecnica, documentacao, educacao-financeira, regularizacao-fundiaria, whatsapp, mato-grosso]
 ---
 
@@ -127,7 +127,7 @@ Ideia testada: *"plataforma que ajuda pequenos produtores rurais a se adequarem 
   - Nenhum deles integra a jornada até o crédito para o pequeno (`plataformas-existentes-pequeno-produtor`).
 
 **Ajustes adotados nesta proposta:**
-1. **Escopo:** de "adequação ambiental" para **"prontidão documental para crédito e regularização ambiental"**. Um checklist único com CAF, documento da terra, CAR, embargo e Prodes, em que cada documento tem um motivo claro: destravar o crédito.
+1. **Escopo: todos os documentos, não só os ambientais** (decisão do autor, 28/11/2026). A plataforma cobre a **prontidão documental completa para o crédito**. A regularização ambiental é uma das camadas. Ver a tabela "Escopo documental" abaixo.
 2. **Gancho de urgência:** *"seu crédito pode ser bloqueado em 2028; regularize agora"*, somado à exceção dos embargos pequenos, que vale até 30/06/2027.
 3. **Público inicial:**
    - pequenos de até 4 módulos fiscais em áreas sob Prodes: Amazônia, norte de MT e Araguaia;
@@ -139,6 +139,28 @@ Ideia testada: *"plataforma que ajuda pequenos produtores rurais a se adequarem 
    - embargos com saída encaminhada;
    - hectares em recuperação;
    - contratos de crédito liberados.
+
+### Escopo documental: todos os documentos, em camadas
+O checklist da família segue a ordem em que os documentos destravam o crédito. Esta nota não repete o detalhe de cada documento (emissor, base legal, custo, onde trava). Para isso, ver:
+- [catálogo de documentos fundiários e cadastrais](../eixo-ambiental/analises/catalogo-documentos-fundiarios.md) (gui-magalhaes);
+- [catálogo de documentos ambientais](../eixo-ambiental/analises/catalogo-documentos-ambientais.md) (gui-magalhaes);
+- [barreira de documentação](../barreiras/documentacao.md) (cuasare).
+
+| Camada | Documentos | Quando é exigido | Onde emite (MT) |
+|---|---|---|---|
+| **1. Pessoais** | RG ou CNH, CPF regular de todos os membros com mais de 16 anos, comprovante de residência, certidões de nascimento e casamento; declarações étnicas ou certidão da Fundação Palmares (indígenas e quilombolas) | Sempre. Um CPF irregular ou um dado divergente entre bases trava o CAF da família [2025-mda-portaria-19-caf] | Receita, cartório, Poupatempo/Ganha Tempo |
+| **2. Enquadramento** | **CAF ativo** (validade de 3 anos; 5 no Norte), com comprovante de renda ou autodeclaração abaixo de R$ 82 mil [2025-mda-portaria-19-caf] | Sempre, para o Pronaf | Rede CAF: Empaer, sindicato, prefeitura |
+| **3. Terra** | Um entre 14 comprovantes para o CAF. Para o banco: matrícula, título ou CDRU/CCU, contrato de arrendamento, parceria ou comodato, declaração de posse, CCIR, ITR, georreferenciamento no Sigef, inventário se o imóvel está em nome de falecido | Sempre um comprovante. Título e matrícula pesam para garantia real e investimento | Cartório, Intermat, Incra, Receita |
+| **4. Ambientais** | CAR ativo, sem suspensão nem cancelamento; ausência de embargo no Ibama; PRA e termo de compromisso; PRAD; ASV/UAS; licença ou dispensa da atividade; outorga de água | CAR e embargo: sempre. Prodes: a partir de 2028 para até 4 módulos fiscais. Os demais, conforme o imóvel e a atividade | SEMA-MT, Ibama |
+| **5. Fiscais e de venda** | Inscrição estadual de produtor, nota fiscal (NFA-e em MT), certidões negativas | Para comprovar renda e vender formalmente. O Proagro exige nota fiscal [2025-bcb-proagro-resumo-instrucoes] | Sefaz-MT |
+| **6. Sanitários** | Vacinação e GTA para animais; registro da agroindústria (SIM, SIE ou SUSAF) | Para quem cria animais ou processa alimentos; sem eles, não há venda formal nem comprovação de renda | INDEA-MT, prefeitura |
+| **7. Crédito** | Projeto técnico ou proposta, nome sem restrição, situação de dívidas anteriores (Desenrola Rural), seguro (Proagro: plantio dentro do Zarc) | Na hora do pedido | ATER, banco ou cooperativa |
+
+> Interpretação: as camadas 1 a 3 são a base de todo pedido. A 4 é obrigatória em parte hoje e cresce em 2028. As camadas 5 e 6 dependem da atividade, mas são as que transformam a produção em renda comprovada. Um checklist com tudo isso, filtrado pelo perfil da família (atividade, tipo de posse, região), é o núcleo da plataforma.
+
+**LACUNA:**
+- quais documentos de cada camada podem ser checados automaticamente (bases públicas) e quais só com o documento enviado pela família;
+- o custo e o prazo de cada documento em MT; o catálogo de gui-magalhaes traz parte disso.
 
 **Perguntas para as entrevistas:**
 - O produtor sabe a situação do próprio CAR? Já recebeu notificação?
