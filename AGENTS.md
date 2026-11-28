@@ -6,6 +6,7 @@ Vários integrantes trabalham aqui com seus próprios agentes (Claude Code, Code
 
 ## 1. Contexto da pesquisa
 
+- **Linha central do projeto:** `PROJETO.md` descreve a solução que o time está construindo (software para o pequeno produtor se adequar à legislação ambiental e obter documentos, com frente do produtor pelo WhatsApp e frente do consultor). **Pesquisas, análises e conclusões se orientam por ele.**
 - **Foco atual:** agricultores (com ênfase em agricultura familiar e pequenos produtores) que **não conseguem acesso a crédito** para seu empreendimento.
 - **Objetivo:** mapear a **abrangência de motivos** (barreiras), documentar com fontes, cruzar informações e produzir análises que embasem uma solução para o hackathon.
 - **Idioma:** português do Brasil em todos os documentos, commits e nomes de arquivos (sem acentos nos nomes de arquivos).
@@ -18,6 +19,7 @@ Se o foco mudar, atualize esta seção no mesmo commit em que a mudança for dec
 ```
 AGENTS.md                 ← este arquivo (fonte da verdade das regras)
 CLAUDE.md                 ← só aponta para AGENTS.md
+PROJETO.md                ← linha central do projeto; orienta pesquisa e análises
 README.md                 ← visão geral para humanos
 pesquisa/
   fontes/                 ← uma ficha por fonte (relatório, artigo, base de dados, entrevista)
@@ -99,7 +101,7 @@ tags: [garantias, pronaf, regularizacao-fundiaria]
 
 ## 6. Como um agente deve trabalhar aqui
 
-1. Leia `AGENTS.md`, `TAREFAS.md`, `INDICE.md` e `DECISOES.md` antes de qualquer tarefa.
+1. Leia `AGENTS.md`, `PROJETO.md`, `TAREFAS.md`, `INDICE.md` e `DECISOES.md` antes de qualquer tarefa.
 2. Verifique se a fonte/barreira já existe (busque em `pesquisa/`) antes de criar uma nova — **atualize em vez de duplicar**.
 3. Ao criar arquivo, adicione uma linha em `INDICE.md` na seção correspondente.
 4. Ao terminar, informe ao humano: o que foi criado/alterado, fontes usadas, lacunas encontradas.
@@ -107,6 +109,7 @@ tags: [garantias, pronaf, regularizacao-fundiaria]
 6. Prefira Markdown puro (tabelas, listas). Gráficos/planilhas vão em `pesquisa/dados/` ou `pesquisa/analises/` com o arquivo-fonte versionado.
    **Apresentações** formuladas a partir dos dados (páginas HTML, slides) vão em `apresentacoes/`, com nome `AAAA-MM-DD-titulo-curto.ext`. Uma apresentação não é fonte: todo número nela precisa existir numa nota de `pesquisa/`, e ela deve listar as notas de origem. Hipóteses e conclusões sugeridas aparecem marcadas como tal. Registre cada apresentação em `INDICE.md`, na seção "Apresentações".
 7. **Expanda para vários agentes sempre que possível.** Se a ferramenta permitir subagentes, divida a tarefa em frentes independentes e rode-as em paralelo (ex.: um subagente por categoria de plataforma, por barreira ou por tipo de fonte). Os subagentes seguem todas as regras deste arquivo. O agente principal revisa o resultado, atualiza `INDICE.md`/`TAREFAS.md` e faz os commits, para que vários processos não mexam no git ao mesmo tempo.
+8. **Oriente o trabalho pelo `PROJETO.md`.** Em toda análise, a seção `## Implicações para a solução` diz o que o achado significa para o projeto: o que sustenta, o que contradiz e o que falta testar. Prefira pesquisar as perguntas em aberto listadas lá. O `PROJETO.md` não é fonte de dado: fatos continuam com ficha em `pesquisa/fontes/`.
 
 ## 7. Taxonomia inicial de barreiras (expanda conforme a pesquisa)
 

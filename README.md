@@ -2,6 +2,7 @@
 
 Repositório de pesquisa do time sobre **barreiras de acesso ao crédito para agricultores** (foco em agricultura familiar e pequenos produtores).
 
+- **Linha central do projeto:** [PROJETO.md](PROJETO.md)
 - Regras de colaboração (humanos e agentes de IA): [AGENTS.md](AGENTS.md)
 - Índice do conteúdo: [INDICE.md](INDICE.md)
 - Decisões do time: [DECISOES.md](DECISOES.md)
