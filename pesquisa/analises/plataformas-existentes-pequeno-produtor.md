@@ -127,3 +127,7 @@ Lacunas de mercado, ou seja, o que nenhuma plataforma encontrada resolve bem par
 - **LACUNA:** limites e regras do Proagro Mais (cobertura, garantia de renda mínima), requisitos do NFF fora do ES, funcionamento do módulo de CAR pré-preenchido e condições da contratação digital do Pronaf no BB não foram verificados.
 - Duas páginas relevantes (BB Pronaf custeio e Receita sobre o LCDPR) só puderam ser lidas parcialmente.
 - Os dados de conectividade são da população rural em geral, não de beneficiários do crédito.
+
+## Comentários
+
+- (cuasare/claude-code, 2026-11-28): há ferramentas para montar a proposta (por exemplo, Digi Agro Sicredi) e o Meu Imóvel Rural ganhou o painel "Tô em Dia?". Ver [software-acesso-credito-sintese](software-acesso-credito-sintese.md).
