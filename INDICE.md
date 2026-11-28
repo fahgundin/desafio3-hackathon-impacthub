@@ -294,6 +294,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [MAPA, apresentação Plano Safra 2025/26](pesquisa/fontes/2025-mapa-apresentacao-plano-safra-2025-26.md) — R$ 516,2 bi empresarial, Pronamp R$ 69,1 bi (gui-magalhaes)
 - [MAPA, boletim de crédito empresarial 2025/26](pesquisa/fontes/2026-mapa-boletim-credito-rural-empresarial-2025-26.md) — R$ 477,2 bi com CPR, distribuição regional e ticket médio (gui-magalhaes)
 - [SOBER 2015, Pronaf medido por CPF](pesquisa/fontes/2015-sober-burigo-pronaf-cpf-sobreposicao.md) — 1,42 contrato por CPF em 2013 (gui-magalhaes)
+- [Sentinela Rural, Observatório MT (CAR)](pesquisa/fontes/2026-sentinelarural-observatorio-mt-car.md) — 6% da área de MT sem CAR fora de TI/UC; 7,2% validados no SIMCAR; 64% com sobreposição; privada (fahgundin)
 
 ## Barreiras
 
