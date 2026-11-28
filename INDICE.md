@@ -439,6 +439,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Lei 13.349/2026 (MT): licenciamento ambiental simplificado para agricultores familiares e pequenos produtores](pesquisa/fontes/2026-mt-lei-13349-licenciamento-simplificado-af.md) — - **Art. (gui-magalhaes)
 - [Mato Grosso — outorga de uso de água e cadastro de uso insignificante (resultados de busca, 2026)](pesquisa/fontes/2026-mt-sema-outorga-uso-insignificante.md) — Em MT, a outorga de uso de água está ligada à Lei estadual 11.088/2020 e ao Decreto 336/2007, segundo os trechos de busca. (gui-magalhaes)
 - [SFB, Cadastro Nacional de Florestas Públicas (florestas públicas não destinadas, base para a vedação do MCR 2-9 item 14)](pesquisa/fontes/2026-sfb-cnfp-florestas-publicas-nao-destinadas.md) — O CNFP reúne as florestas públicas da União, dos estados, dos municípios e do Distrito Federal. (gui-magalhaes)
+- [Incra, CNIR e vinculação cadastral do imóvel rural](pesquisa/fontes/2026-incra-cnir-vinculacao-imovel-rural.md) — base CNIR (Incra e Receita); prazos de vinculação de 2021 e 2022 já vencidos; leitura por resumo automático (gui-magalhaes)
 
 ## Barreiras
 
@@ -581,6 +582,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Mapa dos impeditivos de regularização que tocam o ambiental: o que é, quem identifica, como o produtor consulta e o que resolve](pesquisa/eixo-ambiental/analises/mapa-impeditivos-regularizacao.md) — frente F3: 17 impeditivos (sobreposições, embargos, Prodes, CAR cancelado, passivo, multas) com norma, como consultar, o que bloqueia e a rota de saída; magnitudes no Norte e Centro-Oeste (gui-magalhaes)
 - [Regularização na Região Centro-Oeste: exigências, documentos e impeditivos do pequeno produtor por UF (MT, MS, GO, DF)](pesquisa/eixo-ambiental/analises/regularizacao-regiao-centro-oeste.md) — frente F5: MT, MS, GO e DF; órgãos, CAR e PRA, Lei 13.349/2026, embargos, Prodes de 2028 e checklist de documentos com e sem título (gui-magalhaes)
 - [Regularização ambiental e fundiária do pequeno produtor na Região Norte, por UF](pesquisa/eixo-ambiental/analises/regularizacao-regiao-norte.md) — frente F4: AC, AM, AP, PA, RO, RR e TO; órgãos, CAR e PRA, exigências do bioma Amazônia, checklist de documentos com e sem título; confiança baixa (gui-magalhaes)
+- [Catálogo de documentos fundiários e cadastrais do pequeno produtor](pesquisa/eixo-ambiental/analises/catalogo-documentos-fundiarios.md) — frente F2: 22 documentos com tipo, emissor, base legal, quem exige e onde trava; os 14 comprovantes de terra do CAF; conjunto de documentos por condição do produtor; norma x banco (gui-magalhaes)
 
 ## Apresentações
 
