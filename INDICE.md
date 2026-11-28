@@ -440,6 +440,13 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Mato Grosso — outorga de uso de água e cadastro de uso insignificante (resultados de busca, 2026)](pesquisa/fontes/2026-mt-sema-outorga-uso-insignificante.md) — Em MT, a outorga de uso de água está ligada à Lei estadual 11.088/2020 e ao Decreto 336/2007, segundo os trechos de busca. (gui-magalhaes)
 - [SFB, Cadastro Nacional de Florestas Públicas (florestas públicas não destinadas, base para a vedação do MCR 2-9 item 14)](pesquisa/fontes/2026-sfb-cnfp-florestas-publicas-nao-destinadas.md) — O CNFP reúne as florestas públicas da União, dos estados, dos municípios e do Distrito Federal. (gui-magalhaes)
 - [Incra, CNIR e vinculação cadastral do imóvel rural](pesquisa/fontes/2026-incra-cnir-vinculacao-imovel-rural.md) — base CNIR (Incra e Receita); prazos de vinculação de 2021 e 2022 já vencidos; leitura por resumo automático (gui-magalhaes)
+- [2021-ipea-perfil-dirigentes-agricultura-familiar](pesquisa/fontes/2021-ipea-perfil-dirigentes-agricultura-familiar.md) — Ipea: idade e escolaridade de quem dirige a agricultura familiar, 2006 e 2017 (cuasare)
+- [2019-agenciabrasil-campo-mais-velho](pesquisa/fontes/2019-agenciabrasil-campo-mais-velho.md) — envelhecimento e escolaridade dos produtores no Censo 2017 (cuasare)
+- [2026-meta-precos-whatsapp-business](pesquisa/fontes/2026-meta-precos-whatsapp-business.md) — preços das mensagens de serviço do WhatsApp Business (cuasare)
+- [2026-meta-termos-whatsapp-business-platform](pesquisa/fontes/2026-meta-termos-whatsapp-business-platform.md) — restrição a provedores de IA no WhatsApp Business (cuasare)
+- [2026-azapai-raimundo-pagina](pesquisa/fontes/2026-azapai-raimundo-pagina.md) — página atual do assistente RAImundo (cuasare)
+- [2026-anthropic-visao-geral-modelos-claude](pesquisa/fontes/2026-anthropic-visao-geral-modelos-claude.md) — entradas aceitas pelos modelos Claude (cuasare)
+- [2026-time-teste-raimundo-whatsapp](pesquisa/fontes/2026-time-teste-raimundo-whatsapp.md) — teste do time com o RAImundo, caso inventado (cuasare)
 
 ## Barreiras
 
@@ -460,6 +467,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Censo Agro por UF: crédito, ATER e motivos da AF](pesquisa/dados/README.md) — censo2017_ufs_af_credito_ater.csv e censo2006_ufs_af_motivos.csv, via scripts/coletar_censo_ufs.py (fahgundin)
 - [SICOR/MDCR Brasil, região e UF](pesquisa/dados/sicor-README.md) — contratos e valor por safra, UF, programa, finalidade, faixa de valor e produto, 2022/23 a 2026/27; scripts/sicor-*.py (gui-magalhaes)
 - [Embargos do Ibama em MT (agregados)](pesquisa/dados/ibama/README.md) — resumo e por município, cruzados com crédito AF e CAF, via scripts/agregar_embargos_ibama_mt.py; CSV bruto não versionado (dado pessoal) (fahgundin)
+- [Teste do RAImundo, transcrição](pesquisa/dados/teste-raimundo-2026-11-28.md) — três respostas sobre documentação da terra, caso inventado (cuasare)
 
 ## Análises
 
@@ -512,6 +520,8 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [software-score-e-fintechs-rurais](pesquisa/analises/software-score-e-fintechs-rurais.md) — Score rural, CPR digital, garantias, gestão, Open Finance e investimento: o que o setor privado oferece ao agricultor familiar (cuasare)
 - [Embargos x crédito da AF no Brasil](pesquisa/analises/embargos-brasil-credito.md) — 92 mil embargos ativos, 93% da área na Amazônia Legal; relação negativa no país (UF −0,41), mas some dentro das regiões: embargo não explica onde falta crédito (fahgundin)
 - [Regularização impede o crédito? E o que dá ao meio ambiente](pesquisa/analises/regularizacao-credito-e-meio-ambiente.md) — por tipo (ambiental, fundiária, documental): barra grupos específicos, não a maioria; ambiental vira trava em 2028; efeito ambiental de PRA, PRAD, ASV, licença, outorga etc. (fahgundin)
+- [Chatbot no WhatsApp para a papelada, foco no idoso](pesquisa/analises/solucao-chatbot-whatsapp-publico-idoso.md) — público, regras, restrições e hipóteses de solução; direção em discussão (cuasare)
+- [Teste do RAImundo](pesquisa/analises/teste-raimundo-documentacao.md) — acertos e falhas (omitiu CAR e Pronaf B); um único teste (cuasare)
 
 ## Entrevistas
 
