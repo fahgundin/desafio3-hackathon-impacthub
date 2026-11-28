@@ -8,7 +8,6 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 - [ ] SICOR por município de MT x Censo 2017 (exclusão persiste?) — fahgundin/claude-code (subagente) — desde 2026-11-27
 - [ ] Panorama nacional: perfil do pequeno produtor (atividade, área, região), motivos de não obter crédito (Censo Agro) e volume de crédito rural/Pronaf (SICOR, nível Brasil/região; MT fica com fahgundin) — gui-magalhaes/claude-code — desde 2026-11-27
-- [ ] Eixo ambiental C: OSCs e fundos que apoiam a transição sustentável, como se financiam e dificuldades — gui-magalhaes/claude-code (subagente) — desde 2026-11-27
 - [ ] Eixo ambiental E1: normas ambientais do crédito rural (MCR 2-9, resoluções CMN sobre Amazônia, desmatamento, bônus por CAR e práticas sustentáveis, responsabilidade socioambiental dos bancos) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Eixo ambiental E2: Código Florestal na prática (CAR, PRA, APP, Reserva Legal, regras para até 4 módulos fiscais, Lei 15.190/2025 de licenciamento; só nível federal, estados ficam com fahgundin) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Eixo ambiental E3: exigências ambientais de mercado que chegam ao produtor (EUDR, moratória da soja, rastreabilidade do gado) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
@@ -27,3 +26,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Eixo ambiental B: subsídios e pagamentos por resultado ambiental (PSA, Bolsa Verde, Floresta+, ICMS ecológico, CPR Verde, carbono) — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Eixo ambiental D: regularização (CAR, PRA, título, licenças) como porta de entrada para crédito e pagamentos ambientais — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Eixo ambiental A: crédito verde no crédito rural (Pronaf Floresta/Agroecologia/Bioeconomia, RenovAgro/ABC+, bônus do Plano Safra, Fundo Clima) — gui-magalhaes/claude-code (subagente) — 2026-11-28
+- [x] Eixo ambiental C: OSCs e fundos que apoiam a transição sustentável, como se financiam e dificuldades — gui-magalhaes/claude-code (subagente) — 2026-11-28
