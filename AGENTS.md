@@ -1,0 +1,120 @@
+# AGENTS.md — Guia para agentes de IA (e humanos)
+
+Este repositório organiza a pesquisa do time para o **Desafio 3 do Hackathon Impact Hub**.
+Vários integrantes trabalham aqui com seus próprios agentes (Claude Code, Codex, Cursor, Copilot, Gemini etc.).
+**Todo agente que abrir este repositório deve seguir estas regras.** Elas existem para que o trabalho de pessoas diferentes se encaixe sem conflito.
+
+## 1. Contexto da pesquisa
+
+- **Foco atual:** agricultores (com ênfase em agricultura familiar e pequenos produtores) que **não conseguem acesso a crédito** para seu empreendimento.
+- **Objetivo:** mapear a **abrangência de motivos** (barreiras), documentar com fontes, cruzar informações e produzir análises que embasem uma solução para o hackathon.
+- **Idioma:** português do Brasil em todos os documentos, commits e nomes de arquivos (sem acentos nos nomes de arquivos).
+
+Se o foco mudar, atualize esta seção no mesmo commit em que a mudança for decidida.
+
+## 2. Estrutura do repositório
+
+```
+AGENTS.md                 ← este arquivo (fonte da verdade das regras)
+CLAUDE.md                 ← só aponta para AGENTS.md
+README.md                 ← visão geral para humanos
+pesquisa/
+  fontes/                 ← uma ficha por fonte (relatório, artigo, base de dados, entrevista)
+  barreiras/              ← um arquivo por barreira/motivo de falta de acesso ao crédito
+  dados/                  ← dados brutos ou tratados (CSV/JSON) + README de origem
+  analises/               ← análises que cruzam fontes, barreiras e dados
+  entrevistas/            ← relatos de campo (anonimizados)
+INDICE.md                 ← índice de tudo que existe; atualize sempre que criar arquivo
+DECISOES.md               ← registro de decisões do time (append-only)
+```
+
+Não crie pastas novas no nível raiz sem registrar a decisão em `DECISOES.md`.
+
+## 3. Convenções de arquivos
+
+- **Nomes:** `kebab-case`, sem acentos, sem espaços. Ex.: `pesquisa/barreiras/falta-de-garantias.md`.
+- **Fontes:** `pesquisa/fontes/AAAA-orgao-titulo-curto.md`. Ex.: `2023-bcb-relatorio-cidadania-financeira.md`.
+- **Toda nota começa com front matter YAML:**
+
+```yaml
+---
+titulo: Falta de garantias reais
+tipo: barreira          # fonte | barreira | analise | dado | entrevista
+autor: nome-da-pessoa   # quem (humano) está responsável
+agente: claude-code     # ferramenta usada, ou "humano"
+criado: 2026-11-27
+atualizado: 2026-11-27
+status: rascunho        # rascunho | revisao | consolidado
+confianca: media        # baixa | media | alta  (ver seção 4)
+fontes: [2023-bcb-relatorio-cidadania-financeira]   # ids = nomes dos arquivos em pesquisa/fontes/
+tags: [garantias, pronaf, regularizacao-fundiaria]
+---
+```
+
+### Modelos
+
+**Ficha de fonte** (`pesquisa/fontes/`): front matter + seções `## Referência` (autor, ano, link, data de acesso), `## Resumo`, `## Dados-chave` (números com página/tabela), `## Barreiras relacionadas`, `## Limitações`.
+
+**Barreira** (`pesquisa/barreiras/`): `## Descrição`, `## Evidências` (cada item cita a fonte `[id-da-fonte]`), `## Quem é mais afetado` (região, gênero, renda, perfil), `## Barreiras relacionadas`, `## Possíveis soluções/alavancas`, `## Lacunas` (o que ainda não sabemos).
+
+**Análise** (`pesquisa/analises/`): `## Pergunta`, `## Método`, `## Achados`, `## Cruzamentos` (quais barreiras/fontes/dados foram combinados), `## Implicações para a solução`, `## Limitações`.
+
+## 4. Regras de rigor (obrigatórias)
+
+1. **Nada sem fonte.** Toda afirmação factual ou número precisa de uma fonte registrada em `pesquisa/fontes/`. Use a citação `[id-da-fonte]`.
+2. **Não invente.** Se o agente não encontrou o dado, escreva `**LACUNA:**` e descreva o que falta. Nunca preencha com estimativas sem marcá-las como `**ESTIMATIVA:**` e explicar o cálculo.
+3. **Links reais.** Registre URL e data de acesso. Se não conseguiu abrir a fonte, diga isso na ficha.
+4. **Confiança:**
+   - `alta` — dado oficial/primário (BCB, IBGE/Censo Agro, MDA, CONAB, IPEA, BNDES) ou estudo revisado por pares.
+   - `media` — relatório de ONG, think tank, imprensa especializada, várias fontes secundárias concordando.
+   - `baixa` — fonte única secundária, relato isolado, opinião.
+5. **Separe fato de interpretação.** Em análises, use `> Interpretação:` para inferências do time/agente.
+6. **Entrevistas:** sem nomes reais, CPF, telefone ou localização exata. Use `entrevistado-01`, município/UF no máximo.
+7. **Dados:** todo arquivo em `pesquisa/dados/` precisa de um `README` ou cabeçalho dizendo origem, data de extração e tratamento aplicado.
+
+## 5. Fluxo de trabalho com Git (para evitar conflitos)
+
+1. **Antes de começar:** `git pull --rebase origin main`.
+2. **Trabalhe em arquivos novos sempre que possível.** Conflitos acontecem quando duas pessoas editam o mesmo arquivo; prefira criar `barreiras/x.md` a editar uma lista gigante.
+3. **Arquivos compartilhados** (`INDICE.md`, `DECISOES.md`, `AGENTS.md`): edições pequenas, só *adicione linhas*, não reordene nem reformate o que já existe.
+4. **Commits pequenos e frequentes**, mensagem no formato:
+   ```
+   <tipo>(<area>): <descrição curta>
+   ```
+   Tipos: `fonte`, `barreira`, `analise`, `dados`, `entrevista`, `docs`, `estrutura`.
+   Ex.: `fonte(bcb): adiciona relatório de cidadania financeira 2023`.
+5. **Depois de commitar:** `git pull --rebase origin main && git push origin main`. Se houver conflito, resolva preservando o conteúdo de **ambos** os lados; nunca descarte trabalho alheio.
+6. **Proibido:** `git push --force`, reescrever histórico já publicado, apagar arquivos de outra pessoa sem registrar em `DECISOES.md`.
+7. Mudanças grandes ou estruturais: abra uma branch `nome/assunto` e um PR.
+
+## 6. Como um agente deve trabalhar aqui
+
+1. Leia `AGENTS.md`, `INDICE.md` e `DECISOES.md` antes de qualquer tarefa.
+2. Verifique se a fonte/barreira já existe (busque em `pesquisa/`) antes de criar uma nova — **atualize em vez de duplicar**.
+3. Ao criar arquivo, adicione uma linha em `INDICE.md` na seção correspondente.
+4. Ao terminar, informe ao humano: o que foi criado/alterado, fontes usadas, lacunas encontradas.
+5. Não altere as regras deste arquivo sem pedido explícito de um humano do time; quando alterar, registre em `DECISOES.md`.
+6. Prefira Markdown puro (tabelas, listas). Gráficos/planilhas vão em `pesquisa/dados/` ou `pesquisa/analises/` com o arquivo-fonte versionado.
+
+## 7. Taxonomia inicial de barreiras (expanda conforme a pesquisa)
+
+Use estes ids como `tags`/nomes de arquivo para manter consistência:
+
+| id | Categoria |
+|---|---|
+| `garantias` | Falta de garantias reais / bens para alienar |
+| `regularizacao-fundiaria` | Falta de título da terra, posse irregular, CAR/CCIR |
+| `documentacao` | CAF/DAP, CPF irregular, falta de documentos |
+| `historico-credito` | Score baixo, ausência de histórico, nome negativado |
+| `endividamento` | Dívidas anteriores, inadimplência rural |
+| `burocracia` | Exigências, prazos, projeto técnico, complexidade |
+| `assistencia-tecnica` | Falta de ATER para elaborar projetos |
+| `distancia-bancaria` | Ausência de agências/correspondentes, conectividade |
+| `educacao-financeira` | Desconhecimento de linhas (Pronaf etc.) e de como acessar |
+| `risco-climatico` | Perdas por clima, falta de seguro agrícola |
+| `desenho-produto` | Linhas inadequadas ao ciclo/valor da produção |
+| `custo-juros` | Taxas e custos efetivos altos fora de programas |
+| `discriminacao` | Gênero, raça, povos tradicionais, jovens |
+| `informalidade` | Produção/comercialização informal, sem comprovação de renda |
+| `aversao-risco-banco` | Bancos preferem grandes produtores; spread/custo operacional |
+| `comercializacao` | Falta de mercado garantido para pagar o crédito |
