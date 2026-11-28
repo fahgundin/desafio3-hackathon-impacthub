@@ -570,3 +570,4 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 
 - [Por que o agricultor familiar não chega ao crédito](apresentacoes/2026-11-28-panorama-credito-agricultura-familiar.html) — página HTML com perfil, acesso, motivos, caso MT, o que já existe e seis sugestões de conclusão (gui-magalhaes)
 - [Seção 6 "O que os estados regulam"](apresentacoes/2026-11-28-panorama-credito-agricultura-familiar.html#estados) — acrescentada à apresentação acima: 27 UFs × crédito, CAF e Pronaf, a partir de regulamentacao-estadual-27-ufs (fahgundin)
+- [Regularização é o elo entre crédito e clima](apresentacoes/2026-11-28-legislacao-ambiental-credito-clima.html) — página HTML sobre legislação ambiental do crédito, Código Florestal, mercado, PSA e OSCs, e a ligação da solução com o tema climático; conclusões marcadas como hipótese (gui-magalhaes)

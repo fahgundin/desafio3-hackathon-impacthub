@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crédito, clima e regularização</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb; --surface-2: #f3f2ee;
+  --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --border: rgba(11,11,11,0.10);
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --neg: #e34948;
+  --neutral-bar: #c3c2b7; --accent-wash: #e8f1fc; --warn-wash: #fdf1e3; --ok-wash: #e6f5ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+    --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+    --neutral-bar: #4a4a46; --accent-wash: #16263a; --warn-wash: #2e2216; --ok-wash: #12281f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+  --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+  --neutral-bar: #4a4a46; --accent-wash: #16263a; --warn-wash: #2e2216; --ok-wash: #12281f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--page); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 80px; }
+.eyebrow { color: var(--muted); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; }
+h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 24px; margin: 56px 0 6px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 0 0 4px; }
+p.lede { color: var(--ink-2); font-size: 18px; max-width: 780px; margin: 0; }
+p.sub { color: var(--ink-2); margin: 0 0 20px; max-width: 780px; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+nav.toc a { font-size: 14px; color: var(--ink-2); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
+nav.toc a:hover { color: var(--ink); border-color: var(--axis); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 28px 0 0; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.tile .v { font-size: 32px; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+.tile .l { color: var(--ink-2); font-size: 14px; margin-top: 6px; }
+.tile .s { color: var(--muted); font-size: 12px; margin-top: 8px; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; min-width: 0; }
+.card .cap { color: var(--ink-2); font-size: 14px; margin: 0 0 14px; }
+.card .src { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
+
+.hbar .row { display: grid; grid-template-columns: minmax(96px, 36%) 1fr 84px; align-items: center; gap: 10px; padding: 3px 0; cursor: default; }
+.hbar .lbl { font-size: 13px; color: var(--ink-2); line-height: 1.25; }
+.hbar .track { position: relative; height: 14px; }
+.hbar .bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; min-width: 2px; }
+.hbar .val { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--ink); text-align: right; }
+.hbar .row.hl .lbl { color: var(--ink); font-weight: 600; }
+
+details.tbl { margin-top: 12px; }
+details.tbl summary { font-size: 13px; color: var(--muted); cursor: pointer; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 8px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--ink-2); font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+td.c { white-space: nowrap; }
+
+/* três portas */
+.gates { display: grid; grid-template-columns: 1fr 28px 1.4fr; gap: 10px; align-items: stretch; }
+.proof { background: var(--accent-wash); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.proof ul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; color: var(--ink-2); }
+.proof li { margin: 4px 0; }
+.arrowcol { display: grid; place-items: center; color: var(--muted); font-size: 22px; }
+.gate-list { display: grid; gap: 10px; }
+.gate { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--s1); border-radius: 10px; padding: 12px 14px; }
+.gate.g2 { border-left-color: var(--s2); }
+.gate.g3 { border-left-color: var(--s3); }
+.gate b { display: block; font-size: 15px; }
+.gate span { font-size: 13px; color: var(--ink-2); }
+.climate { margin-top: 12px; text-align: center; padding: 12px; border: 1px dashed var(--axis); border-radius: 10px; font-weight: 600; font-size: 15px; }
+
+/* linha do tempo */
+.tl { position: relative; margin: 0; padding: 0 0 0 26px; list-style: none; }
+.tl::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--axis); }
+.tl li { position: relative; padding: 0 0 16px; }
+.tl li::before { content: ""; position: absolute; left: -26px; top: 5px; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 3px solid var(--s1); }
+.tl li.futuro::before { border-color: var(--neg); background: var(--surface); }
+.tl .when { font-weight: 650; font-size: 15px; font-variant-numeric: tabular-nums; }
+.tl .what { color: var(--ink-2); font-size: 14px; margin-top: 2px; }
+.chip { display: inline-block; font-size: 11px; font-weight: 650; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--axis); color: var(--ink); margin-right: 6px; vertical-align: 1px; }
+.chip.veda { border-color: var(--neg); }
+.chip.premia { border-color: var(--s3); }
+.chip.exige { border-color: var(--s1); }
+.chip.escalona { border-color: var(--s2); }
+
+/* datas de corte */
+.cuts { position: relative; margin: 8px 0 4px; padding: 34px 0 6px; }
+.cuts .axis { position: absolute; left: 0; right: 0; top: 46px; height: 2px; background: var(--axis); }
+.cuts .pt { position: absolute; top: 38px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; border: 3px solid var(--s1); background: var(--surface); }
+.cuts .pt.p2 { border-color: var(--s2); }
+.cuts .pt.p3 { border-color: var(--s3); }
+.cuts .tx { position: absolute; top: 66px; font-size: 12px; color: var(--ink-2); width: 30%; transform: translateX(-50%); text-align: center; line-height: 1.3; }
+.cuts .tx b { display: block; color: var(--ink); font-size: 13px; }
+.cuts.tall { height: 150px; }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+ul.clean { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 14px; }
+ul.clean li { margin: 6px 0; }
+.note { background: var(--warn-wash); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+.note b { color: var(--ink); }
+.read { background: var(--accent-wash); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+.read b { color: var(--ink); }
+.tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--ink-2); margin-left: 6px; vertical-align: 2px; font-weight: 500; }
+.sim { font-weight: 650; }
+.nao { font-weight: 650; color: var(--neg); }
+
+.concl { counter-reset: c; display: grid; gap: 12px; }
+.concl .item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px 16px 56px; position: relative; }
+.concl .item::before { counter-increment: c; content: counter(c); position: absolute; left: 16px; top: 15px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-wash); color: var(--s1); font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+.concl .item p { margin: 4px 0 0; color: var(--ink-2); font-size: 15px; }
+.concl .ev { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--ink); color: var(--surface); font-size: 12px; line-height: 1.4; padding: 6px 9px; border-radius: 6px; max-width: 260px; opacity: 0; transition: opacity .08s; }
+footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 16px; }
+footer code { font-size: 12px; }
+@media (max-width: 640px) {
+  .gates { grid-template-columns: 1fr; }
+  .arrowcol { transform: rotate(90deg); height: 24px; }
+  .hbar .row { grid-template-columns: minmax(84px, 36%) 1fr 76px; }
+}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<main>
+
+<header>
+  <p class="eyebrow">Desafio 3 · Hackathon Impact Hub · eixo ambiental · pesquisa até 28/11/2026</p>
+  <h1>Regularização é o elo entre crédito e clima</h1>
+  <p class="lede">A lei ambiental já decide quem recebe crédito, quem vende para a Europa e quem recebe para conservar. O pequeno produtor chega a essas três portas com o mesmo problema: provar a situação do imóvel. Esta página mostra o que a legislação exige, onde ela alcança o pequeno e como a solução do time se liga ao tema climático.</p>
+  <nav class="toc" aria-label="Seções">
+    <a href="#tese">A tese</a>
+    <a href="#lei">O que a lei exige</a>
+    <a href="#car">O funil do CAR</a>
+    <a href="#verde">O que a lei dá ao pequeno</a>
+    <a href="#mercado">Mercado</a>
+    <a href="#osc">Quem apoia</a>
+    <a href="#solucao">Ligação com a solução</a>
+    <a href="#limites">Limites</a>
+  </nav>
+  <div class="tiles">
+    <div class="tile"><div class="v">03/01/2028</div><div class="l">data em que o crédito passa a checar desmatamento por satélite nos imóveis de até 4 módulos fiscais</div><div class="s">MCR 2-9, Res. CMN 5.303/2026</div></div>
+    <div class="tile"><div class="v">9%</div><div class="l">do CAR do país estava validado em nov/2025; em Mato Grosso, 21%</div><div class="s">CPI/PUC-Rio, Onde Estamos 2025</div></div>
+    <div class="tile"><div class="v">0</div><div class="l">desconto de juros por regularização ambiental no Pronaf: o desconto por CAR analisado exclui o Pronaf</div><div class="s">Res. CMN 5.078/2023, item 6-C, alínea b</div></div>
+    <div class="tile"><div class="v">30/12/2026</div><div class="l">data do regulamento europeu contra o desmatamento para a maioria dos operadores; Brasil em risco "padrão"</div><div class="s">Comissão Europeia; Linklaters</div></div>
+  </div>
+</header>
+
+<section id="tese">
+  <h2>1. A tese: uma prova, três portas</h2>
+  <p class="sub">O CAR validado, a geolocalização do imóvel e a ausência de desmatamento depois de 2019 aparecem como exigência em três lugares diferentes. Quem organiza essa prova uma vez abre as três.</p>
+  <div class="card">
+    <div class="gates">
+      <div class="proof">
+        <h3>A prova do imóvel</h3>
+        <ul>
+          <li>CAF ativo (agricultura familiar)</li>
+          <li>CAR inscrito, analisado e sem pendência</li>
+          <li>Geolocalização do perímetro</li>
+          <li>Sem supressão de vegetação após 31/7/2019, ou o documento que a regulariza</li>
+        </ul>
+      </div>
+      <div class="arrowcol" aria-hidden="true">→</div>
+      <div class="gate-list">
+        <div class="gate"><b>Porta 1: crédito</b><span>Sem CAR não há crédito (art. 78-A do Código Florestal e MCR 2-9). A partir de 03/01/2028, o Prodes também vale para o pequeno.</span></div>
+        <div class="gate g2"><b>Porta 2: mercado</b><span>O comprador europeu exige geolocalização e data de corte de 31/12/2020. O TAC da carne no Pará passa a cobrar a rede de fornecedores indiretos.</span></div>
+        <div class="gate g3"><b>Porta 3: pagamentos ambientais</b><span>O Floresta+ fase 2 paga de R$ 200 a R$ 800 por hectare, mas só com CAR validado. O PSA do Rio Grande do Sul pede CAR validado e PRA.</span></div>
+      </div>
+    </div>
+    <div class="climate">Efeito esperado sobre o clima: menos crédito para suprimir vegetação, mais área recomposta e produtor que permanece na cadeia formal</div>
+    <p class="src">Fontes: análises de normas do crédito rural, Código Florestal, exigências de mercado, PSA e regularização como porta de entrada (pesquisa/eixo-ambiental/analises/). O efeito sobre o clima é a hipótese do time: nenhum estudo mede o efeito da regularização sobre crédito ou PSA do pequeno.</p>
+  </div>
+</section>
+
+<section id="lei">
+  <h2>2. O que a lei exige do crédito</h2>
+  <p class="sub">Desde 2008 o crédito rural vai ficando mais condicionado ao ambiental. O pequeno sempre entrou por último, mas a data dele chegou.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Linha do tempo das normas</h3>
+      <p class="cap">CMN, Banco Central e leis, de 2008 a 2028</p>
+      <ol class="tl">
+        <li data-tip="Pronaf e imóveis de até 4 módulos fiscais podiam trocar os documentos por declaração individual; Grupo B dispensado."><span class="when">2008</span><div class="what"><span class="chip exige">Exige</span>Res. CMN 3.545: no bioma Amazônia, licença ou regularidade ambiental, CCIR e declaração de não embargo. <b>O pequeno foi isento.</b></div></li>
+        <li><span class="when">2017</span><div class="what"><span class="chip exige">Exige</span>CAR como condição geral do crédito (Res. 4.487; art. 78-A do Código Florestal, mantido pelo STF em 2018).</div></li>
+        <li><span class="when">2021</span><div class="what"><span class="chip veda">Veda</span>Res. BCB 140 cria o MCR 2-9: sem crédito para imóvel sem CAR, em unidade de conservação, terra indígena ou quilombola titulada, ou com embargo. Res. 4.945 obriga os bancos a ter política de risco socioambiental e climático.</div></li>
+        <li data-tip="O texto oficial foi lido na íntegra: o item 6-C, alínea b, exclui as operações do Pronaf."><span class="when">2023</span><div class="what"><span class="chip premia">Premia</span>Desconto de 0,5 ponto nos juros do custeio para CAR analisado. <b>Exclui o Pronaf</b> e as cooperativas de produção (Res. 5.078). CAR suspenso passa a vetar o crédito (Res. 5.081).</div></li>
+        <li><span class="when">2025</span><div class="what"><span class="chip exige">Exige</span>Res. 5.193 cria a verificação de desmatamento pelo Prodes (supressão após 31/7/2019). <span class="chip premia">Premia</span>Lei 15.190 dispensa licenciamento da agropecuária se o imóvel está "regular ou em regularização".</div></li>
+        <li><span class="when">2026</span><div class="what"><span class="chip escalona">Escalona</span>Res. 5.303 (12/5/2026): o Prodes entra por porte do imóvel. Passa a aceitar o Termo de Compromisso Ambiental entre os documentos que liberam o crédito.</div></li>
+        <li><span class="when">04/01/2027</span><div class="what"><span class="chip escalona">Escalona</span>Imóveis acima de 15 módulos fiscais.</div></li>
+        <li><span class="when">01/07/2027</span><div class="what"><span class="chip escalona">Escalona</span>Imóveis de 4 a 15 módulos fiscais.</div></li>
+        <li class="futuro"><span class="when">03/01/2028</span><div class="what"><span class="chip veda">Veda</span><b>Imóveis de até 4 módulos fiscais e perímetros coletivos de assentamentos e povos tradicionais.</b> O documento que resolve: ASV, PRAD, termo do PRA em execução, TAC ou laudo.</div></li>
+      </ol>
+      <p class="src">Fonte: análise "Normas ambientais do crédito rural", com fichas de cada resolução. A numeração 5.303 corrige a "5.503" usada em fichas anteriores: o sistema do Banco Central não registra 5.503.</p>
+    </div>
+    <div class="card">
+      <h3>A regra mira o desmatamento e acerta o pequeno</h3>
+      <p class="cap">Imóveis "potencialmente impedidos" pelo Prodes, voto CMN 82/2025</p>
+      <div id="c-prodes"></div>
+      <p class="src">85% dos imóveis que o Prodes pode barrar têm menos de 4 módulos fiscais, mas respondem por 33% do desmatamento. A estimativa não separa desmatamento legal de ilegal. Fonte: voto CMN 82/2025, cruzamento do CAR com polígonos do Prodes.</p>
+      <div class="read"><b>Leitura do time:</b> a regra tem fundamento climático, mas custa mais, em número de produtores, ao pequeno. Por isso o escalonamento adiou o pequeno para 2028. Uma solução que ajude o pequeno a apresentar o documento certo mantém o objetivo ambiental da regra e evita a exclusão sem aviso.</div>
+      <h3 style="margin-top:20px">O efeito medido: sobre quem?</h3>
+      <ul class="clean">
+        <li>A exigência de 2008 reduziu o crédito e evitou mais de 2.700 km² de desmatamento (15%), mas o efeito se concentrou em empréstimos <b>médios e grandes</b>, porque os pequenos eram isentos.</li>
+        <li>Mesmo com o CAR, <b>36%</b> do crédito subsidiado de 2020 a 2024 foi para imóveis com desmatamento desde 2009: o CAR sozinho não filtra risco.</li>
+        <li>A integração do Sicor com os cadastros ambientais reduziu em 7,6% o crédito em municípios com mais terra protegida. O estudo não testou o pequeno.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="car">
+  <h2>3. O funil do CAR: onde o pequeno trava</h2>
+  <p class="sub">A inscrição já é obrigatória e alta em número. O gargalo está nas etapas seguintes: responder à notificação, retificar, validar e assinar o PRA.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>CAR validado, por estado</h3>
+      <p class="cap">% da base de cadastros com análise concluída, nov/2025</p>
+      <div id="c-car"></div>
+      <p class="src">Brasil: cerca de 724 mil validados, 9% da base (3,3% um ano antes). Em MT, 58% têm análise iniciada e cerca de 30% têm sobreposição que impede a validação automática. Fonte: CPI/PUC-Rio, Onde Estamos 2025 (relatório completo).</p>
+    </div>
+    <div class="card">
+      <h3>Quem espera a resposta do produtor</h3>
+      <p class="cap">Cadastros com análise iniciada que aguardam o produtor</p>
+      <div class="tiles" style="margin-top:0">
+        <div class="tile"><div class="v">50–80%</div><div class="l">em vários estados, dos cadastros em análise</div></div>
+        <div class="tile"><div class="v">86%</div><div class="l">dos CAR analisados no Pará em 2023 tinham pendência</div></div>
+      </div>
+      <p class="src">A notificação é única e a inscrição é cancelada se a correção não vier no prazo; o decreto federal não fixa prazo de análise. Fontes: CPI/PUC-Rio; Semas-PA; Decreto 7.830/2012.</p>
+      <div class="read"><b>Leitura do time:</b> o problema não é cadastrar, é acompanhar. São Paulo (FaleCAR, cerca de 39 mil demandas) e o Acre (contato ativo, mais de 60% de aumento nas análises concluídas) avançaram avisando o produtor.</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>O que cada etapa do CAR destrava</h3>
+    <p class="cap">Regra federal; as colunas leem-se da esquerda para a direita</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Etapa</th><th>Crédito</th><th>Juros menores (CAR analisado)</th><th>PSA e Floresta+</th><th>Dispensa de licenciamento</th></tr></thead>
+      <tbody>
+        <tr><td>0. Não inscrito</td><td class="nao">Não</td><td class="nao">Não</td><td class="nao">Não</td><td class="nao">Não</td></tr>
+        <tr><td>1. Inscrito, em análise</td><td>Sim, sem veto (banco pode pedir comprovação)</td><td class="nao">Não</td><td>Lei federal de PSA pede CAR inscrito; Floresta+ fase 2 pede validado</td><td class="sim">Sim: "em regularização" inclui CAR pendente de homologação</td></tr>
+        <tr><td>2. Notificado com pendência</td><td>Risco: cancelado ou suspenso veda o crédito</td><td class="nao">Não</td><td class="nao">Não</td><td>Depende do cadastro não ser cancelado</td></tr>
+        <tr><td>3. Validado</td><td class="sim">Sim</td><td>Sim para o crédito comum; <b>Pronaf excluído</b></td><td class="sim">Sim</td><td class="sim">Sim</td></tr>
+        <tr><td>4. Com passivo, PRA em execução</td><td class="sim">Sim: o crédito não pode ser negado por descumprimento durante o termo</td><td>Sim para o crédito comum; <b>Pronaf excluído</b></td><td>Sim, quando exigido</td><td class="sim">Sim; o PRA também serve de documento contra o Prodes</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fonte: análise "Código Florestal na prática" (Lei 12.651, arts. 59 e 78-A; Decreto 7.830; Lei 15.190, art. 9º; MCR 2-9) e frente D. Como os bancos tratam o CAR pendente de homologação é lacuna.</p>
+  </div>
+  <div class="note"><b>Um prazo para conferir.</b> A análise lê o art. 29, § 4º do Código Florestal como: o direito de aderir ao PRA, para imóveis de até 4 módulos, dependia da inscrição no CAR até <b>31/12/2025</b>. Se isso se confirmar, quem não se inscreveu perdeu a porta do PRA. A leitura veio de resumo automático e precisa ser conferida no texto literal da lei antes de virar orientação a produtor.</div>
+</section>
+
+<section id="verde">
+  <h2>4. O que a lei dá ao pequeno: pouco, e depois de regularizar</h2>
+  <p class="sub">Regularizar-se é obrigação, não vantagem, no crédito do agricultor familiar. Os incentivos existem, mas estão fora do Pronaf ou dependem de uma validação que quase ninguém tem.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Linhas verdes do Pronaf são marginais</h3>
+      <p class="cap">Safra 2024/25, R$ milhões</p>
+      <div id="c-verde"></div>
+      <p class="src">Soma de R$ 2,61 bi, 4,0% do Pronaf (R$ 65,5 bi) e 0,68% do crédito rural total. O Pronaf Agroecologia teve 164 contratos e R$ 8,6 mi no país. Fonte: SICOR extraído pelo time, conferido com o CPI/PUC-Rio 2026.</p>
+      <ul class="clean">
+        <li>Os juros já são mínimos (0,5% a 2%) e mesmo assim o uso é baixo: o gargalo documentado é a oferta, com projeto técnico mais exigente e sem ATER para elaborá-lo.</li>
+        <li>O incentivo ambiental do crédito empresarial encolhe: a programação do RenovAgro cai de R$ 8,15 bi para R$ 6,2 bi em 2026/27, e a linha de adequação ambiental tem R$ 0,2 bi.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pagamentos por serviço ambiental</h3>
+      <p class="cap">Alcance e exigência de regularização, programas selecionados</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Programa</th><th>Valor</th><th>Alcance</th><th>Exige</th></tr></thead>
+        <tbody>
+          <tr><td>Bolsa Verde</td><td>R$ 600 por trimestre</td><td>70 mil famílias (set/2025)</td><td>CadÚnico</td></tr>
+          <tr><td>Floresta+ Conservação, fase 2</td><td>R$ 200 a R$ 800/ha</td><td>2.421 beneficiários, R$ 18 mi</td><td>CAR validado</td></tr>
+          <tr><td>Reflorestar (ES)</td><td>por hectare</td><td>570 propriedades, R$ 11,8 mi (2025)</td><td>CCIR ou posse</td></tr>
+          <tr><td>Produtor de Água</td><td>por projeto</td><td>1.283 produtores em 25 anos, R$ 24,2 mi</td><td>—</td></tr>
+          <tr><td>Guardiões da Floresta (AM)</td><td>R$ 100 por mês</td><td>6,4 mil famílias</td><td>—</td></tr>
+        </tbody>
+      </table></div>
+      <p class="src">A lei nacional de PSA é de 2021 e só foi regulamentada em 2026, ainda sem dotação federal própria. Valores e alcances são, em boa parte, dos próprios programas. Fonte: análise "PSA e subsídios ambientais".</p>
+    </div>
+  </div>
+  <div class="read"><b>Leitura do time:</b> o PSA pede mais regularização do que o crédito (CAR <i>validado</i>, contra CAR inscrito). Como a validação é justamente o gargalo, a mesma etapa trava o pequeno nas duas portas. Em carbono, a barreira é o custo: a consulta do BNDES e do MMA chamou a certificação de "proibitiva" para o pequeno, e a exigência de cadeia dominial exclui áreas sem título.</div>
+  <div class="card" style="margin-top:16px">
+    <h3>Restaurar custa caro e a adesão ao PRA é baixa</h3>
+    <ul class="clean">
+      <li>Recompor vegetação custa de R$ 4.810 a R$ 26.845 por hectare (valor de outro estudo citado em artigo revisado por pares sobre o sudeste do Pará).</li>
+      <li>Nesse estudo, 78% dos 107 imóveis aptos ao PRA não haviam começado; o crédito foi o motivo mais citado para inscrever o CAR.</li>
+      <li>Para o pequeno, a lei reduz o que recompor: faixas de APP de 5, 8 ou 15 m em área consolidada e Reserva Legal igual à vegetação de 22/07/2008, sem recomposição obrigatória.</li>
+    </ul>
+    <p class="src">Fontes: Gomes et al. (2026); Lei 12.651, arts. 61-A e 67, constitucionais pela ADC 42 (STF, 2018).</p>
+  </div>
+</section>
+
+<section id="mercado">
+  <h2>5. Mercado: três datas de corte e uma só prova</h2>
+  <p class="sub">Compradores e frigoríficos criam exigências que chegam ao crédito pelo risco de inadimplência, não pela lei. As datas de corte são diferentes, e é isso que o pequeno precisa reconciliar.</p>
+  <div class="card">
+    <h3>Datas de corte de desmatamento</h3>
+    <div class="cuts tall">
+      <div class="axis"></div>
+      <div class="pt p3" style="left:17%"></div>
+      <div class="tx" style="left:17%"><b>22/07/2008</b>Código Florestal: área rural consolidada, regras do pequeno</div>
+      <div class="pt" style="left:50%"></div>
+      <div class="tx" style="left:50%"><b>31/07/2019</b>Crédito (MCR 2-9): verificação do Prodes</div>
+      <div class="pt p2" style="left:83%"></div>
+      <div class="tx" style="left:83%"><b>31/12/2020</b>Regulamento europeu (EUDR)</div>
+    </div>
+    <p class="src">Posições ilustrativas, sem escala. Fontes: Lei 12.651; MCR 2-9; Comissão Europeia.</p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="tablewrap"><table>
+      <thead><tr><th>Exigência</th><th>Prazo</th><th>O que pede ao produtor</th><th>Efeito sobre o pequeno</th></tr></thead>
+      <tbody>
+        <tr><td>Regulamento europeu contra o desmatamento (EUDR)</td><td>30/12/2026 (maioria); 30/06/2027 (pessoas físicas e microempresas, em certos produtos)</td><td>Geolocalização e prova de que não houve desmatamento após 31/12/2020</td><td>O Brasil está em risco "padrão", fora do regime simplificado; depende da prova que o comprador exigir</td></tr>
+        <tr><td>Moratória da Soja</td><td>Lei de MT em vigor desde 1/1/2026</td><td>Prova coletiva de não desmatamento</td><td>A Abiove saiu do acordo e o CADE extinguiu o processo em out/2026: a prova passa a ser individual (interpretação)</td></tr>
+        <tr><td>TAC da carne no Pará</td><td>Alertas a partir de jul/2027; relatórios oficiais a partir de jan/2028</td><td>Fornecedor indireto passa a ser monitorado; limite de volume irregular cai de 30% para 25% (2028) e 20% (2029)</td><td>O pequeno que vende bezerro responde pela rede que não controla</td></tr>
+        <tr><td>Identificação individual do gado (PNIB)</td><td>Cronograma até 1/1/2033 (fonte setorial)</td><td>Brinco ou identificação do animal</td><td>Regra de custo para o pequeno não encontrada</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fonte: análise "Exigências ambientais de mercado" e fichas da Comissão Europeia, CADE, MPF-PA, CNA e Mapa. Dois estudos de exposição ao EUDR (16% e 5,3% das exportações) não têm metodologia visível.</p>
+  </div>
+  <div class="read"><b>Leitura do time:</b> o produtor não precisa entender o EUDR. Precisa de um documento de origem que o comprador aceite e de um crédito que aceite o mesmo documento. O Pará já prevê incentivos de crédito a quem entra no sistema de rastreabilidade (Decreto 3.533/2023, art. 3º, II): é a ponte mais explícita entre mercado e crédito encontrada.</div>
+</section>
+
+<section id="osc">
+  <h2>6. Quem apoia a transição, e com que dificuldade</h2>
+  <p class="sub">Organizações da sociedade civil fazem a ponte entre o produtor e as três portas, mas com financiamento concentrado e curto.</p>
+  <div class="tiles" style="margin-top:0">
+    <div class="tile"><div class="v">76%</div><div class="l">das doações do Fundo Amazônia vêm de um só país, a Noruega; o terceiro setor ficou com 40% do valor contratado</div><div class="s">BNDES, relatório 2025</div></div>
+    <div class="tile"><div class="v">2019–2022</div><div class="l">sem novos projetos no Fundo Amazônia; em 2025, recorde de R$ 2,19 bi em 22 operações</div><div class="s">BNDES; Agência Pública</div></div>
+    <div class="tile"><div class="v">17%</div><div class="l">do investimento social privado repassado a OSCs é de uso livre; 41% dos apoios duram até 1 ano</div><div class="s">Censo GIFE 2024-2025</div></div>
+    <div class="tile"><div class="v">473</div><div class="l">famílias na CrediAmbiental (R$ 4 mi), e cerca de 40% das acompanhadas não tinham CAF ativo</div><div class="s">FBB/Conexsus; Impacta Nordeste</div></div>
+  </div>
+  <div class="read"><b>Leitura do time:</b> as OSCs que funcionam usam um intermediário humano com ferramenta simples (KoboCollect, planilhas, WhatsApp). Ferramenta para esse intermediário (diagnóstico, checklist de CAF e CAR, projeto, prestação de contas) serviria ao crédito e ao clima ao mesmo tempo. Nenhuma fonte mede o custo da prestação de contas, e nenhum dado diz quanto elas pagariam por isso.</div>
+</section>
+
+<section id="solucao">
+  <h2>7. Ligação com a solução</h2>
+  <p class="sub">A solução em exploração é uma ferramenta de <b>prontidão</b> para o produtor e, principalmente, para quem o atende (técnico, cooperativa, sindicato, OSC): em que etapa o imóvel está, o que falta, o que cada etapa destrava e onde resolver. O vínculo com o clima é a regularização: é por ela que o pequeno consegue não ser barrado e passa a acessar benefícios.</p>
+  <div class="card">
+    <div class="tablewrap"><table>
+      <thead><tr><th>O que a solução faria</th><th>Evidência que sustenta</th><th>Elo com o clima</th><th>O que ainda falta provar</th></tr></thead>
+      <tbody>
+        <tr><td><b>Painel de prontidão dupla:</b> status do CAR, embargo e supressão, e o que cada um destrava</td><td>A fonte existe no Sicar; a tradução para o pequeno não existe. Nenhuma plataforma mapeada amarra as etapas</td><td>Mantém o crédito condicionado ao ambiental sem excluir o pequeno por falta de informação</td><td>Acesso a dados do Sicar; teste com agricultores</td></tr>
+        <tr><td><b>Aviso antes do cancelamento</b> do CAR, por WhatsApp ou canal de baixo atrito</td><td>De 50% a 80% dos cadastros em análise aguardam o produtor; SP e Acre avançaram com contato ativo</td><td>Mais CAR validado, base do PSA e do crédito</td><td>Dependência da análise do estado</td></tr>
+        <tr><td><b>Triagem do Prodes antes de 03/01/2028:</b> quem tem supressão após 31/7/2019 e qual documento resolve</td><td>85% dos imóveis impedidos são pequenos; ASV, PRAD, PRA, TAC ou laudo resolvem. Nenhum produto para o pequeno encontrado</td><td>Apoia a regra que freia o desmatamento financiado</td><td>Custo e procedimento do Termo de Compromisso Ambiental em MT</td></tr>
+        <tr><td><b>Dossiê único</b> (CAR, geolocalização, histórico de supressão) aceito por banco, comprador e frigorífico</td><td>As três portas pedem a mesma prova; o TAC aceita certidões de plataformas</td><td>Mantém o pequeno na cadeia formal sem novo desmatamento</td><td>Se bancos e compradores aceitam o mesmo documento</td></tr>
+        <tr><td><b>Mutirão integrado</b> de CAF, CAR, PRA e inscrição em PSA</td><td>O Pará faz mutirões de CAR com adesão ao Floresta+; o Piauí entrega título e CAR juntos</td><td>Restauração e conservação com pagamento</td><td>Efeito sobre o crédito não medido em nenhum caso</td></tr>
+        <tr><td><b>Ferramenta para o intermediário</b> (técnico, OSC, cooperativa)</td><td>Agroamigo, ativadores da Conexsus e NAP da TNC dependem de agente local; OSCs gastam com prestação de contas</td><td>Escala o apoio à transição sustentável</td><td>Disposição de pagar; conectividade das OSCs pequenas</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fontes: análises de regularização como porta de entrada, Código Florestal na prática, normas do crédito rural, exigências de mercado, PSA e OSCs. Todas as colunas além da primeira são hipóteses de desenho do time, não resultados medidos.</p>
+  </div>
+  <div class="concl" style="margin-top:20px">
+    <div class="item"><h3>A regularização é a ponte entre os dois eixos do projeto</h3>
+      <p>O mesmo ato público (analisar e validar o CAR, certificar o perímetro, emitir o título) abre o crédito comum, o crédito verde, o PSA e o mercado exportador. Quem atua nesse ato atende o eixo de crédito e o eixo ambiental com o mesmo esforço.</p>
+      <div class="ev">Base: regularização como porta de entrada; Código Florestal na prática.</div></div>
+    <div class="item"><h3>Há um espaço de política pública que a solução pode evidenciar</h3>
+      <p>O pequeno é exigido a se regularizar e não recebe desconto por isso no Pronaf. O CPI já recomenda que o CAR regularizado dê bônus ou prioridade. A solução pode gerar o dado que sustenta esse argumento.</p>
+      <div class="ev">Base: Res. CMN 5.078/2023; crédito verde no crédito rural.</div></div>
+    <div class="item"><h3>Janela útil: 2026 e 2027</h3>
+      <p>Antes de 03/01/2028 o pequeno precisa de CAR sem pendência e de um documento contra o Prodes. Antes de 30/12/2026 (EUDR) e dos alertas de jul/2027 (TAC), quem vende para mercados formais precisa da prova de origem.</p>
+      <div class="ev">Base: Res. CMN 5.303/2026; Comissão Europeia; MPF-PA.</div></div>
+    <div class="item"><h3>O vínculo com o clima é plausível, mas ainda não medido</h3>
+      <p>Não encontramos estudo que meça o efeito de validar o CAR, aderir ao PRA ou titular sobre o crédito ou o PSA do pequeno, nem sobre desmatamento. A solução deve nascer com métricas que meçam isso.</p>
+      <div class="ev">Base: lacuna central das frentes D e E2.</div></div>
+  </div>
+</section>
+
+<section id="limites">
+  <h2>8. Limites e próximos passos</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Limites dos dados</h3>
+      <ul class="clean">
+        <li>O prazo de 31/12/2025 do PRA vem de resumo automático da lei e precisa ser conferido no texto literal.</li>
+        <li>Parte da exclusão do Pronaf do desconto em 2026/27 é inferência: o manual de crédito rural consolidado não foi aberto.</li>
+        <li>Muitos números de alcance são divulgados pelos próprios programas ou organizações (Floresta+, Iterpa, Interpi, CNA, IPAM).</li>
+        <li>Os estudos de exposição ao EUDR (16% e 5,3%) não têm metodologia visível.</li>
+        <li>Não há dado de crédito por tomador, porte ou Pronaf para medir se os bancos evitam o pequeno.</li>
+        <li>A CNA relata falsos positivos do Prodes, sem número de operações barradas.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Próximos passos sugeridos</h3>
+      <ul class="clean">
+        <li><b>Conversar com bancos e cooperativas:</b> aceitam o Termo de Compromisso Ambiental, um painel de prontidão ou um dossiê único?<span class="tag">hipótese</span></li>
+        <li><b>Entrevistas de campo</b> com produtores sobre a notificação do CAR e o medo de perder o crédito em 2028.<span class="tag">lacuna</span></li>
+        <li><b>Conferir o texto literal</b> da Lei 12.651, art. 29, § 4º, e da Lei 15.190, art. 9º.<span class="tag">conferir</span></li>
+        <li><b>Testar a hipótese amazônica</b> em MT: bioma Amazônia contra Cerrado.<span class="tag">lacuna</span></li>
+        <li><b>Piloto em MT</b> com ICV e Fase, as OSCs com projeto documentado no estado.<span class="tag">hipótese</span></li>
+        <li>Definir as métricas de clima da solução (CAR validado, área recomposta, contratos ligados a PSA).<span class="tag">hipótese</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>, pasta <code>pesquisa/eixo-ambiental/analises/</code>: <code>legislacao-normas-ambientais-credito-rural</code>, <code>legislacao-codigo-florestal-na-pratica</code>, <code>legislacao-exigencias-de-mercado</code>, <code>credito-verde-rural</code>, <code>psa-e-subsidios-ambientais</code>, <code>regularizacao-como-porta-de-entrada</code> e <code>oscs-e-financiamento-terceiro-setor</code> (gui-magalhaes). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>. Conclusões e "leituras do time" são hipóteses, não resultados medidos.
+</footer>
+</main>
+
+<script>
+(function () {
+  var fmtPct = function (v) { return v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%'; };
+  var fmtMi = function (v) { return 'R$ ' + v.toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' mi'; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+
+  function hbar(id, data, o) {
+    o = o || {};
+    var fmt = o.fmt || fmtPct;
+    var max = o.max || Math.max.apply(null, data.map(function (d) { return d[1]; }));
+    var html = '<div class="hbar">' + data.map(function (d) {
+      var w = Math.max(0, d[1] / max * 100);
+      var color = d[2] === 'muted' ? 'var(--neutral-bar)' : (d[2] === 'alt' ? 'var(--s2)' : 'var(--s1)');
+      var tip = esc(d[0]) + ': <b>' + esc(fmt(d[1])) + '</b>' + (d[3] ? '<br>' + esc(d[3]) : '');
+      return '<div class="row' + (d[2] === 'hl' ? ' hl' : '') + '" data-tip="' + esc(tip) + '"><span class="lbl">' + esc(d[0]) + '</span><span class="track"><span class="bar" style="width:' + w + '%;background:' + color + '"></span></span><span class="val">' + esc(fmt(d[1])) + '</span></div>';
+    }).join('') + '</div>';
+    html += '<details class="tbl"><summary>Ver tabela</summary><div class="tablewrap"><table><thead><tr><th>' + esc(o.colLabel || 'Categoria') + '</th><th class="n">' + esc(o.colValue || 'Valor') + '</th></tr></thead><tbody>' +
+      data.map(function (d) { return '<tr><td>' + esc(d[0]) + '</td><td class="n">' + esc(fmt(d[1])) + '</td></tr>'; }).join('') + '</tbody></table></div></details>';
+    document.getElementById(id).innerHTML = html;
+  }
+
+  hbar('c-prodes', [
+    ['Imóveis "potencialmente impedidos" com menos de 4 módulos', 85, '', 'dos imóveis que o Prodes pode barrar'],
+    ['Desmatamento correspondente a esses imóveis', 33, 'alt', 'do desmatamento total estimado']
+  ], { max: 100, colLabel: 'Medida', colValue: '%' });
+
+  hbar('c-car', [
+    ['Espírito Santo', 65], ['São Paulo', 45], ['Paraná', 40], ['Mato Grosso', 21, 'hl'], ['Brasil', 9, 'muted']
+  ], { max: 70, colLabel: 'Território', colValue: '% de CAR validado' });
+
+  hbar('c-verde', [
+    ['Pronaf Bioeconomia', 2330, '', '89% do volume das linhas verdes'],
+    ['Semiárido, Floresta e Agroecologia somados', 281, 'alt', '0,43% do Pronaf']
+  ], { max: 2400, fmt: fmtMi, colLabel: 'Linha', colValue: 'Valor contratado 2024/25' });
+
+  var tip = document.getElementById('tip');
+  document.addEventListener('mousemove', function (e) {
+    var t = e.target.closest ? e.target.closest('[data-tip]') : null;
+    if (!t) { tip.style.opacity = 0; return; }
+    var raw = t.getAttribute('data-tip');
+    tip.innerHTML = raw;
+    var x = e.clientX + 14, y = e.clientY + 14, r = tip.getBoundingClientRect();
+    if (x + r.width > window.innerWidth - 8) x = e.clientX - r.width - 14;
+    if (y + r.height > window.innerHeight - 8) y = e.clientY - r.height - 14;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.style.opacity = 1;
+  });
+})();
+</script>
+</body>
+</html>
