@@ -160,6 +160,7 @@ footer code { font-size: 12px; }
     <a href="#motivos">Por que não acessa</a>
     <a href="#mt">O caso de Mato Grosso</a>
     <a href="#existe">O que já existe</a>
+    <a href="#estados">O que os estados regulam</a>
     <a href="#conclusoes">Sugestões de conclusão</a>
     <a href="#limites">Limites e próximos passos</a>
   </nav>
@@ -328,8 +329,61 @@ footer code { font-size: 12px; }
   </div>
 </section>
 
+<section id="estados">
+  <h2>6. O que os estados regulam</h2>
+  <p class="sub">Levantamento das normas estaduais das 27 UFs em 13 instrumentos (terra, CAR/PRA, ATER, fundos, juros, crédito estadual, agroindústria, nota fiscal, compras e licenciamento), cruzado com o Censo, o SICOR e o CAF. <b>Ter mais normas não explica quem acessa o crédito; ter alguém na ponta explica um pouco mais.</b></p>
+  <div class="tiles" style="margin-top:0">
+    <div class="tile"><div class="v">0</div><div class="l">estados com fundo de aval da AF comprovadamente operando; 7 têm o fundo só na lei (MT entre eles)</div><div class="s">Levantamento estadual, 28/11/2026</div></div>
+    <div class="tile"><div class="v">+3% × +26%</div><div class="l">contratos Pronaf 2021→2025 nas 4 UFs com subvenção de juros (CE, PR, RS, SC) × nas demais (medianas)</div><div class="s">SICOR; subvenção atende quem já contrata</div></div>
+    <div class="tile"><div class="v">0,50 → 0,28</div><div class="l">correlação entre nº de normas e % da AF financiada, com e sem o Sul; ATER × acesso fica em 0,41 sem Sul e DF</div><div class="s">Spearman, n = 27, descritivo</div></div>
+    <div class="tile"><div class="v">8 e −34%</div><div class="l">MT tem 8 dos 13 instrumentos e mesmo assim a maior queda de contratos do país</div><div class="s">Levantamento estadual; SICOR</div></div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <h3>Quantos estados têm cada instrumento</h3>
+      <p class="cap">Nº de UFs com o instrumento ativo ou parcial (de 27). Em cinza, os instrumentos que mexem direto no risco e no custo do crédito</p>
+      <div id="c-est-inst"></div>
+      <p class="src">"Não encontrado" não quer dizer "não existe". A contagem também mede o que se conseguiu achar. Fonte: pesquisa/dados/regulamentacao/regulamentacao_estados.csv.</p>
+    </div>
+    <div class="card">
+      <h3>% dos estabelecimentos familiares que obtiveram financiamento, por UF</h3>
+      <p class="cap">Censo 2017; passe o mouse para ver nº de instrumentos, ATER e variação do Pronaf</p>
+      <div id="c-est-fin"></div>
+      <p class="src">Fonte: IBGE/SIDRA 6754, 6895 e 6780 (tipologia agricultura familiar); BCB/SICOR. O Censo é anterior a boa parte das normas.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Indicadores por UF</h3>
+    <p class="cap">CAF ativo (out/2026) ÷ estabelecimentos da AF (2017). Passa de 100% porque o CAF conta famílias, e o Censo, estabelecimentos</p>
+    <details class="tbl"><summary>Ver tabela das 27 UFs</summary><div class="tablewrap"><table id="t-estados"></table></div></details>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="card">
+      <h3>O gargalo muda de lugar conforme a região</h3>
+      <ul class="clean" style="color:var(--ink-2);font-size:14px">
+        <li><b>Norte e Nordeste:</b> o CAF cobre de 83% a 331% dos estabelecimentos familiares, mas AM, PA, RR e TO têm só 84 a 170 contratos por mil. O que trava vem depois do CAF: terra, CAR e projeto.</li>
+        <li><b>Sul, Sudeste e Centro-Oeste:</b> o próprio CAF é gargalo (SP 30%, RJ 32%, GO 45%, PR 49%, MT 58%).</li>
+        <li><b>2028:</b> CAR validado em ES 65%, SP 42%, PR 40%, MT 21%, MG 3,3% e RJ 1,9%; PRA ainda sem regulamento ou em minuta em PB, AL e SE.</li>
+        <li><b>Atalhos legais caem na Justiça:</b> AC (dispensa ambiental), RR (títulos na faixa de fronteira) e TO (convalidação de registros).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Modelos estaduais que podem ser levados para MT</h3>
+      <ul class="clean" style="color:var(--ink-2);font-size:14px">
+        <li><b>SC, Financia Agro:</b> empréstimo direto do estado, juro zero se pago em dia, só avalista pessoal, projeto da Epagri.</li>
+        <li><b>AM, balcão único:</b> o Idam faz CAF, CAR, cartão do produtor e projeto; a Afeam financia.</li>
+        <li><b>TO:</b> Ruraltins faz a busca ativa, a Fomento intermedeia e o Basa financia (+149% em contratos de 2021 a 2025).</li>
+        <li><b>ES, "o estado faz o documento":</b> Idaf no CAR e Incaper no CAF (cerca de 61% dos CAF de 2025).</li>
+        <li><b>DF:</b> Emater como correspondente bancário.</li>
+      </ul>
+      <p class="small">Nenhum desses programas tem avaliação de impacto.</p>
+    </div>
+  </div>
+  <div class="note"><b>Leitura com cuidado.</b> A confiança do levantamento é baixa: quase todas as normas vieram de resumos de busca e precisam ser conferidas nos portais das assembleias. As correlações são descritivas (n = 27, sem controle de região). Os detalhes estão em <code>pesquisa/analises/regulamentacao-estadual-27-ufs.md</code> e numa análise por UF.</div>
+</section>
+
 <section id="conclusoes">
-  <h2>6. Sugestões de conclusão</h2>
+  <h2>7. Sugestões de conclusão</h2>
   <p class="sub">Leituras do time a partir dos dados. São <b>hipóteses para validar</b> em entrevistas de campo, não resultados medidos.</p>
   <div class="concl">
     <div class="item"><h3>O gargalo é processo e intermediação, não falta de linha de crédito</h3>
@@ -354,7 +408,7 @@ footer code { font-size: 12px; }
 </section>
 
 <section id="limites">
-  <h2>7. Limites e próximos passos</h2>
+  <h2>8. Limites e próximos passos</h2>
   <div class="cols">
     <div class="card">
       <h3>Limites dos dados</h3>
@@ -380,7 +434,7 @@ footer code { font-size: 12px; }
 </section>
 
 <footer>
-  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>: <code>panorama-nacional-perfil-produtor</code>, <code>plataformas-existentes-pequeno-produtor</code> (gui-magalhaes); <code>sintese-motivos-mt</code>, <code>queda-pronaf-mt-vs-ufs</code>, <code>boas-praticas-estaduais-credito-af</code> (fahgundin); <code>barreiras/documentacao</code> e <code>barreiras/regularizacao-fundiaria</code> (cuasare). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>.
+  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>: <code>panorama-nacional-perfil-produtor</code>, <code>plataformas-existentes-pequeno-produtor</code> (gui-magalhaes); <code>sintese-motivos-mt</code>, <code>queda-pronaf-mt-vs-ufs</code>, <code>boas-praticas-estaduais-credito-af</code> (fahgundin); <code>barreiras/documentacao</code> e <code>barreiras/regularizacao-fundiaria</code> (cuasare); seção 6: <code>regulamentacao-estadual-27-ufs</code> e <code>regulamentacao-estadual-&lt;uf&gt;</code> (fahgundin). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>.
 </footer>
 </main>
 
@@ -584,6 +638,82 @@ footer code { font-size: 12px; }
   diverging('c-var', [
     ['Norte', 92.3], ['Centro-Oeste sem MT', 31.4], ['Brasil', 18.9], ['Sul', -0.7], ['Mato Grosso', -34.2, true]
   ]);
+  // seção 6: regulamentação estadual (fahgundin; dados em pesquisa/dados/tratados/regulamentacao_x_indicadores_ufs.csv)
+  hbar('c-est-inst', [
+    ['Titulação estadual recente', 24, null, 'só na lei: 0 · não encontrado: 3'],
+    ['PRA regulamentado', 23, null, 'só na lei: 0 · não encontrado: 3'],
+    ['Crédito estadual próprio', 20, null, 'só na lei: 1 · não encontrado: 6'],
+    ['Lei de agroindústria familiar', 15, null, 'só na lei: 0 · não encontrado: 12'],
+    ['Compras públicas da AF', 15, null, 'só na lei: 1 · não encontrado: 11'],
+    ['SIE aderido ao SISBI', 12, null, 'só na lei: 0 · não encontrado: 15'],
+    ['Análise automatizada do CAR', 10, null, 'só na lei: 0 · não encontrado: 17'],
+    ['Lei estadual de ATER', 9, null, 'só na lei: 0 · não encontrado: 18'],
+    ['Lei de política da AF', 9, null, 'só na lei: 1 · não encontrado: 17'],
+    ['Nota fiscal gratuita', 8, null, 'só na lei: 0 · não encontrado: 19'],
+    ['Licenciamento simplificado', 8, null, 'só na lei: 0 · não encontrado: 19'],
+    ['Subvenção de juros', 4, 'muted', 'só na lei: 2 · não encontrado: 21'],
+    ['Fundo de aval ou garantia', 2, 'muted', 'só na lei: 7 · não encontrado: 18']
+  ], { fmt: function (v) { return v + ' UFs'; }, max: 27, colLabel: 'Instrumento', colValue: 'UFs com o instrumento' });
+  hbar('c-est-fin', [
+    ['SC', 31.4, null, '9 instrumentos · ATER 54,2% · contratos 2021→2025 +7,8%'],
+    ['RS', 30.8, null, '9 instrumentos · ATER 50,2% · contratos 2021→2025 −1,7%'],
+    ['PR', 26.1, null, '10 instrumentos · ATER 43,8% · contratos 2021→2025 −6,1%'],
+    ['RO', 20.2, null, '6 instrumentos · ATER 17,4% · contratos 2021→2025 −8,3%'],
+    ['RN', 18.3, null, '5 instrumentos · ATER 14,0% · contratos 2021→2025 +25,2%'],
+    ['PB', 16.9, null, '1 instrumentos · ATER 16,8% · contratos 2021→2025 +18,1%'],
+    ['MT', 15.9, 'hl', '8 instrumentos · ATER 12,5% · contratos 2021→2025 −34,2%'],
+    ['MG', 15.6, null, '9 instrumentos · ATER 22,7% · contratos 2021→2025 +14,0%'],
+    ['PI', 14.2, null, '5 instrumentos · ATER 2,8% · contratos 2021→2025 +17,6%'],
+    ['MS', 13.6, null, '4 instrumentos · ATER 21,8% · contratos 2021→2025 +93,6%'],
+    ['SP', 13.4, null, '8 instrumentos · ATER 34,7% · contratos 2021→2025 +8,8%'],
+    ['TO', 13.2, null, '4 instrumentos · ATER 10,9% · contratos 2021→2025 +149,1%'],
+    ['ES', 13.1, null, '8 instrumentos · ATER 21,2% · contratos 2021→2025 +69,3%'],
+    ['GO', 13.1, null, '8 instrumentos · ATER 15,7% · contratos 2021→2025 +9,5%'],
+    ['CE', 12.8, null, '5 instrumentos · ATER 10,8% · contratos 2021→2025 +60,1%'],
+    ['BA', 12.4, null, '9 instrumentos · ATER 6,7% · contratos 2021→2025 +26,0%'],
+    ['AL', 12.3, null, '3 instrumentos · ATER 5,1% · contratos 2021→2025 +10,8%'],
+    ['PE', 11.5, null, '8 instrumentos · ATER 6,0% · contratos 2021→2025 +29,4%'],
+    ['SE', 11.4, null, '3 instrumentos · ATER 8,0% · contratos 2021→2025 +30,8%'],
+    ['DF', 11.2, null, '5 instrumentos · ATER 77,0% · contratos 2021→2025 +174,6%'],
+    ['AC', 9.7, null, '3 instrumentos · ATER 10,7% · contratos 2021→2025 +195,7%'],
+    ['MA', 9.0, null, '8 instrumentos · ATER 2,9% · contratos 2021→2025 +21,1%'],
+    ['RR', 7.3, null, '4 instrumentos · ATER 10,6% · contratos 2021→2025 +75,0%'],
+    ['PA', 6.1, null, '7 instrumentos · ATER 4,7% · contratos 2021→2025 +174,1%'],
+    ['RJ', 6.0, null, '5 instrumentos · ATER 21,1% · contratos 2021→2025 +0,3%'],
+    ['AM', 5.4, null, '3 instrumentos · ATER 10,7% · contratos 2021→2025 +955,0%'],
+    ['AP', 5.2, null, '2 instrumentos · ATER 14,1% · contratos 2021→2025 +401,3%']
+  ], { colLabel: 'UF', colValue: '% AF financiada (2017)' });
+  document.getElementById('t-estados').innerHTML = table(
+    ['UF', 'Instrumentos (de 13)', '% AF financiada 2017', '% AF com ATER 2017', 'CAF ÷ estab. AF', 'Contratos Pronaf 2025 por mil estab.', 'Contratos 2021→2025'],
+    [
+      ['SC', '9', '31,4%', '54,2%', '57%', '685', '+7,8%'],
+      ['RS', '9', '30,8%', '50,2%', '70%', '660', '−1,7%'],
+      ['PR', '10', '26,1%', '43,8%', '49%', '436', '−6,1%'],
+      ['RO', '6', '20,2%', '17,4%', '84%', '291', '−8,3%'],
+      ['RN', '5', '18,3%', '14,0%', '248%', '824', '+25,2%'],
+      ['PB', '1', '16,9%', '16,8%', '160%', '526', '+18,1%'],
+      ['MT', '8', '15,9%', '12,5%', '58%', '159', '−34,2%'],
+      ['MG', '9', '15,6%', '22,7%', '61%', '304', '+14,0%'],
+      ['PI', '5', '14,2%', '2,8%', '146%', '433', '+17,6%'],
+      ['MS', '4', '13,6%', '21,8%', '68%', '231', '+93,6%'],
+      ['SP', '8', '13,4%', '34,7%', '30%', '114', '+8,8%'],
+      ['TO', '4', '13,2%', '10,9%', '83%', '148', '+149,1%'],
+      ['ES', '8', '13,1%', '21,2%', '70%', '366', '+69,3%'],
+      ['GO', '8', '13,1%', '15,7%', '45%', '173', '+9,5%'],
+      ['CE', '5', '12,8%', '10,8%', '145%', '364', '+60,1%'],
+      ['BA', '9', '12,4%', '6,7%', '126%', '338', '+26,0%'],
+      ['AL', '3', '12,3%', '5,1%', '112%', '428', '+10,8%'],
+      ['PE', '8', '11,5%', '6,0%', '144%', '411', '+29,4%'],
+      ['SE', '3', '11,4%', '8,0%', '93%', '416', '+30,8%'],
+      ['DF', '5', '11,2%', '77,0%', '166%', '63', '+174,6%'],
+      ['AC', '3', '9,7%', '10,7%', '110%', '300', '+195,7%'],
+      ['MA', '8', '9,0%', '2,9%', '188%', '436', '+21,1%'],
+      ['RR', '4', '7,3%', '10,6%', '112%', '164', '+75,0%'],
+      ['PA', '7', '6,1%', '4,7%', '99%', '170', '+174,1%'],
+      ['RJ', '5', '6,0%', '21,1%', '32%', '84', '+0,3%'],
+      ['AM', '3', '5,4%', '10,7%', '103%', '84', '+955,0%'],
+      ['AP', '2', '5,2%', '14,1%', '331%', '495', '+401,3%']
+    ], 1);
 })();
 </script>
 </body>

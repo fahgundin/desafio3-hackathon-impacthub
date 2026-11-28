@@ -278,3 +278,4 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 ## Apresentações
 
 - [Por que o agricultor familiar não chega ao crédito](apresentacoes/2026-11-28-panorama-credito-agricultura-familiar.html) — página HTML com perfil, acesso, motivos, caso MT, o que já existe e seis sugestões de conclusão (gui-magalhaes)
+- [Seção 6 "O que os estados regulam"](apresentacoes/2026-11-28-panorama-credito-agricultura-familiar.html#estados) — acrescentada à apresentação acima: 27 UFs × crédito, CAF e Pronaf, a partir de regulamentacao-estadual-27-ufs (fahgundin)

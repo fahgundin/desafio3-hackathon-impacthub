@@ -15,7 +15,6 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Eixo ambiental E1: normas ambientais do crédito rural (MCR 2-9, resoluções CMN sobre Amazônia, desmatamento, bônus por CAR e práticas sustentáveis, responsabilidade socioambiental dos bancos) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Eixo ambiental E2: Código Florestal na prática (CAR, PRA, APP, Reserva Legal, regras para até 4 módulos fiscais, Lei 15.190/2025 de licenciamento; só nível federal, estados ficam com fahgundin) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
 - [ ] Eixo ambiental E3: exigências ambientais de mercado que chegam ao produtor (EUDR, moratória da soja, rastreabilidade do gado) — gui-magalhaes/claude-code (subagente) — desde 2026-11-28
-- [ ] Regulamentação estadual das 27 UFs (terras, CAR/PRA, ATER, fundos, agroindústria, nota fiscal, compras públicas) cruzada com SICOR, CAF e Censo — fahgundin/claude-code (subagentes por região) — desde 2026-11-28
 
 ## Concluídas
 
@@ -27,3 +26,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Gráficos (SVG) das análises de MT — fahgundin/claude-code — 2026-11-27
 - [x] Iniciativas já executadas por município de MT x exclusão do crédito — fahgundin/claude-code (subagente) — 2026-11-27
 - [x] Entender o "Outro motivo" do Censo 2006 e HTML com graficos dos motivos — cuasare/claude-code — 2026-11-27
+- [x] Regulamentação estadual das 27 UFs cruzada com SICOR, CAF e Censo; seção 6 na apresentação — fahgundin/claude-code (subagentes por região) — 2026-11-28
