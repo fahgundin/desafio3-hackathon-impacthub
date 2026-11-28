@@ -141,6 +141,10 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Ceará — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-ce-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Rio Grande do Norte — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-rn-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Paraíba — normas e programas estaduais ligados ao crédito da agricultura familiar (coletânea)](pesquisa/fontes/2026-pb-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Pernambuco — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-pe-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Alagoas — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-al-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Sergipe — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-se-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Bahia — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (compilação)](pesquisa/fontes/2026-ba-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Barreiras
 
@@ -178,6 +182,10 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar no Ceará](pesquisa/analises/regulamentacao-estadual-ce.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar no Rio Grande do Norte](pesquisa/analises/regulamentacao-estadual-rn.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o crédito da agricultura familiar na Paraíba](pesquisa/analises/regulamentacao-estadual-pb.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar em Pernambuco](pesquisa/analises/regulamentacao-estadual-pe.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar em Alagoas](pesquisa/analises/regulamentacao-estadual-al.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar em Sergipe](pesquisa/analises/regulamentacao-estadual-se.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o crédito da agricultura familiar na Bahia](pesquisa/analises/regulamentacao-estadual-ba.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Entrevistas
 
