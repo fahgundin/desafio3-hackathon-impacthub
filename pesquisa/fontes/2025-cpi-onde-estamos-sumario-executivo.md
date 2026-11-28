@@ -42,3 +42,7 @@ Fontes no PDF: pp. 16, 20, 21 e 26.
 ## Limitações
 - Não há recorte por agricultura familiar nem por tamanho de imóvel, exceto as menções a imóveis de até 4 módulos fiscais.
 - É uma fonte secundária (think tank), compilada a partir do Sicar e dos órgãos estaduais.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): li o mesmo PDF (pdftotext) e registro números nacionais que não estão na tabela acima, para uso na frente E2. Dados até agosto/setembro de 2025. **Inscrição:** a base nacional tinha "quase 8 milhões de cadastros", alta de 4% entre nov/2024 e ago/2025; a Bahia, com mais de 1 milhão, conta por matrícula e não por imóvel (Cefir), o que infla o total. **Análise iniciada:** cerca de 1,6 milhão de cadastros, aproximadamente 20% da base, alta de 41% no período. **Análise concluída (validados):** cerca de 485 mil, pouco mais de 6% da base, alta de 92% sobre 2024; "muitos permanecem abaixo de 5% e quase metade ainda não alcançou sequer 1%". **PRA:** "apenas pequena parte dos cadastros com análise concluída avança" para adesão, Prada e termo de compromisso; o relatório atribui a baixa transição à resistência dos produtores e ao custo e capacidade técnica da restauração; MA foi de pouco mais de 100 para 418 termos e SP de menos de 250 para 730, o que mostra que os números de termos são **acumulados**, não só do ano. Os valores de nov/2025 (724 mil validados, 9%) estão em `2025-cpi-onde-estamos-car-relatorio-completo`.

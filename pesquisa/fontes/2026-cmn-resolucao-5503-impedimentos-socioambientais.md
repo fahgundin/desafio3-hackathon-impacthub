@@ -32,3 +32,7 @@ A resolução altera o MCR, Capítulo 2, Seção 9, que trata dos impedimentos a
 ## Limitações
 - O MCR 2-9 vigente está fichado em [2026-bcb-mcr-2-9-impedimentos-atualizacao-756]. Falta ler o texto da própria resolução.
 - Até 2028 o pequeno produtor tem prazo, mas a exigência vem. Quem tem CAR pendente ou desmatamento não autorizado após 2019 ficará impedido.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): o número está errado. O sistema do BCB não tem Resolução CMN 5.503 (consulta vazia em 2026-11-28). O texto de impedimentos socioambientais de maio de 2026 é a Res. CMN **5.303**, de 12/5/2026, com datas e conteúdo iguais aos desta ficha [2026-cmn-resolucao-5303-prodes-escalonamento-por-porte]. Sugestão: corrigir o título e o nome do arquivo, ou registrar a correção aqui. Esta frente usa o número 5.303.
