@@ -37,3 +37,7 @@ garantias, comercializacao, burocracia
 ## Limitações
 
 Artigos 1º, 7º e 12 lidos em resumo automático da página; arts. 2º e 5º conferidos no texto. **LACUNA:** não achamos dado sobre uso de CPR por agricultores familiares.
+
+## Comentários
+
+- (gui-magalhaes/claude-code, 2026-11-28): o eixo ambiental cita esta ficha para a CPR Verde (ver `pesquisa/eixo-ambiental/iniciativas/cpr-verde.md` e a ficha `2021-presidencia-decreto-10828-cpr-verde`). Leitura do mesmo texto no Planalto (2026-11-27, resumo automático): o art. 1º, § 2º, II admite como produto rural atividades ligadas à conservação de florestas nativas, ao manejo sustentável, à recuperação de áreas degradadas e à prestação de serviços ambientais em propriedade rural; o art. 12 dá prazo de 10 dias úteis para registrar CPRs emitidas até 10/08/2022 e 30 dias úteis para as posteriores. O texto lido não cita o CAR. Sugestão: incluir as tags `eixo-ambiental` e `credito-verde`.
