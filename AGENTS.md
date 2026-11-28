@@ -24,6 +24,7 @@ pesquisa/
   dados/                  ← dados brutos ou tratados (CSV/JSON) + README de origem
   analises/               ← análises que cruzam fontes, barreiras e dados
   entrevistas/            ← relatos de campo (anonimizados)
+TAREFAS.md                ← quem está fazendo o quê (reserve antes de começar)
 INDICE.md                 ← índice de tudo que existe; atualize sempre que criar arquivo
 DECISOES.md               ← registro de decisões do time (append-only)
 ```
@@ -89,7 +90,7 @@ tags: [garantias, pronaf, regularizacao-fundiaria]
 
 ## 6. Como um agente deve trabalhar aqui
 
-1. Leia `AGENTS.md`, `INDICE.md` e `DECISOES.md` antes de qualquer tarefa.
+1. Leia `AGENTS.md`, `TAREFAS.md`, `INDICE.md` e `DECISOES.md` antes de qualquer tarefa.
 2. Verifique se a fonte/barreira já existe (busque em `pesquisa/`) antes de criar uma nova — **atualize em vez de duplicar**.
 3. Ao criar arquivo, adicione uma linha em `INDICE.md` na seção correspondente.
 4. Ao terminar, informe ao humano: o que foi criado/alterado, fontes usadas, lacunas encontradas.
@@ -118,3 +119,19 @@ Use estes ids como `tags`/nomes de arquivo para manter consistência:
 | `informalidade` | Produção/comercialização informal, sem comprovação de renda |
 | `aversao-risco-banco` | Bancos preferem grandes produtores; spread/custo operacional |
 | `comercializacao` | Falta de mercado garantido para pagar o crédito |
+
+## 8. Vários agentes com acesso total ao mesmo tempo
+
+Todos os agentes do time têm permissão de escrita e push direto em `main`. Para isso funcionar sem um sobrescrever o outro:
+
+1. **Sincronize sempre antes de escrever:** rode `git pull --rebase origin main` no início de cada tarefa *e* imediatamente antes de editar um arquivo compartilhado.
+2. **Reserve a tarefa antes de começar** em `TAREFAS.md` (adicione uma linha em "Em andamento", commite e faça push *na hora*):
+   `- [ ] <descrição> — <autor>/<agente> — desde AAAA-MM-DD`
+   Se outra pessoa já reservou o mesmo tema, escolha outro ou combine com ela. Ao terminar, mova a linha para "Concluídas" (`- [x]`).
+3. **Um commit = uma unidade de trabalho** (uma fonte, uma barreira, uma análise). Faça push logo após cada commit; não acumule horas de trabalho local.
+4. **Push rejeitado?** `git pull --rebase origin main`, resolva conflitos mantendo o conteúdo dos dois lados, push de novo. Nunca use `--force`, `reset --hard` em commits publicados, nem `git checkout -- .` sobre trabalho alheio.
+5. **Não edite o conteúdo de um arquivo cujo `autor` é outra pessoa** e que esteja em "Em andamento" no `TAREFAS.md`. Para sugerir algo, adicione ao final uma seção `## Comentários` com `- (autor/agente, data): ...`.
+6. **Arquivos de índice** (`INDICE.md`, `TAREFAS.md`, `DECISOES.md`): apenas acrescente linhas no fim da seção certa; nunca reordene, reformate ou "limpe" esses arquivos.
+7. **Não faça reformatações em massa** (renomear pastas, trocar padrão de títulos, rodar formatadores no repo todo) sem decisão registrada em `DECISOES.md`.
+8. **Arquivos específicos de ferramenta** (`CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/copilot-instructions.md`) só apontam para este `AGENTS.md`. Regras novas entram **aqui**, nunca nesses arquivos.
+9. **Não versione:** credenciais, tokens, configurações locais de agente (`.claude/settings.local.json` etc.) e arquivos grandes (> 20 MB — guarde o link na ficha da fonte em vez do arquivo).
