@@ -33,7 +33,7 @@ Não crie pastas novas no nível raiz sem registrar a decisão em `DECISOES.md`.
 
 ## 3. Convenções de arquivos
 
-- **Nomes:** `kebab-case`, sem acentos, sem espaços. Ex.: `pesquisa/barreiras/falta-de-garantias.md`.
+- **Nomes:** `kebab-case`, sem acentos, sem espaços. Ex.: `pesquisa/barreiras/garantias.md`. Em barreiras, o nome do arquivo é o id da taxonomia (seção 7).
 - **Fontes:** `pesquisa/fontes/AAAA-orgao-titulo-curto.md`. Ex.: `2023-bcb-relatorio-cidadania-financeira.md`.
 - **Toda nota começa com front matter YAML:**
 

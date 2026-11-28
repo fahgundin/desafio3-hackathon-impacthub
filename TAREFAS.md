@@ -4,6 +4,8 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 
 ## Em andamento
 
+- [ ] Pesquisa de patrimonio e papelada (garantias, regularizacao-fundiaria, documentacao, informalidade) — cuasare/claude-code — desde 2026-11-27
+
 ## Concluídas
 
 - [x] Estrutura inicial e AGENTS.md — fahgundin/claude-code — 2026-11-27
