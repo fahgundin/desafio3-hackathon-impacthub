@@ -178,6 +178,14 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [CPI, CAR a CAR (2024)](pesquisa/fontes/2024-cpi-car-a-car-instituicoes-financeiras.md) — 36% do crédito subsidiado foi para imóveis com desmatamento (gui-magalhaes)
 - [Sicoob Mapas](pesquisa/fontes/2026-sicoob-app-mapas.md) — captura de coordenadas para o crédito; marginal (gui-magalhaes)
 - [TNC, termo de referência dos NAP no Pará](pesquisa/fontes/2025-tnc-tdr-nap-pecuaria-sustentavel-para.md) — núcleos de orientação para pequenos de até 4 módulos fiscais (gui-magalhaes)
+- [Lei PA 9.312/2021 — Fundo Garantidor do Pequeno Produtor Rural e da Indústria para Bioeconomia (FGPPIB)](pesquisa/fontes/2021-pa-lei-9312-fgppib.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Pará — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-pa-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Rondônia — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-ro-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Acre — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-ac-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Amazonas — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-am-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Amapá — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-ap-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Roraima — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-rr-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Tocantins — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-to-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Barreiras
 
@@ -225,6 +233,13 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o acesso ao crédito rural no Paraná](pesquisa/analises/regulamentacao-estadual-pr.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural em Santa Catarina](pesquisa/analises/regulamentacao-estadual-sc.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural no Rio Grande do Sul](pesquisa/analises/regulamentacao-estadual-rs.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Pará](pesquisa/analises/regulamentacao-estadual-pa.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Rondônia](pesquisa/analises/regulamentacao-estadual-ro.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Acre](pesquisa/analises/regulamentacao-estadual-ac.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Amazonas](pesquisa/analises/regulamentacao-estadual-am.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Amapá](pesquisa/analises/regulamentacao-estadual-ap.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Roraima](pesquisa/analises/regulamentacao-estadual-rr.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Tocantins](pesquisa/analises/regulamentacao-estadual-to.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Entrevistas
 
