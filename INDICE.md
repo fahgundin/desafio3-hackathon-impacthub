@@ -83,6 +83,17 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [IBGE/SIDRA 6754, estabelecimentos por atividade e área](pesquisa/fontes/2019-ibge-sidra-estabelecimentos-tipologia-atividade-area.md) — 5,07 mi de estabelecimentos, 76,8% familiares, Brasil e regiões; denominador das taxas (gui-magalhaes)
 - [IBGE/SIDRA 6912, leite de vaca](pesquisa/fontes/2019-ibge-sidra-leite-de-vaca-tipologia.md) — 1,18 mi de estabelecimentos produziram leite (23,2%), 955 mil familiares (gui-magalhaes)
 - [IBGE/SIDRA Censo 2006, motivos da não obtenção (Brasil e regiões)](pesquisa/fontes/2006-ibge-sidra-motivos-nao-obtencao-financiamento.md) — tabelas 828, 1119 e 1887 por agricultura familiar, atividade e região; complementa a ficha de 2006 do fahgundin (gui-magalhaes)
+- [Banco do Agricultor Paranaense](pesquisa/fontes/2025-fomentopr-banco-do-agricultor-paranaense.md) — equalização de juros no PR, R$ 1 bi, 7,8 mil projetos (fahgundin)
+- [Fundo de Aval Rural PR (Lei 22.136/2024)](pesquisa/fontes/2024-pr-lei-22136-fundo-de-aval-rural.md) — aval do Pronaf estendido a cooperativas; sem convênio vigente em 2024 (fahgundin)
+- [FIDC Agro Paraná](pesquisa/fontes/2025-pr-fidc-agro-parana.md) — estado como cotista sênior, via cooperativas e integradoras (fahgundin)
+- [FEAPER/Troca-Troca RS](pesquisa/fontes/2025-sdr-rs-feaper-troca-troca.md) — insumo antecipado com subsídio e anistia climática, via entidades (fahgundin)
+- [Subvenção de juros SC](pesquisa/fontes/2025-sar-sc-subvencao-juros-pronaf.md) — "juro zero" do Pronaf e Pronamp pelo FDR, sem avaliação (fahgundin)
+- [Titulação do Interpi (PI)](pesquisa/fontes/2025-interpi-pi-titulacao-terras.md) — mais de 10 mil famílias tituladas em 3 anos (fahgundin)
+- [Pronaf CE +52% e Agroamigo](pesquisa/fontes/2026-imprensa-ce-pronaf-crescimento-agroamigo.md) — R$ 1,93 bi em 12 meses; causa não explicada (fahgundin)
+- [Emater-PA, projetos de crédito](pesquisa/fontes/2025-emater-pa-projetos-credito.md) — meta de projetos Pronaf; confiança baixa (fahgundin)
+- [Pronaf Mulher 2025/26 (MDA)](pesquisa/fontes/2026-mda-plano-safra-25-26-pronaf-mulher.md) — +106%; mulheres com 41% das operações (fahgundin)
+- [CPI 2025, CAR por estado](pesquisa/fontes/2025-cpi-onde-estamos-car-relatorio-estados.md) — validação do CAR: ES 65%, MT 21% (fahgundin)
+- [PL 2213/2025, FGO Pronaf](pesquisa/fontes/2025-camara-pl-2213-fgo-pronaf.md) — até R$ 500 mi em garantias; situação não confirmada (fahgundin)
 
 ## Barreiras
 
@@ -103,5 +114,6 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Mapa de órgãos MT](pesquisa/analises/mapa-orgaos-mt-credito-rural.md) — 16 órgãos e o papel de cada um; ATER x crédito por município (fahgundin)
 - [Plataformas existentes para o pequeno produtor e o que ainda falta](pesquisa/analises/plataformas-existentes-pequeno-produtor.md) — 19 iniciativas comparadas por categoria (regularização, gestão, crédito, outros apoios), barreiras atacadas e 7 lacunas de mercado; confiança média (gui-magalhaes)
 - [Panorama nacional do produtor: perfil, financiamento e motivos](pesquisa/analises/panorama-nacional-perfil-produtor.md) — ramo, área e região (Censo 2017), taxa de crédito, motivos de 2006 ordenados pela taxonomia, demanda reprimida e comparação com MT (gui-magalhaes)
+- [Boas práticas estaduais](pesquisa/analises/boas-praticas-estaduais-credito-af.md) — 12 instrumentos de outros estados comparados com MT (fahgundin)
 
 ## Entrevistas
