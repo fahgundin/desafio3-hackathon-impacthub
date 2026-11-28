@@ -186,6 +186,15 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Amapá — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-ap-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Roraima — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-rr-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Tocantins — normas e instrumentos estaduais ligados ao crédito da agricultura familiar (levantamento 2026)](pesquisa/fontes/2026-to-legislacao-credito-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [CPI/PUC-Rio — Onde estamos na implementação do Código Florestal, edição 2025 (sumário executivo, lido na íntegra)](pesquisa/fontes/2025-cpi-onde-estamos-sumario-executivo.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [São Paulo — normas estaduais que condicionam o crédito da agricultura familiar (FEAP, terras, CAR/PRA, inspeção, nota fiscal, compras)](pesquisa/fontes/2026-sp-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Imprensa — FEAP/SP 2025-2026 (crédito, subvenções, FEAP Mulher, Pró-Trator) e CAR validado em SP](pesquisa/fontes/2026-imprensa-sp-feap-credito-subvencoes.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Minas Gerais — normas estaduais que condicionam o crédito da agricultura familiar (Pedraf, PAAFamiliar, PRA, agroindústria, NFA-e, terras)](pesquisa/fontes/2026-mg-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Agência Minas e imprensa — títulos de regularização fundiária rural (Seapa) e BDMG na agricultura familiar (2025-2026)](pesquisa/fontes/2026-agenciaminas-titulacao-rural-bdmg.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Espírito Santo — normas estaduais que condicionam o crédito da agricultura familiar (terras, CAR/PRA, SUSAF-ES, Funsaf, compras, nota fiscal)](pesquisa/fontes/2026-es-legislacao-agricultura-familiar.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Governo do ES — emissão de CAF pelo Incaper em 2025 e Plano de Crédito Rural 2025/26](pesquisa/fontes/2026-governo-es-caf-incaper-plano-credito-rural.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Emater-Rio — Relatório de Atividades 2024 (crédito rural educativo, PEFATE/Agrofundo, Prosperar, CAF)](pesquisa/fontes/2024-emater-rio-relatorio-atividades.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Rio de Janeiro — normas estaduais de terras (Iterj), CAR/PRA (Inea) e agricultura familiar](pesquisa/fontes/2026-rj-legislacao-terras-car-af.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Barreiras
 
@@ -240,6 +249,10 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Amapá](pesquisa/analises/regulamentacao-estadual-ap.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Roraima](pesquisa/analises/regulamentacao-estadual-rr.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Tocantins](pesquisa/analises/regulamentacao-estadual-to.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em São Paulo](pesquisa/analises/regulamentacao-estadual-sp.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar em Minas Gerais](pesquisa/analises/regulamentacao-estadual-mg.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Espírito Santo](pesquisa/analises/regulamentacao-estadual-es.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
+- [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Rio de Janeiro](pesquisa/analises/regulamentacao-estadual-rj.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 
 ## Entrevistas
 
