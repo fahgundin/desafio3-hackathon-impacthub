@@ -7,7 +7,6 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [ ] Pesquisa de patrimonio e papelada (garantias, regularizacao-fundiaria, documentacao, informalidade) — cuasare/claude-code — desde 2026-11-27
 - [ ] Dados oficiais MT (IBGE Censo Agro/PAM/PPM, BCB SICOR) + regulamentação estadual MT — fahgundin/claude-code — desde 2026-11-27
 - [ ] SICOR por município de MT x Censo 2017 (exclusão persiste?) — fahgundin/claude-code (subagente) — desde 2026-11-27
-- [ ] Embargos do Ibama x crédito da AF no Brasil (UF e municípios) — fahgundin/claude-code — desde 2026-11-28
 
 ## Concluídas
 
@@ -30,3 +29,4 @@ Reserve antes de começar (commit + push imediato). Formato: `- [ ] descrição 
 - [x] Eixo ambiental E2: Código Florestal na prática (CAR, PRA, APP, Reserva Legal, regras para até 4 módulos fiscais, Lei 15.190/2025 de licenciamento; só nível federal, estados ficam com fahgundin) — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Eixo ambiental E3: exigências ambientais de mercado que chegam ao produtor (EUDR, moratória da soja, rastreabilidade do gado) — gui-magalhaes/claude-code (subagente) — 2026-11-28
 - [x] Existe software que resolva o acesso ao credito? (exterior, ferramentas para intermediarios, startups e score rural, lacunas da analise de plataformas) — cuasare/claude-code (subagentes) — 2026-11-28
+- [x] Embargos do Ibama x crédito da AF no Brasil (UF e municípios) — fahgundin/claude-code — 2026-11-28

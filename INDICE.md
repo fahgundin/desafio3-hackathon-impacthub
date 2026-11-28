@@ -498,6 +498,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [software-projeto-e-proposta-de-credito](pesquisa/analises/software-projeto-e-proposta-de-credito.md) — Software usado por quem monta a proposta de crédito rural e Pronaf no Brasil (cuasare)
 - [software-publico-open-source-e-apis](pesquisa/analises/software-publico-open-source-e-apis.md) — Software público, código aberto e APIs: o que já ocupa a jornada até o crédito e o que um protótipo pode reaproveitar (cuasare)
 - [software-score-e-fintechs-rurais](pesquisa/analises/software-score-e-fintechs-rurais.md) — Score rural, CPR digital, garantias, gestão, Open Finance e investimento: o que o setor privado oferece ao agricultor familiar (cuasare)
+- [Embargos x crédito da AF no Brasil](pesquisa/analises/embargos-brasil-credito.md) — 92 mil embargos ativos, 93% da área na Amazônia Legal; relação negativa no país (UF −0,41), mas some dentro das regiões: embargo não explica onde falta crédito (fahgundin)
 
 ## Entrevistas
 
