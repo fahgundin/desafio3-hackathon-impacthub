@@ -51,6 +51,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [FCO em MT (Sudeco/BB)](pesquisa/fontes/2024-sudeco-fco-mt.md) — R$ 18,5 bi em 36,9 mil operações 2019-2024; confiança baixa (fahgundin)
 - [Empaer-MT, ATER](pesquisa/fontes/2026-empaer-mt-ater.md) — capacidade da ATER pública e projetos de crédito (fahgundin)
 - [Conab, PAA em MT](pesquisa/fontes/2025-conab-paa-mt.md) — R$ 80 mi, 215 organizações 2023-2025 (fahgundin)
+- [BCB SICOR, MT 2020–2026](pesquisa/fontes/2026-bcb-sicor-mt.md) — contratos Pronaf em MT caíram 36% entre 2021 e 2025; linhas de inclusão quase sem uso (fahgundin)
 
 ## Barreiras
 

@@ -7,7 +7,7 @@ criado: 2026-11-27
 atualizado: 2026-11-27
 status: revisao
 confianca: alta
-fontes: [2017-ibge-censo-agropecuario, 2006-ibge-censo-agropecuario, 2024-ibge-pam-ppm]
+fontes: [2026-bcb-sicor-mt, 2022-cna-fim-emissao-dap, 2023-cna-pane-caf, 2025-cmn-voto-35-fim-dap, 2017-ibge-censo-agropecuario, 2006-ibge-censo-agropecuario, 2024-ibge-pam-ppm]
 tags: [mato-grosso, censo-agro, agricultura-familiar, financiamento, estrutura-fundiaria, motivos]
 ---
 
@@ -96,6 +96,22 @@ Metade dos que não obtiveram crédito disse que **não precisou** (50%). Entre 
 
 > Interpretação: as regiões de colonização dirigida do norte, com cooperativas e cadeia de leite e gado estruturadas, acessam mais. As regiões tradicionais (Baixada Cuiabana, Pantanal) e de conflito fundiário (Araguaia) acessam menos. **Hipótese a testar** com dados de agências bancárias e cooperativas por município.
 
+### 8. Situação atual (BCB/SICOR, 2020–2026): o Pronaf encolheu em MT
+| Ano | Contratos Pronaf | Pronaf Custeio | % do valor total que é Pronaf |
+|---|---|---|---|
+| 2021 | 21.218 | 12.514 | 5,2% |
+| 2022 | 20.378 | **14.090** | 4,9% |
+| 2023 | 18.011 | 12.089 | 3,8% |
+| 2024 | 15.835 | 9.271 | 4,4% |
+| 2025 | **13.634** | **7.288** | 3,8% |
+| 2026 (jan–out) | 16.358 | 4.216 | 4,9% |
+
+- Entre 2021 e 2025, os **contratos de Pronaf caíram 36%** e os de Pronaf Custeio caíram 48% em relação a 2022 [2026-bcb-sicor-mt]. No mesmo período, o crédito total de MT ficou **mais concentrado**: menos contratos e valor médio maior, com as operações sem programa passando de R$ 1,1 mi para R$ 2,1 mi por contrato.
+- A queda **coincide** com a transição de documentos. A emissão de DAP acabou em 31/10/2022, o sistema do CAF teve falhas em 2023 e a última DAP perdeu a validade em jun/2025 [2022-cna-fim-emissao-dap, 2023-cna-pane-caf, 2025-cmn-voto-35-fim-dap]. Ver `pesquisa/barreiras/documentacao.md`.
+  > Interpretação: é uma hipótese forte, mas **não comprovada**. Também pesam no período a Selic alta (custo da equalização e limite de orçamento do Plano Safra) e, depois, as restrições socioambientais do MCR 2-9. O teste seria comparar a queda em MT com a de outras UFs e o número de CAFs ativos em MT ao longo do tempo.
+- A retomada de 2026 vem quase toda da linha **Reforma Agrária** (7.092 contratos, contra 361 em 2025). É preciso investigar se está ligada a ações do Incra ou ao Desenrola Rural.
+- As **linhas de inclusão praticamente não chegam a MT**: Pronaf Mulher teve 40 contratos em 2025, agroindústria menos de 10 por ano e agroecologia menos de 5 por ano. Isso conversa com os 15 mil estabelecimentos familiares dirigidos por mulheres em MT (Censo 2017).
+
 ## Cruzamentos
 - Tamanho × acesso × motivo: os menores acessam menos e citam mais medo e falta de garantia.
 - Posse × acesso × motivo: ocupantes e comodatários são os mais excluídos e citam falta de garantia.
@@ -110,6 +126,6 @@ Metade dos que não obtiveram crédito disse que **não precisou** (50%). Entre 
 4. Para territórios piloto, a Baixada Cuiabana e o Araguaia têm a maior exclusão e a maior presença de agricultura familiar.
 
 ## Limitações
-- Os dados de acesso são de 2017 e os de motivo, de 2006. **É preciso atualizar com SICOR/BCB, que traz contratos recentes, e com pesquisa de campo.**
+- Os dados de acesso por estabelecimento são de 2017 e os de motivo, de 2006. O SICOR (seção 8) é atual, mas conta contratos, não produtores. Uma pesquisa de campo continua necessária.
 - "Obteve financiamento" não separa quem foi recusado de quem não pediu.
 - Os motivos de 2006 são anteriores ao CAR e à digitalização bancária. Uma pesquisa de campo precisaria refazer essa pergunta hoje.

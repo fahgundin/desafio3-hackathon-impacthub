@@ -284,6 +284,43 @@ def main():
     p(f"\nPPM {anop}:\n")
     p(tabela(["Rebanho", "Cabeças"], [[r["Tipo de rebanho"], fmt(num(r["valor"]))] for r in filtra(ppm, periodo=anop)]))
 
+    # 9. Crédito rural contratado em MT (BCB/SICOR)
+    with open(D / "bcb" / "sicor_mt_programa_subprograma.csv", encoding="utf-8") as fh:
+        sic = list(csv.DictReader(fh))
+    FIN = ["Custeio", "Investimento", "Comercializacao", "Industrializacao"]
+    qtd = lambda r: sum(int(r[f"Qtd{k}"]) for k in FIN)  # noqa: E731
+    val = lambda r: sum(float(r[f"Vl{k}"]) for k in FIN)  # noqa: E731
+
+    def prog(r):
+        n = r["nomePrograma"].upper()
+        return "Pronaf" if n.startswith("PRONAF") else "Pronamp" if n.startswith("PRONAMP") else \
+            "Sem programa" if n.startswith("SEM PROGRAMA") else "Outros programas"
+    G = ["Pronaf", "Pronamp", "Sem programa", "Outros programas"]
+    ag = defaultdict(lambda: [0, 0.0])
+    for r in sic:
+        ag[(r["AnoEmissao"], prog(r))][0] += qtd(r)
+        ag[(r["AnoEmissao"], prog(r))][1] += val(r)
+    anos = sorted({a for a, _ in ag})
+    ult = max(r["AnoEmissao"] for r in sic)
+    meses = max(r["MesEmissao"] for r in sic if r["AnoEmissao"] == ult)
+    p(f"\n## 9. Crédito rural contratado em MT por programa — BCB/SICOR ({anos[0]}–{ult}; {ult} até o mês {meses})\n")
+    lin = []
+    for a in anos:
+        tq = sum(ag[(a, g)][0] for g in G)
+        tv = sum(ag[(a, g)][1] for g in G)
+        lin.append([a, fmt(tq), fmt(tv / 1e9, 1)] + [
+            f"{fmt(ag[(a, g)][0])} ({pct(ag[(a, g)][0], tq)}) · R$ {fmt(ag[(a, g)][1] / 1e9, 2)} bi ({pct(ag[(a, g)][1], tv)})"
+            for g in G] + [fmt(ag[(a, 'Pronaf')][1] / max(ag[(a, 'Pronaf')][0], 1) / 1e3)])
+    p(tabela(["Ano", "Contratos", "R$ bi"] + G + ["Pronaf: R$ mil/contrato"], lin))
+    sp = defaultdict(lambda: defaultdict(lambda: [0, 0.0]))
+    for r in sic:
+        if prog(r) == "Pronaf":
+            sp[r["nomeSubPrograma"].strip()][r["AnoEmissao"]][0] += qtd(r)
+            sp[r["nomeSubPrograma"].strip()][r["AnoEmissao"]][1] += val(r)
+    p("\n### Pronaf em MT por linha (número de contratos)\n")
+    top = sorted(sp, key=lambda k: -sum(v[0] for v in sp[k].values()))[:10]
+    p(tabela(["Linha"] + anos, [[k] + [fmt(sp[k][a][0]) for a in anos] for k in top]))
+
     print("\n".join(out))
 
 
