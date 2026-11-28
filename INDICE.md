@@ -527,6 +527,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Escopo documental da plataforma: todos os documentos em 7 camadas](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#escopo-documental-todos-os-documentos-em-camadas) — pessoais, CAF, terra, ambientais, fiscais, sanitários e crédito, com links para os catálogos de gui-magalhaes e a barreira de documentação (fahgundin)
 - [Validação do escopo "todos os documentos"](pesquisa/analises/solucao-acompanhamento-whatsapp-painel.md#validação-do-escopo-ampliado-todos-os-documentos-28112026) — certo como visão, grande para MVP: camadas 1–3 + CAR/embargo primeiro, perfil filtra, um passo por vez; apoiado no teste do RAImundo (fahgundin)
 - [Análise crítica da ideia central do projeto](pesquisa/analises/analise-ideia-central-projeto.md) — o que a pesquisa sustenta, 14 pontos de fricção, o que ficou de fora da descrição e perguntas sem resposta, com recorte inicial sugerido (gui-magalhaes)
+- [Canvas do problema (board do hackathon)](pesquisa/analises/canvas-do-problema.md) — quem sofre, onde, problema, como resolvem hoje, por que não funciona, ligação climática e problema em uma frase, só com dados já coletados (gui-magalhaes)
 
 ## Entrevistas
 
