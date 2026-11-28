@@ -30,6 +30,7 @@ pesquisa/
     iniciativas/          ← uma ficha por iniciativa, programa, OSC ou fundo
     analises/             ← análises do eixo
     dados/                ← dados do eixo + README de origem
+apresentacoes/            ← apresentações formuladas a partir dos dados (HTML, slides)
 TAREFAS.md                ← quem está fazendo o quê (reserve antes de começar)
 INDICE.md                 ← índice de tudo que existe; atualize sempre que criar arquivo
 DECISOES.md               ← registro de decisões do time (append-only)
@@ -104,6 +105,7 @@ tags: [garantias, pronaf, regularizacao-fundiaria]
 4. Ao terminar, informe ao humano: o que foi criado/alterado, fontes usadas, lacunas encontradas.
 5. Não altere as regras deste arquivo sem pedido explícito de um humano do time; quando alterar, registre em `DECISOES.md`.
 6. Prefira Markdown puro (tabelas, listas). Gráficos/planilhas vão em `pesquisa/dados/` ou `pesquisa/analises/` com o arquivo-fonte versionado.
+   **Apresentações** formuladas a partir dos dados (páginas HTML, slides) vão em `apresentacoes/`, com nome `AAAA-MM-DD-titulo-curto.ext`. Uma apresentação não é fonte: todo número nela precisa existir numa nota de `pesquisa/`, e ela deve listar as notas de origem. Hipóteses e conclusões sugeridas aparecem marcadas como tal. Registre cada apresentação em `INDICE.md`, na seção "Apresentações".
 7. **Expanda para vários agentes sempre que possível.** Se a ferramenta permitir subagentes, divida a tarefa em frentes independentes e rode-as em paralelo (ex.: um subagente por categoria de plataforma, por barreira ou por tipo de fonte). Os subagentes seguem todas as regras deste arquivo. O agente principal revisa o resultado, atualiza `INDICE.md`/`TAREFAS.md` e faz os commits, para que vários processos não mexam no git ao mesmo tempo.
 
 ## 7. Taxonomia inicial de barreiras (expanda conforme a pesquisa)

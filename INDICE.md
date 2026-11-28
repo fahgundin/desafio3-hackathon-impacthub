@@ -174,3 +174,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 ## Eixo ambiental
 
 - [README do eixo ambiental](pesquisa/eixo-ambiental/README.md) — escopo, quatro frentes (crédito verde, PSA e subsídios, OSCs, regularização como porta de entrada) e tags (gui-magalhaes)
+
+## Apresentações
+
+- [Por que o agricultor familiar não chega ao crédito](apresentacoes/2026-11-28-panorama-credito-agricultura-familiar.html) — página HTML com perfil, acesso, motivos, caso MT, o que já existe e seis sugestões de conclusão (gui-magalhaes)

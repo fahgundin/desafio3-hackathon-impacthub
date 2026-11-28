@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crédito no campo</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-2: #f3f2ee;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #898781;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --s1: #2a78d6;   /* azul: Brasil / série única */
+  --s2: #eb6834;   /* laranja: Mato Grosso */
+  --s3: #1baf7a;   /* verde-água: Centro-Oeste sem MT */
+  --neg: #e34948;  /* polo negativo do divergente */
+  --neutral-bar: #c3c2b7;
+  --accent-wash: #e8f1fc;
+  --warn-wash: #fdf1e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+    --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+    --neutral-bar: #4a4a46; --accent-wash: #16263a; --warn-wash: #2e2216;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --surface-2: #232321;
+  --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --neg: #e66767;
+  --neutral-bar: #4a4a46; --accent-wash: #16263a; --warn-wash: #2e2216;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--page); color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 80px; }
+header.hero { padding: 24px 0 8px; }
+.eyebrow { color: var(--muted); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; }
+h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 24px; margin: 56px 0 6px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 0 0 4px; }
+p.lede { color: var(--ink-2); font-size: 18px; max-width: 760px; margin: 0; }
+p.sub { color: var(--ink-2); margin: 0 0 20px; max-width: 760px; }
+.small { font-size: 13px; color: var(--muted); }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+nav.toc a { font-size: 14px; color: var(--ink-2); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
+nav.toc a:hover { color: var(--ink); border-color: var(--axis); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 28px 0 0; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.tile .v { font-size: 32px; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+.tile .l { color: var(--ink-2); font-size: 14px; margin-top: 6px; }
+.tile .s { color: var(--muted); font-size: 12px; margin-top: 8px; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; min-width: 0; }
+.card .cap { color: var(--ink-2); font-size: 14px; margin: 0 0 14px; }
+.card .src { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
+
+/* barras horizontais */
+.hbar .row { display: grid; grid-template-columns: minmax(96px, 38%) 1fr 64px; align-items: center; gap: 10px; padding: 3px 0; cursor: default; }
+.hbar .row:hover .lbl { color: var(--ink); }
+.hbar .lbl { font-size: 13px; color: var(--ink-2); line-height: 1.25; }
+.hbar .track { position: relative; height: 14px; }
+.hbar .bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; min-width: 2px; }
+.hbar .val { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--ink); text-align: right; }
+.hbar.grouped .track { height: 22px; }
+.hbar.grouped .bar { height: 10px; bottom: auto; }
+.hbar.grouped .bar.b2 { top: 12px; }
+.hbar.grouped .val { font-size: 12px; line-height: 1.2; }
+.hbar .row.hl .lbl { color: var(--ink); font-weight: 600; }
+
+/* divergente */
+.div .track { height: 14px; position: relative; }
+.div .zero { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--axis); }
+.div .bar { position: absolute; top: 0; bottom: 0; }
+.div .bar.pos { border-radius: 0 4px 4px 0; }
+.div .bar.neg { border-radius: 4px 0 0 4px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+details.tbl { margin-top: 12px; }
+details.tbl summary { font-size: 13px; color: var(--muted); cursor: pointer; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 8px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--ink-2); font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* gráfico de linha */
+.linewrap { position: relative; }
+svg.line { width: 100%; height: auto; display: block; overflow: visible; }
+svg.line text { fill: var(--muted); font-size: 11px; font-family: inherit; }
+svg.line .gl { stroke: var(--grid); stroke-width: 1; }
+svg.line .base { stroke: var(--axis); stroke-width: 1; }
+svg.line .ser { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+svg.line .cross { stroke: var(--axis); stroke-width: 1; }
+svg.line .lab { font-size: 12px; fill: var(--ink-2); }
+
+/* cadeia */
+.chain { display: grid; gap: 8px; }
+.chain .link { display: grid; grid-template-columns: 1fr 24px 1fr; align-items: center; gap: 8px; }
+.chain .box { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+.chain .box b { display: block; font-size: 14px; }
+.chain .box span { color: var(--ink-2); font-size: 13px; }
+.chain .arrow { text-align: center; color: var(--muted); }
+.chain .end { margin-top: 6px; text-align: center; font-weight: 650; padding: 10px; border-radius: 8px; border: 1px dashed var(--axis); }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+ul.clean { margin: 0; padding-left: 18px; }
+ul.clean li { margin: 6px 0; }
+
+.concl { counter-reset: c; display: grid; gap: 12px; }
+.concl .item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px 16px 56px; position: relative; }
+.concl .item::before { counter-increment: c; content: counter(c); position: absolute; left: 16px; top: 15px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-wash); color: var(--s1); font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+.concl .item p { margin: 4px 0 0; color: var(--ink-2); font-size: 15px; }
+.concl .ev { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+.note { background: var(--warn-wash); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+.note b { color: var(--ink); }
+.tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--ink-2); margin-left: 6px; vertical-align: 2px; font-weight: 500; }
+
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--ink); color: var(--surface); font-size: 12px; line-height: 1.4; padding: 6px 9px; border-radius: 6px; max-width: 260px; opacity: 0; transition: opacity .08s; }
+footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 16px; }
+footer code { font-size: 12px; }
+@media (max-width: 520px) {
+  .hbar .row { grid-template-columns: minmax(84px, 40%) 1fr 54px; }
+  .chain .link { grid-template-columns: 1fr; }
+  .chain .arrow { transform: rotate(90deg); }
+}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<main>
+
+<header class="hero">
+  <p class="eyebrow">Desafio 3 · Hackathon Impact Hub · pesquisa até 27/11/2026</p>
+  <h1>Por que o agricultor familiar não chega ao crédito</h1>
+  <p class="lede">O que os dados oficiais, as normas e o mapa de plataformas existentes mostram sobre o pequeno produtor brasileiro, onde o acesso ao crédito trava e onde está o furo de mercado.</p>
+  <nav class="toc" aria-label="Seções">
+    <a href="#quem">Quem é o produtor</a>
+    <a href="#acesso">Quem acessa crédito</a>
+    <a href="#motivos">Por que não acessa</a>
+    <a href="#mt">O caso de Mato Grosso</a>
+    <a href="#existe">O que já existe</a>
+    <a href="#conclusoes">Sugestões de conclusão</a>
+    <a href="#limites">Limites e próximos passos</a>
+  </nav>
+  <div class="tiles">
+    <div class="tile"><div class="v">3,9 mi</div><div class="l">estabelecimentos familiares, 76,8% dos 5,07 milhões do país</div><div class="s">Censo Agro 2017</div></div>
+    <div class="tile"><div class="v">15,4%</div><div class="l">dos familiares obtiveram algum financiamento; só 6,9% pelo Pronaf</div><div class="s">Censo Agro 2017</div></div>
+    <div class="tile"><div class="v">3,3 mi</div><div class="l">estabelecimentos familiares sem financiamento, 1,6 milhão deles no Nordeste</div><div class="s">Censo Agro 2017</div></div>
+    <div class="tile"><div class="v">0,5–1,65 mi</div><div class="l">familiares com demanda reprimida, conforme o que se conta como barreira</div><div class="s">Estimativa: motivos de 2006 aplicados a 2017</div></div>
+  </div>
+</header>
+
+<section id="quem">
+  <h2>1. Quem é o produtor</h2>
+  <p class="sub">O produtor típico é familiar, tem menos de 20 hectares, cria animais ou planta lavoura temporária e, mais provavelmente, está no Nordeste.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Atividade principal</h3>
+      <p class="cap">% dos estabelecimentos, pela atividade de maior valor de produção</p>
+      <div id="c-ativ"></div>
+      <p class="src">23,2% dos estabelecimentos produziram leite de vaca (955 mil familiares), mas leite não é grupo próprio: fica dentro de pecuária. Grãos ficam em lavoura temporária. Fonte: IBGE/SIDRA 6754 e 6912.</p>
+    </div>
+    <div class="card">
+      <h3>Tamanho da propriedade</h3>
+      <p class="cap">% dos estabelecimentos por faixa de área</p>
+      <div id="c-area"></div>
+      <p class="src">64,5% têm menos de 20 ha e ocupam só 5,2% da área; os 0,3% com 2.500 ha ou mais concentram 32,8%. Fonte: IBGE/SIDRA 6754.</p>
+    </div>
+  </div>
+</section>
+
+<section id="acesso">
+  <h2>2. Quem acessa crédito</h2>
+  <p class="sub">Ser familiar ou não quase não muda a taxa (15,4% contra 15,6%). O que muda o acesso é <b>região</b>, <b>tamanho</b> e <b>situação da terra</b>.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Taxa de financiamento dos familiares, por região</h3>
+      <p class="cap">% dos estabelecimentos familiares que obtiveram financiamento em 2016/17</p>
+      <div id="c-reg-taxa"></div>
+      <p class="src">O Sul tem 3,2 vezes a taxa do Norte. Fonte: SIDRA 6895 ÷ 6754, cálculo do time.</p>
+    </div>
+    <div class="card">
+      <h3>Familiares sem financiamento, por região</h3>
+      <p class="cap">Número de estabelecimentos familiares</p>
+      <div id="c-reg-sem"></div>
+      <p class="src">A maior taxa está no Sul, mas o maior contingente de excluídos está no Nordeste. Fonte: SIDRA 6895 e 6754, cálculo do time.</p>
+    </div>
+    <div class="card">
+      <h3>Taxa por tamanho da propriedade</h3>
+      <p class="cap">% dos estabelecimentos (todos) que obtiveram financiamento</p>
+      <div id="c-area-taxa"></div>
+      <p class="src">Quem tem menos de 5 ha (1,9 milhão de estabelecimentos) ou não tem área acessa crédito em 10% ou menos dos casos. Fonte: SIDRA 6895 ÷ 6754.</p>
+    </div>
+    <div class="card">
+      <h3>Taxa por situação da terra (familiares)</h3>
+      <p class="cap">% que obtiveram qualquer financiamento</p>
+      <div id="c-cond"></div>
+      <p class="src">O título não é exigência geral do Pronaf, mas quem ocupa sem vínculo formal acessa menos. Ainda assim, 83,8% dos proprietários familiares também não obtiveram crédito. Fonte: SIDRA 6753 e 6895.</p>
+    </div>
+  </div>
+</section>
+
+<section id="motivos">
+  <h2>3. Por que não acessa</h2>
+  <p class="sub">O Censo 2017 não pergunta o motivo. O único retrato oficial é o <b>Censo 2006</b>, anterior à exigência de CAR para crédito e ao fim da DAP, e cada estabelecimento só podia dar <b>um</b> motivo.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Motivo de não ter obtido financiamento</h3>
+      <p class="cap">Agricultura familiar, Brasil, 2006 · % dos 3,58 milhões sem financiamento</p>
+      <div id="c-motivos"></div>
+      <p class="src">"Medo de contrair dívidas" é o maior motivo depois de "não precisou" e não tem id na taxonomia do time. Fonte: IBGE/SIDRA 1119, cálculo do time.</p>
+    </div>
+    <div class="card">
+      <h3>Mato Grosso x Brasil, entre quem precisava</h3>
+      <p class="cap">Todos os produtores, 2006 · % dos que não disseram "não precisou"</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Brasil</span><span><i style="background:var(--s2)"></i>Mato Grosso</span></div>
+      <div id="c-mt-br"></div>
+      <p class="src">Em MT, a burocracia pesa o dobro do Brasil. Fonte: IBGE/SIDRA 828; números de MT do fahgundin, conferidos por duas extrações independentes.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Os motivos mudam de região para região</h3>
+    <p class="cap">Agricultura familiar, 2006 · % dos sem financiamento</p>
+    <div class="tablewrap"><table id="t-motivos-reg"></table></div>
+    <p class="src">No Sul, 71,5% dizem não precisar. No Norte e no Nordeste, a maioria aponta algum motivo: burocracia no Norte, medo de dívida no Nordeste. Fonte: IBGE/SIDRA 1119.</p>
+  </div>
+  <div class="note"><b>Cuidado com a "falta de garantia" em 1,9%.</b> Como só cabia um motivo por estabelecimento, "burocracia" e "outro motivo" (12,9%) provavelmente absorvem exigências de documento e de terra. Entre os <i>ocupantes</i> de MT que precisavam de crédito, 25% citaram falta de garantia, contra 3% dos proprietários.</div>
+</section>
+
+<section id="mt">
+  <h2>4. O caso de Mato Grosso</h2>
+  <p class="sub">MT é o estado onde a pesquisa foi mais fundo. Lá o Pronaf caiu enquanto o resto do país cresceu, e todos os elos da cadeia aparecem.</p>
+  <div class="tiles" style="margin-top:0">
+    <div class="tile"><div class="v">−34%</div><div class="l">contratos do Pronaf em MT de 2021 a 2025, pior UF do país; Brasil +19%</div><div class="s">BCB/SICOR, microdados</div></div>
+    <div class="tile"><div class="v">34%</div><div class="l">dos familiares de MT com CAF ou DAP válido em fev/2025; média do Brasil 77%</div><div class="s">MDA, planilhas do CAF</div></div>
+    <div class="tile"><div class="v">21%</div><div class="l">do CAR validado em MT, contra 65% no Espírito Santo</div><div class="s">CPI/PUC-Rio 2025</div></div>
+    <div class="tile"><div class="v">4%</div><div class="l">do valor do crédito rural de MT vai ao Pronaf, com 38% dos contratos (2025)</div><div class="s">BCB/SICOR</div></div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <h3>Contratos do Pronaf por semestre</h3>
+      <p class="cap">Índice, 2021-S2 = 100 · 2022-S1 não consta da tabela de origem</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Brasil</span><span><i style="background:var(--s2)"></i>Mato Grosso</span><span><i style="background:var(--s3)"></i>Centro-Oeste sem MT</span></div>
+      <div class="linewrap" id="c-linha"></div>
+      <p class="src">MT se descola a partir de 2023-S2, depois do fim da emissão de DAP (out/2022) e da pane do CAF (2023), e chega ao mínimo em 2025-S1, quando vencem as últimas DAPs. O teste entre UFs é inconclusivo: a transição explica parte da queda, não toda. Fonte: BCB/SICOR, análise do fahgundin.</p>
+    </div>
+    <div class="card">
+      <h3>Variação dos contratos do Pronaf, 2021→2025</h3>
+      <p class="cap">%</p>
+      <div id="c-var"></div>
+      <p class="src">Só quatro UFs caíram: MT (−34%), RO (−8%), PR (−6%) e RS (−2%). Fonte: BCB/SICOR, microdados.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Como os motivos se encadeiam</h3>
+    <p class="cap">Basta um elo falhar para o crédito não sair; o mais excluído costuma acumular vários.</p>
+    <div class="chain">
+      <div class="link"><div class="box"><b>Sem título da terra</b><span>ocupante: 6% com crédito em MT</span></div><div class="arrow">→</div><div class="box"><b>Sem garantia e CAR travado</b><span>30% dos CAR de MT têm sobreposição</span></div></div>
+      <div class="link"><div class="box"><b>Sem CAF</b><span>cerca de 34 mil familiares em MT (estimativa)</span></div><div class="arrow">→</div><div class="box"><b>Fora do Pronaf</b><span>CAF ativo é obrigatório desde jun/2025</span></div></div>
+      <div class="link"><div class="box"><b>Sem técnico</b><span>12,5% dos familiares de MT com ATER (Brasil 18,2%)</span></div><div class="arrow">→</div><div class="box"><b>Sem projeto técnico</b><span>municípios com mais ATER: 21% de acesso; com menos: 13%</span></div></div>
+      <div class="link"><div class="box"><b>Produção diversa e informal</b><span>sem nota, sem registro sanitário</span></div><div class="arrow">→</div><div class="box"><b>Banco não consegue avaliar</b><span>Pronaf Mulher: 40 contratos em MT em 2025</span></div></div>
+      <div class="link"><div class="box"><b>Medo de dívida ou inadimplência anterior</b><span>medo sobe a 33% até 10 ha em MT</span></div><div class="arrow">→</div><div class="box"><b>Nem tenta</b><span>autoexclusão, apesar de inadimplência do Pronaf de cerca de 3% no BB</span></div></div>
+      <div class="end">Sem crédito</div>
+    </div>
+    <p class="src">Fontes: Censo Agro 2006 e 2017, BCB/SICOR, MDA, CPI/PUC-Rio, MCR 2-9; síntese do fahgundin. A inadimplência de 3% vem de imprensa (confiança baixa).</p>
+  </div>
+</section>
+
+<section id="existe">
+  <h2>5. O que já existe e o que falta</h2>
+  <p class="sub">Foram mapeadas 19 iniciativas públicas e privadas e 12 políticas estaduais. Elas cobrem etapas isoladas; ninguém amarra a jornada inteira.</p>
+  <div class="card">
+    <div class="tablewrap"><table>
+      <thead><tr><th>Etapa</th><th>O que existe</th><th>O que não resolve</th></tr></thead>
+      <tbody>
+        <tr><td>Documentos (CAF)</td><td>Inscrição gratuita na Rede CAF; CAF 3.0 com validação automática (Receita, CNIS, Incra)</td><td>Presencial, em duas etapas; qualquer divergência entre bases trava a família</td></tr>
+        <tr><td>Regularização ambiental (CAR)</td><td>Análise automatizada em alguns estados (ES validou 65%)</td><td>Validação depende do produtor corrigir sobreposições; MT 21%</td></tr>
+        <tr><td>Terra</td><td>Titulação em escala no Piauí (mais de 10 mil famílias em 3 anos, título junto com o CAR)</td><td>Efeito sobre o crédito não medido; MT entregou 551 escrituras rurais em 2026</td></tr>
+        <tr><td>Nota e registros</td><td>Emissor de nota gratuito no celular (ES); app gratuito de gestão do Senar (cerca de 100 mil usuários)</td><td>Livro-caixa só obrigatório acima de R$ 4,8 mi; nada gera histórico aceito pelo banco</td></tr>
+        <tr><td>Projeto e proposta</td><td>Simulador do Pronaf (MDA); Minha ATER Digital</td><td>O simulador para antes do pedido; ATER digital é voltada ao extensionista e não monta proposta</td></tr>
+        <tr><td>Crédito</td><td>Agroamigo (cerca de 750 mil operações em 2025, com agente na propriedade); cooperativas; fintechs</td><td>Fintechs migraram para tickets altos (Agrolend cerca de R$ 5 mi); cooperativas com ticket médio de cerca de R$ 150 mil</td></tr>
+        <tr><td>Garantia</td><td>Fundo de aval do PR; FIDC do PR via cooperativas; Troca-Troca do RS via entidades</td><td>O fundo do PR terminou 2024 sem convênio com bancos; ter a lei não basta</td></tr>
+        <tr><td>Juros</td><td>Equalização no PR e subvenção em SC</td><td>Beneficia quem já contrata, não quem está fora</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fontes: análise de plataformas (gui-magalhaes) e de boas práticas estaduais (fahgundin). Números de alcance são, em geral, divulgados pelas próprias instituições.</p>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="card">
+      <h3>Os modelos que chegam ao mais pobre têm uma pessoa na ponta</h3>
+      <ul class="clean small" style="color:var(--ink-2);font-size:14px">
+        <li>Agroamigo: o próprio BNB diz que o agente na propriedade é o que segura a inadimplência.</li>
+        <li>Basa Digital: decisão automatizada, mas o levantamento de campo é feito por consultor.</li>
+        <li>CrediAmbiental (Conexsus): ativadores comunitários pagos por meta (R$ 4 mi para 473 famílias).</li>
+        <li>Emater-PA: metas públicas de projetos de Pronaf para a ATER estadual.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>O canal realista é o celular</h3>
+      <ul class="clean small" style="color:var(--ink-2);font-size:14px">
+        <li>84,8% da população rural usava internet em 2024.</li>
+        <li>Só 15% dos domicílios rurais têm computador (urbanos: 34%).</li>
+        <li>O Contrata+Brasil (compras públicas) já avisa o agricultor por WhatsApp.</li>
+        <li>Cerca de 21% dos agricultores familiares acessaram o Pronaf em 2024/25 (CPI/PUC-Rio).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="conclusoes">
+  <h2>6. Sugestões de conclusão</h2>
+  <p class="sub">Leituras do time a partir dos dados. São <b>hipóteses para validar</b> em entrevistas de campo, não resultados medidos.</p>
+  <div class="concl">
+    <div class="item"><h3>O gargalo é processo e intermediação, não falta de linha de crédito</h3>
+      <p>Linhas com boas regras existem e ficam paradas (Pronaf Mulher, Agroindústria e Agroecologia quase sem contratos em MT). Os modelos que escalaram entre os mais pobres têm alguém que faz a ponte com o banco.</p>
+      <div class="ev">Base: SICOR-MT; Agroamigo 750 mil operações; boas práticas estaduais; plataformas.</div></div>
+    <div class="item"><h3>Uma ferramenta para o intermediário pode alcançar mais que um app para o agricultor</h3>
+      <p>Técnico de ATER, cooperativa, sindicato ou agente comunitário: alguém que organize a "prontidão para crédito" da família num checklist único (CAF → terra → CAR → projeto → banco), com o que falta, onde resolver e o que o banco vai pedir. Nenhuma plataforma mapeada amarra essas etapas.</p>
+      <div class="ev">Base: gov.br prevê até um mês de espera por etapa do Pronaf; ATER alcança 12,5% em MT; nenhuma ferramenta monta proposta.</div></div>
+    <div class="item"><h3>O público prioritário é o pequeno sem título no Norte e no Nordeste</h3>
+      <p>Menos de 5 ha ou sem área: 1,9 milhão de estabelecimentos com acesso de 10% ou menos. Ocupantes: 9%. Nordeste: 1,6 milhão de familiares sem crédito. Em MT, a Baixada Cuiabana e o Araguaia têm de 3% a 6% de familiares com crédito.</p>
+      <div class="ev">Base: Censo 2017; análise municipal de MT.</div></div>
+    <div class="item"><h3>O medo de dívida pede um crédito diferente, não só mais crédito</h3>
+      <p>É o maior motivo declarado (22% dos familiares sem crédito em 2006; 27% no Nordeste). Valores iniciais pequenos e progressivos, parcelas na época da safra, seguro embutido e educação financeira atacam a autoexclusão. Baixar juros, como fazem PR e SC, tende a beneficiar quem já contrata.</p>
+      <div class="ev">Base: Censo 2006; Troca-Troca do RS; Desenrola Rural; boas práticas estaduais.</div></div>
+    <div class="item"><h3>Falta histórico financeiro para quem é informal</h3>
+      <p>Um registro simples de vendas e despesas no celular poderia virar comprovação de renda para o banco ou para o técnico. Contratos do PAA e do PNAE também poderiam servir de histórico ou garantia indireta. Nenhuma fonte confirma que os bancos aceitariam: é a principal hipótese a testar com eles.</p>
+      <div class="ev">Base: LCDPR facultativo abaixo de R$ 4,8 mi; app gratuito do Senar preso à ATeG; Contrata+Brasil.</div></div>
+    <div class="item"><h3>A regularização tem prazo e é a ponte com o eixo ambiental</h3>
+      <p>Para imóveis de até 4 módulos fiscais, a verificação de desmatamento pós-2019 no crédito começa em 03/01/2028. Cerca de 34 mil familiares de MT seguem sem CAF. Um mutirão integrado de título, CAR e CAF, no modelo do Piauí, atende o crédito comum e abre a porta para o crédito verde e os pagamentos ambientais.</p>
+      <div class="ev">Base: MCR 2-9; planilhas do CAF; Interpi. O eixo ambiental está em pesquisa.</div></div>
+  </div>
+</section>
+
+<section id="limites">
+  <h2>7. Limites e próximos passos</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Limites dos dados</h3>
+      <ul class="clean" style="color:var(--ink-2);font-size:14px">
+        <li>Os motivos são de 2006; o acesso é de 2017; os contratos são de 2020 a 2026. A cadeia é coerente, mas não foi medida de uma vez.</li>
+        <li>"Obteve financiamento" não separa quem pediu e foi negado de quem não pediu.</li>
+        <li>O SICOR conta contratos, não pessoas.</li>
+        <li>A demanda reprimida de 0,5 a 1,65 milhão é estimativa, não dado do Censo.</li>
+        <li>Quase nenhuma política ou plataforma tem avaliação de impacto; muitos números vêm das próprias instituições.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Em andamento e lacunas</h3>
+      <ul class="clean" style="color:var(--ink-2);font-size:14px">
+        <li><b>Volume de crédito nacional</b> (SICOR, Brasil e regiões): subagente em andamento.<span class="tag">em andamento</span></li>
+        <li><b>Eixo ambiental</b>: crédito verde, PSA, OSCs e regularização como porta de entrada.<span class="tag">em andamento</span></li>
+        <li><b>Entrevistas de campo</b> para atualizar os motivos e abrir o "outro motivo" (30% em MT).<span class="tag">lacuna</span></li>
+        <li><b>Bancos</b>: aceitariam registro simples como comprovação de renda?<span class="tag">lacuna</span></li>
+        <li>Hipótese da <b>fronteira amazônica</b> para a queda do Pronaf em MT e RO.<span class="tag">lacuna</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>: <code>panorama-nacional-perfil-produtor</code>, <code>plataformas-existentes-pequeno-produtor</code> (gui-magalhaes); <code>sintese-motivos-mt</code>, <code>queda-pronaf-mt-vs-ufs</code>, <code>boas-praticas-estaduais-credito-af</code> (fahgundin); <code>barreiras/documentacao</code> e <code>barreiras/regularizacao-fundiaria</code> (cuasare). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>.
+</footer>
+</main>
+
+<script>
+(function () {
+  var fmtPct = function (v) { return v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%'; };
+  var fmtPct2 = function (v) { return v.toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + '%'; };
+  var fmtInt = function (v) { return v.toLocaleString('pt-BR'); };
+  var fmtMil = function (v) { return (v / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' mil'; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+
+  function table(headers, rows, numericFrom) {
+    var h = '<thead><tr>' + headers.map(function (x, i) { return '<th' + (i >= numericFrom ? ' class="n"' : '') + '>' + esc(x) + '</th>'; }).join('') + '</tr></thead>';
+    var b = '<tbody>' + rows.map(function (r) { return '<tr>' + r.map(function (x, i) { return '<td' + (i >= numericFrom ? ' class="n"' : '') + '>' + esc(x) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody>';
+    return h + b;
+  }
+  function tableView(headers, rows) {
+    return '<details class="tbl"><summary>Ver tabela</summary><div class="tablewrap"><table>' + table(headers, rows, 1) + '</table></div></details>';
+  }
+
+  // barras horizontais de uma série
+  function hbar(id, data, o) {
+    o = o || {};
+    var fmt = o.fmt || fmtPct;
+    var max = o.max || Math.max.apply(null, data.map(function (d) { return d[1]; }));
+    var html = '<div class="hbar">' + data.map(function (d) {
+      var w = Math.max(0, d[1] / max * 100);
+      var color = d[2] === 'muted' ? 'var(--neutral-bar)' : 'var(--s1)';
+      var tip = esc(d[0]) + ': <b>' + esc(fmt(d[1])) + '</b>' + (d[3] ? '<br>' + esc(d[3]) : '');
+      return '<div class="row' + (d[2] === 'hl' ? ' hl' : '') + '" data-tip="' + esc(tip) + '"><span class="lbl">' + esc(d[0]) + '</span><span class="track"><span class="bar" style="width:' + w + '%;background:' + color + '"></span></span><span class="val">' + esc(fmt(d[1])) + '</span></div>';
+    }).join('') + '</div>';
+    html += tableView([o.colLabel || 'Categoria', o.colValue || 'Valor'], data.map(function (d) { return [d[0], fmt(d[1])]; }));
+    document.getElementById(id).innerHTML = html;
+  }
+
+  // barras agrupadas (duas séries)
+  function grouped(id, data, names) {
+    var max = Math.max.apply(null, data.map(function (d) { return Math.max(d[1], d[2]); }));
+    var html = '<div class="hbar grouped">' + data.map(function (d) {
+      var tip = '<b>' + esc(d[0]) + '</b><br>' + names[0] + ': ' + fmtPct(d[1]) + '<br>' + names[1] + ': ' + fmtPct(d[2]);
+      return '<div class="row" data-tip="' + esc(tip) + '"><span class="lbl">' + esc(d[0]) + '</span><span class="track">' +
+        '<span class="bar" style="width:' + (d[1] / max * 100) + '%;background:var(--s1)"></span>' +
+        '<span class="bar b2" style="width:' + (d[2] / max * 100) + '%;background:var(--s2)"></span>' +
+        '</span><span class="val">' + fmtPct(d[1]) + '<br>' + fmtPct(d[2]) + '</span></div>';
+    }).join('') + '</div>';
+    html += '<details class="tbl"><summary>Ver tabela</summary><div class="tablewrap"><table>' +
+      table(['Motivo', names[0], names[1]], data.map(function (d) { return [d[0], fmtPct(d[1]), fmtPct(d[2])]; }), 1) + '</table></div></details>';
+    document.getElementById(id).innerHTML = html;
+  }
+
+  // barras divergentes (valores positivos e negativos)
+  function diverging(id, data) {
+    var lo = Math.min(0, Math.min.apply(null, data.map(function (d) { return d[1]; })));
+    var hi = Math.max(0, Math.max.apply(null, data.map(function (d) { return d[1]; })));
+    var span = hi - lo, zero = (-lo) / span * 100;
+    var sign = function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%'; };
+    var html = '<div class="hbar div">' + data.map(function (d) {
+      var v = d[1], w = Math.abs(v) / span * 100;
+      var bar = v >= 0
+        ? '<span class="bar pos" style="left:' + zero + '%;width:' + w + '%;background:var(--s1)"></span>'
+        : '<span class="bar neg" style="left:' + (zero - w) + '%;width:' + w + '%;background:var(--neg)"></span>';
+      return '<div class="row' + (d[2] ? ' hl' : '') + '" data-tip="' + esc(esc(d[0]) + ': <b>' + sign(v) + '</b>') + '"><span class="lbl">' + esc(d[0]) + '</span><span class="track"><span class="zero" style="left:' + zero + '%"></span>' + bar + '</span><span class="val">' + sign(v) + '</span></div>';
+    }).join('') + '</div>';
+    html += tableView(['Recorte', 'Variação 2021→2025'], data.map(function (d) { return [d[0], sign(d[1])]; }));
+    document.getElementById(id).innerHTML = html;
+  }
+
+  // gráfico de linhas com crosshair
+  function lines(id, labels, series) {
+    var W = 640, H = 280, L = 36, R = 132, T = 12, B = 30;
+    var all = []; series.forEach(function (s) { all = all.concat(s.v); });
+    var ymin = 40, ymax = 160;
+    var x = function (i) { return L + i * (W - L - R) / (labels.length - 1); };
+    var y = function (v) { return T + (ymax - v) / (ymax - ymin) * (H - T - B); };
+    var s = '<svg class="line" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Índice de contratos do Pronaf por semestre: Brasil, Mato Grosso e Centro-Oeste sem MT">';
+    [40, 70, 100, 130, 160].forEach(function (g) {
+      s += '<line class="' + (g === 100 ? 'base' : 'gl') + '" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(g) + '" y2="' + y(g) + '"/>';
+      s += '<text x="' + (L - 6) + '" y="' + (y(g) + 4) + '" text-anchor="end">' + g + '</text>';
+    });
+    labels.forEach(function (lb, i) {
+      if (i % 2 === 0 || i === labels.length - 1) s += '<text x="' + x(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + lb + '</text>';
+    });
+    series.forEach(function (se) {
+      var d = se.v.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
+      s += '<path class="ser" d="' + d + '" style="stroke:' + se.c + '"/>';
+    });
+    // rótulos diretos no fim, sem colisão
+    var ends = series.map(function (se) { return { n: se.n, y: y(se.v[se.v.length - 1]), c: se.c, v: se.v[se.v.length - 1] }; })
+      .sort(function (a, b) { return a.y - b.y; });
+    for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 15) ends[k].y = ends[k - 1].y + 15;
+    ends.forEach(function (e) {
+      s += '<circle cx="' + x(labels.length - 1) + '" cy="' + y(e.v) + '" r="3" style="fill:' + e.c + '"/>';
+      s += '<text class="lab" x="' + (W - R + 10) + '" y="' + (e.y + 4) + '">' + e.n + ' ' + e.v + '</text>';
+    });
+    s += '<line class="cross" id="' + id + '-x" x1="0" x2="0" y1="' + T + '" y2="' + (H - B) + '" style="opacity:0"/>';
+    var step = (W - L - R) / (labels.length - 1);
+    labels.forEach(function (lb, i) {
+      var tip = '<b>' + lb + '</b>' + series.map(function (se) { return '<br>' + se.n + ': ' + se.v[i]; }).join('');
+      s += '<rect x="' + (x(i) - step / 2) + '" y="' + T + '" width="' + step + '" height="' + (H - T - B) + '" fill="transparent" data-tip="' + esc(tip) + '" data-cx="' + x(i) + '"/>';
+    });
+    s += '</svg>';
+    s += tableView(['Semestre'].concat(series.map(function (se) { return se.n; })), labels.map(function (lb, i) { return [lb].concat(series.map(function (se) { return se.v[i]; })); }));
+    var el = document.getElementById(id);
+    el.innerHTML = s;
+    var cross = document.getElementById(id + '-x');
+    el.querySelectorAll('rect[data-cx]').forEach(function (r) {
+      r.addEventListener('mouseenter', function () { cross.setAttribute('x1', r.dataset.cx); cross.setAttribute('x2', r.dataset.cx); cross.style.opacity = 1; });
+    });
+    el.addEventListener('mouseleave', function () { cross.style.opacity = 0; });
+  }
+
+  // tooltip
+  var tip = document.getElementById('tip');
+  document.addEventListener('mousemove', function (e) {
+    var t = e.target.closest ? e.target.closest('[data-tip]') : null;
+    if (!t) { tip.style.opacity = 0; return; }
+    tip.innerHTML = t.getAttribute('data-tip');
+    var x = e.clientX + 14, y = e.clientY + 14, r = tip.getBoundingClientRect();
+    if (x + r.width > window.innerWidth - 8) x = e.clientX - r.width - 14;
+    if (y + r.height > window.innerHeight - 8) y = e.clientY - r.height - 14;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.style.opacity = 1;
+  });
+
+  // ---- dados (das notas do repositório) ----
+  hbar('c-ativ', [
+    ['Pecuária e criação', 48.8, '', '2.476.629 estabelecimentos'],
+    ['Lavouras temporárias', 32.6, '', '1.653.742 estabelecimentos'],
+    ['Lavouras permanentes', 11.1, '', '562.682 estabelecimentos'],
+    ['Horticultura e floricultura', 3.0, '', '154.247 estabelecimentos'],
+    ['Florestas nativas', 2.6, '', '131.706 estabelecimentos'],
+    ['Florestas plantadas', 1.2, '', '62.780 estabelecimentos'],
+    ['Aquicultura', 0.4, '', '19.054 estabelecimentos'],
+    ['Pesca', 0.2, '', '8.775 estabelecimentos'],
+    ['Sementes e mudas', 0.07, '', '3.709 estabelecimentos']
+  ], { fmt: fmtPct2, colLabel: 'Atividade', colValue: '% dos estabelecimentos' });
+
+  hbar('c-area', [
+    ['Menos de 5 ha', 37.3, '', '1.892.967 estabelecimentos'],
+    ['5 a 20 ha', 27.2, '', '1.381.376 estabelecimentos'],
+    ['20 a 50 ha', 16.9, '', '855.865 estabelecimentos'],
+    ['50 a 100 ha', 7.8, '', '394.157 estabelecimentos'],
+    ['100 a 500 ha', 7.2, '', '365.841 estabelecimentos'],
+    ['500 a 2.500 ha', 1.8, '', '89.216 estabelecimentos'],
+    ['2.500 ha ou mais', 0.3, '', '16.865 estabelecimentos'],
+    ['Sem área', 1.5, '', '77.037 estabelecimentos']
+  ], { colLabel: 'Faixa de área', colValue: '% dos estabelecimentos' });
+
+  hbar('c-reg-taxa', [
+    ['Sul', 29.3], ['Sudeste', 14.3], ['Centro-Oeste', 14.2], ['Nordeste', 12.6], ['Norte', 9.1]
+  ], { max: 35, colLabel: 'Região', colValue: '% dos familiares com financiamento' });
+
+  hbar('c-reg-sem', [
+    ['Nordeste', 1606690, 'hl'], ['Sudeste', 590347], ['Sul', 470683], ['Norte', 436930], ['Centro-Oeste', 191567]
+  ], { fmt: fmtMil, colLabel: 'Região', colValue: 'Familiares sem financiamento' });
+
+  hbar('c-area-taxa', [
+    ['Sem área', 6.1], ['Menos de 5 ha', 9.8], ['5 a 20 ha', 16.9], ['20 a 50 ha', 20.2], ['50 a 100 ha', 20.6],
+    ['100 a 500 ha', 21.4], ['500 a 2.500 ha', 26.2], ['2.500 ha ou mais', 29.9]
+  ], { max: 35, colLabel: 'Faixa de área', colValue: '% com financiamento' });
+
+  hbar('c-cond', [
+    ['Arrendatário', 16.9], ['Proprietário', 16.2], ['Comodatário', 13.4], ['Assentado sem título', 11.4],
+    ['Parceiro', 11.1], ['Ocupante', 9.0, 'hl'], ['Sem área', 5.9, 'hl']
+  ], { max: 35, colLabel: 'Condição do produtor', colValue: '% com financiamento' });
+
+  hbar('c-motivos', [
+    ['Não precisou', 50.1, 'muted', '1.795.807 estabelecimentos; não é barreira'],
+    ['Medo de contrair dívidas', 21.9, 'hl', '783.596 estabelecimentos'],
+    ['Outro motivo', 12.9, '', '462.606 estabelecimentos'],
+    ['Burocracia', 8.4, '', '301.039 estabelecimentos'],
+    ['Inadimplência anterior', 3.3, '', '116.814 estabelecimentos'],
+    ['Falta de garantia pessoal', 1.9, '', '68.921 estabelecimentos'],
+    ['Não sabe como conseguir', 1.6, '', '56.199 estabelecimentos']
+  ], { colLabel: 'Motivo', colValue: '% dos familiares sem financiamento' });
+
+  grouped('c-mt-br', [
+    ['Burocracia', 17.4, 33.8], ['Medo de contrair dívidas', 42.9, 22.8], ['Outro motivo', 26.3, 30.0],
+    ['Inadimplência anterior', 6.5, 6.6], ['Falta de garantia pessoal', 3.8, 4.7], ['Não sabe como conseguir', 3.0, 2.2]
+  ], ['Brasil', 'Mato Grosso']);
+
+  document.getElementById('t-motivos-reg').innerHTML = table(
+    ['Motivo', 'Norte', 'Nordeste', 'Sudeste', 'Sul', 'Centro-Oeste'],
+    [
+      ['Não precisou', '45,1', '40,4', '63,7', '71,5', '53,4'],
+      ['Medo de contrair dívidas', '17,0', '26,8', '19,3', '12,8', '15,1'],
+      ['Outro motivo', '13,7', '16,4', '7,0', '6,5', '12,6'],
+      ['Burocracia', '14,2', '8,2', '6,3', '5,9', '12,4'],
+      ['Inadimplência anterior', '3,1', '4,3', '1,8', '1,3', '3,1'],
+      ['Falta de garantia pessoal', '2,9', '2,2', '0,9', '1,4', '2,3'],
+      ['Não sabe como conseguir', '4,0', '1,6', '0,9', '0,6', '1,1']
+    ], 1);
+
+  lines('c-linha',
+    ['2021-S2', '2022-S2', '2023-S1', '2023-S2', '2024-S1', '2024-S2', '2025-S1', '2025-S2', '2026-S1'],
+    [
+      { n: 'Brasil', c: 'var(--s1)', v: [100, 105, 74, 108, 96, 104, 88, 118, 106] },
+      { n: 'MT', c: 'var(--s2)', v: [100, 100, 56, 83, 59, 61, 44, 59, 67] },
+      { n: 'CO sem MT', c: 'var(--s3)', v: [100, 98, 74, 103, 83, 100, 77, 148, 119] }
+    ]);
+
+  diverging('c-var', [
+    ['Norte', 92.3], ['Centro-Oeste sem MT', 31.4], ['Brasil', 18.9], ['Sul', -0.7], ['Mato Grosso', -34.2, true]
+  ]);
+})();
+</script>
+</body>
+</html>
