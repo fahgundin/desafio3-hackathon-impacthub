@@ -284,6 +284,16 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [IPAM, Relatório de Atividades 2024](pesquisa/fontes/2026-ipam-relatorio-atividades-2024.md) — receitas, parceiros, 226 CAR validados, app Ater Paidégua (gui-magalhaes)
 - [TNC Brasil, Relatório Anual 2024](pesquisa/fontes/2025-tnc-relatorio-anual-2024.md) — atividades no Brasil, sem dados financeiros (gui-magalhaes)
 - [Forbes, Amazon e TNC](pesquisa/fontes/2021-forbes-amazon-tnc-acelerador-agroflorestas.md) — acelerador de agroflorestas no PA (gui-magalhaes)
+- [Agência Gov/MDA, resultados de 4 anos do Plano Safra AF](pesquisa/fontes/2026-agenciagov-plano-safra-af-resultados-4-anos.md) — Pronaf de 1,3 mi de operações e R$ 49,9 bi (22/23) para mais de 2 mi e R$ 64,5 bi (25/26 até maio) (gui-magalhaes)
+- [Agência Gov, Plano Safra AF 2025/26](pesquisa/fontes/2025-agenciagov-plano-safra-af-2025-26-r-89-bilhoes.md) — R$ 89 bi no total, R$ 78,2 bi de Pronaf (gui-magalhaes)
+- [Agência Gov, Plano Safra AF 2024/25](pesquisa/fontes/2024-agenciagov-plano-safra-af-2024-25-r-76-bilhoes.md) — R$ 76 bi de Pronaf (gui-magalhaes)
+- [Agência Gov, Pronaf 2023/24](pesquisa/fontes/2024-agenciagov-pronaf-2023-24-crescimento.md) — R$ 71,6 bi anunciados e variações por região (gui-magalhaes)
+- [Agência Gov, balanço do Pronaf 2024/25](pesquisa/fontes/2025-agenciagov-balanco-pronaf-2024-25.md) — "quase 1,7 milhão de agricultores familiares"; pode ser contagem de contratos (gui-magalhaes)
+- [MDA, Plano Safra AF 2026/27](pesquisa/fontes/2026-mda-plano-safra-af-2026-27.md) — R$ 85,2 bi de Pronaf, R$ 97,3 bi no total (gui-magalhaes)
+- [MAPA, cartilha Plano Safra 2022/23](pesquisa/fontes/2022-mapa-cartilha-plano-safra-2022-23.md) — Pronaf R$ 53,61 bi, Pronamp R$ 43,75 bi (gui-magalhaes)
+- [MAPA, apresentação Plano Safra 2025/26](pesquisa/fontes/2025-mapa-apresentacao-plano-safra-2025-26.md) — R$ 516,2 bi empresarial, Pronamp R$ 69,1 bi (gui-magalhaes)
+- [MAPA, boletim de crédito empresarial 2025/26](pesquisa/fontes/2026-mapa-boletim-credito-rural-empresarial-2025-26.md) — R$ 477,2 bi com CPR, distribuição regional e ticket médio (gui-magalhaes)
+- [SOBER 2015, Pronaf medido por CPF](pesquisa/fontes/2015-sober-burigo-pronaf-cpf-sobreposicao.md) — 1,42 contrato por CPF em 2013 (gui-magalhaes)
 
 ## Barreiras
 
@@ -302,6 +312,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Outro motivo por recorte (Censo 2006)](pesquisa/dados/censo-agro-2006-outro-motivo-README.md) — CSV via scripts/censo-agro-2006-outro-motivo.py (cuasare)
 - [Matriz de regulamentação estadual (27 UFs)](pesquisa/dados/regulamentacao/README.md) — 13 instrumentos codificados por UF; cruzada em tratados/regulamentacao_x_indicadores_ufs.csv via scripts/cruzar_regulamentacao_ufs.py (fahgundin)
 - [Censo Agro por UF: crédito, ATER e motivos da AF](pesquisa/dados/README.md) — censo2017_ufs_af_credito_ater.csv e censo2006_ufs_af_motivos.csv, via scripts/coletar_censo_ufs.py (fahgundin)
+- [SICOR/MDCR Brasil, região e UF](pesquisa/dados/sicor-README.md) — contratos e valor por safra, UF, programa, finalidade, faixa de valor e produto, 2022/23 a 2026/27; scripts/sicor-*.py (gui-magalhaes)
 
 ## Análises
 
@@ -345,6 +356,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Espírito Santo](pesquisa/analises/regulamentacao-estadual-es.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [Regulamentação estadual que condiciona o acesso ao crédito rural da agricultura familiar no Rio de Janeiro](pesquisa/analises/regulamentacao-estadual-rj.md) — levantamento estadual de normas ligadas ao crédito da AF (fahgundin)
 - [**Regulamentação estadual das 27 UFs × crédito**](pesquisa/analises/regulamentacao-estadual-27-ufs.md) — síntese: nenhum fundo de aval operando, subvenção só atende quem já contrata, ATER pesa mais que o nº de normas, MT com normas e pior queda (fahgundin)
+- [Panorama nacional do crédito rural e do Pronaf](pesquisa/analises/panorama-nacional-credito-rural.md) — Pronaf com 85% dos contratos e 20% do valor; crescimento puxado pelo microcrédito Grupo B; concentração no Sul; anunciado x contratado; beneficiários estimados (gui-magalhaes)
 
 ## Entrevistas
 
