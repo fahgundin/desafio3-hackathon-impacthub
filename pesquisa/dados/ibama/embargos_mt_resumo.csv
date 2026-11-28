@@ -1,0 +1,25 @@
+indicador,valor
+termos_mt_validos,12664
+desembargados,4548
+embargos_ativos,8116
+pessoas_distintas_com_embargo_ativo,6105
+pessoas_fisicas_distintas,5316
+ativos_sem_documento,756
+ativos_com_area,6083
+area_ativa_total_ha,1522053
+area_mediana_ha,44.2
+ativos_ate_50ha,3231
+ativos_ate_100ha,4116
+ativos_desde_2019,2010
+ativos_area_ate 10 ha,1050
+area_ha_ate 10 ha,4269
+ativos_area_10 a 50 ha,2181
+area_ha_10 a 50 ha,58125
+ativos_area_50 a 100 ha,885
+area_ha_50 a 100 ha,62820
+ativos_area_100 a 400 ha,1273
+area_ha_100 a 400 ha,263834
+ativos_area_400 a 2.000 ha,600
+area_ha_400 a 2.000 ha,478548
+ativos_area_mais de 2.000 ha,94
+area_ha_mais de 2.000 ha,654458

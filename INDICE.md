@@ -295,6 +295,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [MAPA, boletim de crédito empresarial 2025/26](pesquisa/fontes/2026-mapa-boletim-credito-rural-empresarial-2025-26.md) — R$ 477,2 bi com CPR, distribuição regional e ticket médio (gui-magalhaes)
 - [SOBER 2015, Pronaf medido por CPF](pesquisa/fontes/2015-sober-burigo-pronaf-cpf-sobreposicao.md) — 1,42 contrato por CPF em 2013 (gui-magalhaes)
 - [Sentinela Rural, Observatório MT (CAR)](pesquisa/fontes/2026-sentinelarural-observatorio-mt-car.md) — 6% da área de MT sem CAR fora de TI/UC; 7,2% validados no SIMCAR; 64% com sobreposição; privada (fahgundin)
+- [Ibama, termos de embargo (MT)](pesquisa/fontes/2026-ibama-termos-de-embargo.md) — 8.116 embargos ativos, 6.105 pessoas, 1,52 mi ha; metade dos termos com menos de 50 ha (fahgundin)
 
 ## Barreiras
 
@@ -314,6 +315,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Matriz de regulamentação estadual (27 UFs)](pesquisa/dados/regulamentacao/README.md) — 13 instrumentos codificados por UF; cruzada em tratados/regulamentacao_x_indicadores_ufs.csv via scripts/cruzar_regulamentacao_ufs.py (fahgundin)
 - [Censo Agro por UF: crédito, ATER e motivos da AF](pesquisa/dados/README.md) — censo2017_ufs_af_credito_ater.csv e censo2006_ufs_af_motivos.csv, via scripts/coletar_censo_ufs.py (fahgundin)
 - [SICOR/MDCR Brasil, região e UF](pesquisa/dados/sicor-README.md) — contratos e valor por safra, UF, programa, finalidade, faixa de valor e produto, 2022/23 a 2026/27; scripts/sicor-*.py (gui-magalhaes)
+- [Embargos do Ibama em MT (agregados)](pesquisa/dados/ibama/README.md) — resumo e por município, cruzados com crédito AF e CAF, via scripts/agregar_embargos_ibama_mt.py; CSV bruto não versionado (dado pessoal) (fahgundin)
 
 ## Análises
 
