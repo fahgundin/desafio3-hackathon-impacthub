@@ -1,0 +1,239 @@
+<title>Canvas do Problema</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  /* Layout: board escuro no formato do canvas do hackathon — 3 cartões, 2 cartões, 1 cartão largo, faixa de registro do grupo */
+  :root {
+    color-scheme: dark;
+    --bg: #0d3b24;
+    --bg-glow: #135a35;
+    --card: #134a2e;
+    --card-edge: #2f7a50;
+    --fg: #e8f5ec;
+    --muted: #a9cbb5;
+    --green: #b6f36a;
+    --violet: #d6a8ff;
+    --chip: #0f3f27;
+    --display: "Sora", "Segoe UI", system-ui, sans-serif;
+    --body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  }
+  body {
+    background: radial-gradient(120% 80% at 80% 0%, var(--bg-glow), var(--bg) 60%);
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--body);
+    min-height: 100%;
+  }
+  .board {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-block: 28px 36px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 16px;
+  }
+  header h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    color: var(--green);
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    margin: 0 0 6px;
+  }
+  header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  header .tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--green);
+    border: 1px solid var(--card-edge);
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+  .row { display: grid; gap: 16px; }
+  .row-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .row-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-edge);
+    border-radius: 16px;
+    padding: 18px 20px 20px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card h2 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    text-align: center;
+    margin: 0;
+    color: var(--green);
+  }
+  .card.violet h2 { color: var(--violet); }
+  .card .hint {
+    text-align: center;
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin: -4px 0 4px;
+  }
+  .card .main { font-size: 1rem; line-height: 1.5; margin: 0; }
+  .card ul {
+    margin: 0;
+    padding: 10px 0 0;
+    list-style: none;
+    display: grid;
+    gap: 6px;
+    border-top: 1px dashed var(--card-edge);
+  }
+  .card li {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--muted);
+    padding-left: 14px;
+    position: relative;
+  }
+  .card li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0.6em;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+  }
+  .card.violet li::before { background: var(--violet); }
+  .card li b { color: var(--fg); font-weight: 700; }
+  .flag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--violet);
+  }
+  .registro {
+    display: grid;
+    gap: 8px;
+    padding: 16px 4px 0;
+  }
+  .registro .label {
+    font-family: var(--display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--green);
+  }
+  .registro blockquote {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    font-weight: 500;
+    border-bottom: 1px solid var(--green);
+    padding-bottom: 10px;
+    text-wrap: balance;
+  }
+  footer {
+    font-size: 0.75rem;
+    color: var(--muted);
+    line-height: 1.5;
+    padding-top: 6px;
+  }
+  footer code { font-size: 0.72rem; color: var(--fg); }
+  @media (max-width: 860px) {
+    .row-3, .row-2 { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+<main class="board">
+  <header>
+    <h1>Canvas do problema</h1>
+    <p>Comece pelo território e por quem vive o desafio, não pela solução.</p>
+    <span class="tag">Recorte: Amazônia Legal (Mato Grosso + Região Norte)</span>
+  </header>
+
+  <section class="row row-3">
+    <article class="card">
+      <h2>QUEM SOFRE</h2>
+      <p class="hint">Perfil específico · atividade · contexto</p>
+      <p class="main">O pequeno agricultor familiar, muitas vezes mais velho, que não tem o papel da terra e produz de forma informal. Sem documento, não tem o que dar de garantia ao banco.</p>
+      <ul>
+        <li><b>68,5%</b> dos estabelecimentos familiares têm menos de 20 ha</li>
+        <li><b>49%</b> dos responsáveis têm mais de 55 anos; <b>26%</b> não sabem ler</li>
+        <li>Em MT, só <b>6%</b> dos ocupantes conseguem crédito (proprietários: 17,4%)</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>ONDE?</h2>
+      <p class="hint">Bioma · município · comunidade · área</p>
+      <p class="main">Amazônia Legal: Mato Grosso e Região Norte. Posseiros, ocupantes e assentados em imóveis de até 4 módulos fiscais, em área de floresta onde a Reserva Legal é de 80%.</p>
+      <ul>
+        <li>Norte: só <b>9,1%</b> da agricultura familiar teve crédito, a pior taxa do país</li>
+        <li>MT: crédito do Pronaf caiu <b>34%</b> entre 2021 e 2025 (no Brasil, subiu 19%)</li>
+        <li>Mais excluídos em MT: Baixada Cuiabana/Pantanal e Araguaia</li>
+      </ul>
+    </article>
+
+    <article class="card violet">
+      <h2>O PROBLEMA</h2>
+      <p class="hint">Dor concreta · frequência · custo / consequência</p>
+      <p class="main">Para pegar crédito ele precisa juntar vários documentos (CAF, terra, CAR, projeto técnico), cada um num órgão diferente. Se um trava, o crédito não sai, mesmo com dinheiro disponível.</p>
+      <ul>
+        <li><b>3,3 milhões</b> de estabelecimentos familiares sem financiamento (2017)</li>
+        <li>Só <b>9%</b> dos CAR do país estão validados</li>
+        <li>Em MT, só <b>34%</b> dos familiares têm CAF ou DAP válidos</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="row row-2">
+    <article class="card">
+      <h2>COMO RESOLVEM HOJE?</h2>
+      <p class="hint">Alternativas, improvisos, tempo e dinheiro investidos, ou ausência de resposta</p>
+      <p class="main">Dependem de alguém que ajude: técnico da Empaer/Emater, sindicato, agente do banco ou um mutirão de vez em quando. Quando ninguém aparece, ficam sem crédito.</p>
+      <ul>
+        <li>Em MT, só <b>4,5%</b> receberam orientação técnica do governo</li>
+        <li>Até <b>1 mês</b> de espera por etapa, e ninguém informa o prazo total</li>
+        <li>Georreferenciamento: <b>R$ 618 a R$ 2.515</b> por lote; orientação técnica de até 2% do valor financiado</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>POR QUE NÃO FUNCIONA?</h2>
+      <p class="hint">Limitações das alternativas atuais · lacunas de acesso, custo, escala ou eficácia</p>
+      <p class="main">Há poucos técnicos para muita gente, e cada sistema resolve só um pedaço do caminho. Os cadastros param no meio e o produtor não sabe o que falta.</p>
+      <ul>
+        <li>Assistência técnica federal: <b>menos de 0,26%</b> dos recursos da agricultura familiar</li>
+        <li>CAR validado: <b>11%</b> no Pará, <b>21%</b> em MT</li>
+        <li>De <b>50% a 80%</b> das notificações do CAR ficam sem resposta</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="row">
+    <article class="card violet">
+      <h2>LIGAÇÃO CLIMÁTICA</h2>
+      <p class="hint">Como se conecta a desmatamento, emissões, água, biodiversidade ou adaptação? Qual evidência sustenta essa relação?</p>
+      <p class="main">A partir de 2028, quem tem desmatamento ilegal registrado perde o crédito, inclusive o pequeno. Ao se regularizar, ele mantém o crédito e recupera a mata de beira de rio e a reserva legal, o que protege água e biodiversidade, e abre a porta ao crédito verde.</p>
+      <ul>
+        <li>Imóveis de até 4 módulos fiscais são <b>85%</b> dos que podem ser barrados pelo Prodes e somam cerca de <b>33%</b> do desmatamento</li>
+        <li>Com o termo do PRA assinado, o banco não pode negar crédito pelo passivo ambiental (Código Florestal, art. 59)</li>
+        <li><b>93%</b> da área embargada pelo Ibama fica na Amazônia Legal; linhas verdes são só <b>4%</b> do Pronaf</li>
+        <li><span class="flag">Lacuna</span> não há prova de que regularizar reduza o desmatamento no pequeno produtor</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="registro">
+    <span class="label">REGISTRO DO GRUPO &nbsp;|&nbsp; Problema em uma frase:</span>
+    <blockquote>Na Amazônia Legal, o pequeno agricultor não consegue juntar os documentos de terra e ambientais que o banco exige, por isso fica sem crédito, e a partir de 2028 isso vai piorar.</blockquote>
+  </section>
+
+  <footer>
+    A frase-síntese e o recorte territorial são interpretação do time, não dados. Os números vêm de notas da pesquisa, com fontes citadas: <code>pesquisa/analises/canvas-do-problema.md</code> (consolidação), <code>sintese-motivos-mt.md</code>, <code>iniciativas-vs-exclusao-mt.md</code>, <code>queda-pronaf-mt-vs-ufs.md</code>, <code>panorama-nacional-perfil-produtor.md</code>, <code>software-acesso-credito-sintese.md</code>, <code>eixo-ambiental/analises/regularizacao-regiao-norte.md</code>, <code>regularizacao-credito-e-meio-ambiente.md</code>, <code>embargos-brasil-credito.md</code>. Lacunas: não há entrevistas de campo; os motivos de não acesso ao crédito são do Censo 2006.
+  </footer>
+</main>
