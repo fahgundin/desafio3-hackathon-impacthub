@@ -5,3 +5,4 @@ Append-only. Formato: `- AAAA-MM-DD — decisão — quem decidiu`.
 - 2026-11-27 — Estrutura inicial do repositório e regras em AGENTS.md; foco: barreiras de acesso a crédito para agricultores — time
 - 2026-11-27 — Arquivos de barreira usam como nome o id da taxonomia (AGENTS.md, seção 7); exemplo da seção 3 corrigido — cuasare
 - 2026-11-27 — Cria pasta raiz `scripts/` para scripts reprodutíveis de coleta/tratamento de dados (saída em pesquisa/dados/) — fahgundin
+- 2026-11-27 — AGENTS.md seção 6, item 7: agentes devem dividir tarefas entre subagentes em paralelo sempre que possível; o agente principal concentra commits e índices — gui-magalhaes
