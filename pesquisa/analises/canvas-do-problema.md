@@ -7,8 +7,8 @@ criado: 2026-11-28
 atualizado: 2026-11-28
 status: rascunho
 confianca: media
-fontes: [2017-ibge-censo-agropecuario, 2006-ibge-censo-agropecuario, 2019-ibge-sidra-condicao-produtor-financiamento, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2026-bcb-sicor-microdados-pronaf-ufs, 2026-mda-transparencia-caf-planilhas, 2025-cpi-onde-estamos-car-relatorio-completo, 2025-cpi-onde-estamos-car-relatorio-estados, 2026-govbr-servico-acesso-pronaf, 2026-cpi-quem-mais-precisa-menos-acessa, 2026-cpi-pronaf-inclusivo, 2025-incra-portaria-12-precos-georreferenciamento, 2023-cna-pane-caf, 2026-mda-relatorio-gestao-2025, 2026-agenciagov-bnb-pronaf-agroamigo-2025, 2026-fbb-conexsus-crediambiental, 2024-cmn-voto-43-custo-orientacao-tecnica, 2026-seaf-mt-fundaaf-mt-produtivo, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2025-cmn-voto-82-prodes-escalonamento, 2012-presidencia-lei-12651-codigo-florestal, 2026-ufpr-regularizacao-ambiental-sudeste-para, 2026-ibama-termos-de-embargo, 2026-bcb-sicor-mdcr-brasil-uf, 2025-agroicone-breve-analise-plano-safra-2025-26, 2021-presidencia-lei-14119-pnpsa, 2025-agenciagov-internet-rural-pnad]
-tags: [canvas, documentacao, regularizacao-fundiaria, burocracia, assistencia-tecnica, mato-grosso, car, pra]
+fontes: [2017-ibge-censo-agropecuario, 2006-ibge-censo-agropecuario, 2019-ibge-sidra-condicao-produtor-financiamento, 2021-ipea-perfil-dirigentes-agricultura-familiar, 2026-bcb-sicor-microdados-pronaf-ufs, 2026-mda-transparencia-caf-planilhas, 2025-cpi-onde-estamos-car-relatorio-completo, 2025-cpi-onde-estamos-car-relatorio-estados, 2026-govbr-servico-acesso-pronaf, 2026-cpi-quem-mais-precisa-menos-acessa, 2026-cpi-pronaf-inclusivo, 2025-incra-portaria-12-precos-georreferenciamento, 2023-cna-pane-caf, 2026-mda-relatorio-gestao-2025, 2026-agenciagov-bnb-pronaf-agroamigo-2025, 2026-fbb-conexsus-crediambiental, 2024-cmn-voto-43-custo-orientacao-tecnica, 2026-seaf-mt-fundaaf-mt-produtivo, 2026-bcb-mcr-2-9-impedimentos-atualizacao-756, 2025-cmn-voto-82-prodes-escalonamento, 2012-presidencia-lei-12651-codigo-florestal, 2026-ufpr-regularizacao-ambiental-sudeste-para, 2026-ibama-termos-de-embargo, 2026-bcb-sicor-mdcr-brasil-uf, 2025-agroicone-breve-analise-plano-safra-2025-26, 2021-presidencia-lei-14119-pnpsa, 2025-agenciagov-internet-rural-pnad, 2020-cmn-resolucao-4883-condicoes-basicas-credito-rural, 2012-presidencia-lei-12651-compilado-regras-pequeno-imovel]
+tags: [canvas, documentacao, regularizacao-fundiaria, burocracia, assistencia-tecnica, mato-grosso, regiao-norte, amazonia, car, pra]
 ---
 
 # Canvas do problema (board do hackathon)
@@ -41,12 +41,27 @@ Seis subagentes rodaram em paralelo, um por campo. Cada um leu `AGENTS.md`, `PRO
 ### ONDE: bioma, município, comunidade e área
 
 **Para o post-it:**
-- **UF:** Mato Grosso. O Pronaf caiu 34% entre 2021 e 2025 (no Brasil, subiu 19%), e só 15,9% da agricultura familiar obteve crédito em 2017.
-- **Territórios mais excluídos:** Baixada Cuiabana/Pantanal (Santo Antônio de Leverger, Barão de Melgaço, Nossa Senhora do Livramento, Poconé) e Araguaia (Porto Alegre do Norte, Santa Terezinha).
-- **Comunidade:** na Baixada, agricultor familiar não assentado, com ocupação tradicional e pouco documento de terra. No Araguaia, também assentados.
-- **Área:** estabelecimento familiar com média de 63 ha, sendo 10 a 50 ha a faixa mais comum; dentro de "até 4 módulos fiscais".
+- **Recorte: Amazônia Legal**, ou seja, Mato Grosso mais a Região Norte. MT mostra melhor a exclusão do crédito; o Norte (Pará, Rondônia, Amazonas) mostra melhor o lado ambiental: CAR travado, sobreposição de áreas e desmatamento.
+- **No Norte,** só 9,1% da agricultura familiar obteve crédito em 2017, a pior taxa do país. Entre os ocupantes, foram 4,7%.
+- **Em MT,** o Pronaf caiu 34% entre 2021 e 2025, enquanto no Brasil subiu 19%. Os territórios mais excluídos são a Baixada Cuiabana/Pantanal (Leverger, Barão de Melgaço, Livramento, Poconé) e o Araguaia (Porto Alegre do Norte, Santa Terezinha).
+- **Comunidade:** posseiros, ocupantes e assentados com documento provisório, em área de floresta onde a Reserva Legal é de 80%.
+- **Área:** imóveis de até 4 módulos fiscais. Em MT, o estabelecimento familiar tem em média 63 ha.
 
-**Evidências:**
+**Evidências da Região Norte** (`eixo-ambiental/analises/regularizacao-regiao-norte.md`):
+- **Crédito por região:** 9,1% da agricultura familiar do Norte obteve financiamento em 2017, contra 12,6% no Nordeste, 14,3% no Sudeste, 14,2% no Centro-Oeste e 29,3% no Sul. No Norte, foram 4,7% dos ocupantes e 9,8% dos proprietários [2019-ibge-sidra-condicao-produtor-financiamento].
+- **CAF:** a cobertura chega a cerca de 100% dos estabelecimentos familiares (**ESTIMATIVA**: CAF ativo dividido pelos estabelecimentos do Censo 2017) [2026-mda-transparencia-caf-planilhas]. O gargalo vem depois do CAF.
+- **CAR no Pará:** 72% dos cadastros têm análise iniciada e só 11% estão validados. Há cerca de 115 mil cadastros sobrepostos a assentamentos [2025-cpi-onde-estamos-car-relatorio-estados, 2025-cpi-onde-estamos-car-relatorio-completo].
+- **CAR no Amazonas:** cerca de 6,5 mil cadastros foram suspensos por cruzamento com alertas de desmatamento, o que bloqueia o crédito [2025-cpi-onde-estamos-car-relatorio-completo].
+- **Regras da Amazônia:**
+  - Reserva Legal de 80% em área de floresta [2012-presidencia-lei-12651-compilado-regras-pequeno-imovel].
+  - No Bioma Amazônia, o banco exige documento de domínio ou de ocupação da terra [2020-cmn-resolucao-4883-condicoes-basicas-credito-rural].
+  - O Prada exige ART em RO, PA e TO [2025-cpi-onde-estamos-car-relatorio-completo].
+- **Pronaf:** cresceu 92% no Norte entre 2021 e 2025. Rondônia é a exceção, com queda de 8% [2026-bcb-sicor-microdados-pronaf-ufs].
+- **Embargos:** 93% da área embargada pelo Ibama fica na Amazônia Legal [2026-ibama-termos-de-embargo].
+
+> Interpretação: MT e Norte são duas faces do mesmo problema. Em MT, o primeiro obstáculo ainda é o CAF e a ATER. No Norte, o CAF está resolvido e o que trava é a parte ambiental e territorial (CAR, sobreposição, desmatamento). A Amazônia Legal junta as duas e liga o "Onde" à "Ligação climática".
+
+**Evidências de Mato Grosso:**
 - MT tem 81.635 estabelecimentos familiares, com área média de 62,9 ha. 15,9% obtiveram crédito [2017-ibge-censo-agropecuario] (`dados/tratados/resumo_mt.md`).
 - Pronaf em MT de 2021 a 2025: −34% [2026-bcb-sicor-microdados-pronaf-ufs] (`queda-pronaf-mt-vs-ufs.md`).
 - A Baixada tem 14.439 estabelecimentos familiares, 9,9% com crédito e 51% de cobertura do CAF, a menor do estado. No Araguaia, a ATER pública chega a 2,2% (`iniciativas-vs-exclusao-mt.md`).
@@ -129,7 +144,7 @@ Seis subagentes rodaram em paralelo, um por campo. Cada um leu `AGENTS.md`, `PRO
 
 ### PROBLEMA EM UMA FRASE (registro do grupo)
 
-> Em Mato Grosso, o agricultor familiar pequeno, sem título e sem técnico, não consegue montar a cadeia de documentos fundiários e ambientais (CAF, terra, CAR/PRA) que o banco exige. Por isso fica fora do crédito subsidiado que existe e não chega até ele, e a partir de 2028 o veto do Prodes vai cortar ainda mais quem não se regularizar.
+> Na Amazônia Legal (Mato Grosso e Região Norte), o agricultor familiar pequeno, sem título e sem técnico, não consegue montar a cadeia de documentos fundiários e ambientais (CAF, terra, CAR/PRA) que o banco exige. Por isso fica fora do crédito subsidiado que existe e não chega até ele, e a partir de 2028 o veto do Prodes vai cortar ainda mais quem não se regularizar.
 
 > Interpretação: frase-síntese do agente principal, montada a partir dos seis campos acima.
 
@@ -170,4 +185,5 @@ Notas de origem:
 - **LACUNA:** não há custo medido de despachante ou consultor, nem tempo total da jornada.
 - **LACUNA:** não há bioma nem módulo fiscal por município de MT.
 - **LACUNA:** não há evidência causal de que regularizar ou tomar crédito verde reduza desmatamento ou emissões no pequeno produtor.
-- **LACUNA:** o foco em MT é escolha do time. Em número absoluto, a maior massa de familiares sem crédito está no Nordeste (1,61 milhão).
+- **LACUNA:** os números de CAR de AC, AM, AP, RO, RR e TO vêm de gráfico e precisam ser conferidos no PDF do CPI. O texto vigente do MCR sobre documentos no Bioma Amazônia não foi lido (`regularizacao-regiao-norte.md`).
+- **LACUNA:** o recorte Amazônia Legal (MT e Norte) é escolha do time. Em número absoluto, a maior massa de familiares sem crédito está no Nordeste (1,61 milhão).
