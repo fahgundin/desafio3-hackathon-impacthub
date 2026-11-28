@@ -149,6 +149,7 @@ footer code { font-size: 12px; }
     <a href="#tese">A tese</a>
     <a href="#lei">O que a lei exige</a>
     <a href="#car">O funil do CAR</a>
+    <a href="#embargos">Embargos</a>
     <a href="#verde">O que a lei dá ao pequeno</a>
     <a href="#mercado">Mercado</a>
     <a href="#osc">Quem apoia</a>
@@ -262,6 +263,40 @@ footer code { font-size: 12px; }
     <p class="src">Fonte: análise "Código Florestal na prática" (Lei 12.651, arts. 59 e 78-A; Decreto 7.830; Lei 15.190, art. 9º; MCR 2-9) e frente D. Como os bancos tratam o CAR pendente de homologação é lacuna.</p>
   </div>
   <div class="note"><b>Um prazo para conferir.</b> A análise lê o art. 29, § 4º do Código Florestal como: o direito de aderir ao PRA, para imóveis de até 4 módulos, dependia da inscrição no CAR até <b>31/12/2025</b>. Se isso se confirmar, quem não se inscreveu perdeu a porta do PRA. A leitura veio de resumo automático e precisa ser conferida no texto literal da lei antes de virar orientação a produtor.</div>
+
+  <div class="card" style="margin-top:16px" id="embargos">
+    <h3>Embargos: veto total para quem tem, mas não explicam onde falta crédito</h3>
+    <p class="cap">O crédito é vedado em imóvel com embargo por desmatamento ilegal registrado no cadastro do Ibama (MCR 2-9, item 10). Termos ativos do Ibama, extraídos em 28/11/2026</p>
+    <div class="tiles" style="margin-top:0">
+      <div class="tile"><div class="v">92 mil</div><div class="l">embargos ativos no país, 7,1 milhões de ha; cerca de 59 mil pessoas físicas</div></div>
+      <div class="tile"><div class="v">93%</div><div class="l">da área embargada está na Amazônia Legal (63% dos termos)</div></div>
+      <div class="tile"><div class="v">8,4% × 3,4%</div><div class="l">crédito da AF nos municípios do Norte com e sem embargo (medianas): onde há embargo há <b>mais</b> crédito</div></div>
+      <div class="tile"><div class="v">8.116</div><div class="l">embargos ativos em MT; 53% com menos de 50 ha, mas só 4% da área</div></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div>
+        <p class="cap">Embargos ativos por 100 estabelecimentos familiares: as 9 UFs com mais embargos e o Sul (em cinza)</p>
+        <div id="c-embargo-uf"></div>
+      </div>
+      <div>
+        <p class="cap">Correlação entre embargos por 100 estabelecimentos e crédito da AF (2017), por município</p>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Recorte</th><th class="n">Municípios</th><th class="n">ρ</th><th class="n">Crédito com / sem embargo</th></tr></thead>
+          <tbody>
+            <tr><td>Brasil</td><td class="n">5.465</td><td class="n">−0,22</td><td class="n">12,4% / 15,3%</td></tr>
+            <tr><td>Norte</td><td class="n">448</td><td class="n">+0,18</td><td class="n">8,4% / 3,4%</td></tr>
+            <tr><td>Nordeste</td><td class="n">1.776</td><td class="n">−0,10</td><td class="n">11,7% / 12,8%</td></tr>
+            <tr><td>Centro-Oeste</td><td class="n">463</td><td class="n">+0,07</td><td class="n">13,1% / 13,1%</td></tr>
+            <tr><td>Sudeste</td><td class="n">1.599</td><td class="n">−0,20</td><td class="n">11,6% / 13,2%</td></tr>
+            <tr><td>Sul</td><td class="n">1.179</td><td class="n">−0,22</td><td class="n">24,5% / 29,7%</td></tr>
+          </tbody>
+        </table></div>
+        <p class="src">Entre UFs, a correlação é −0,41, mas dentro das regiões ela some ou se inverte. Em MT, a Baixada Cuiabana tem o menor crédito (9,9%) e o menor número de embargos (1,2 por 100 estabelecimentos).</p>
+      </div>
+    </div>
+    <div class="read"><b>Leitura do time (hipótese):</b> o embargo marca a fronteira de desmatamento com atividade econômica, não os excluídos. É um bloqueio <b>localizado</b> (RO, AM, AC, RR, PA, norte de MT), e cabe na solução como um módulo de "checar embargo e mostrar a saída". As saídas são o crédito só para recuperação (item 11), a exceção até <b>30/06/2027</b> para trecho embargado de até 20 ha ou 5% do imóvel (item 12) e o CAR coletivo em assentamentos (item 13).</div>
+    <p class="src">Só embargos do Ibama, de todos os tipos (não só desmatamento); a área é a do trecho embargado, não a do imóvel; crédito de 2017, embargos de 1988 a 2026. Fontes: Ibama, dados abertos de termos de embargo; IBGE/SIDRA 6754 e 6895; MCR 2-9 (atualização 756). Análises: <code>embargos-brasil-credito</code> e <code>embargos-mt-credito</code> (fahgundin).</p>
+  </div>
 </section>
 
 <section id="verde">
@@ -411,7 +446,7 @@ footer code { font-size: 12px; }
 </section>
 
 <footer>
-  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>, pasta <code>pesquisa/eixo-ambiental/analises/</code>: <code>legislacao-normas-ambientais-credito-rural</code>, <code>legislacao-codigo-florestal-na-pratica</code>, <code>legislacao-exigencias-de-mercado</code>, <code>credito-verde-rural</code>, <code>psa-e-subsidios-ambientais</code>, <code>regularizacao-como-porta-de-entrada</code> e <code>oscs-e-financiamento-terceiro-setor</code> (gui-magalhaes). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>. Conclusões e "leituras do time" são hipóteses, não resultados medidos.
+  Baseado nas notas do repositório <code>fahgundin/desafio3-hackathon-impacthub</code>, pasta <code>pesquisa/eixo-ambiental/analises/</code>: <code>legislacao-normas-ambientais-credito-rural</code>, <code>legislacao-codigo-florestal-na-pratica</code>, <code>legislacao-exigencias-de-mercado</code>, <code>credito-verde-rural</code>, <code>psa-e-subsidios-ambientais</code>, <code>regularizacao-como-porta-de-entrada</code> e <code>oscs-e-financiamento-terceiro-setor</code> (gui-magalhaes). Cada número tem ficha de fonte em <code>pesquisa/fontes/</code>. Conclusões e "leituras do time" são hipóteses, não resultados medidos. Embargos: <code>pesquisa/analises/embargos-brasil-credito</code> e <code>embargos-mt-credito</code> (fahgundin).
 </footer>
 </main>
 
@@ -449,6 +484,22 @@ footer code { font-size: 12px; }
     ['Pronaf Bioeconomia', 2330, '', '89% do volume das linhas verdes'],
     ['Semiárido, Floresta e Agroecologia somados', 281, 'alt', '0,43% do Pronaf']
   ], { max: 2400, fmt: fmtMi, colLabel: 'Linha', colValue: 'Valor contratado 2024/25' });
+
+  // embargos (fahgundin; pesquisa/dados/ibama/embargos_ufs.csv)
+  hbar('c-embargo-uf', [
+    ['DF', 25.98, '', 'crédito AF 2017: 11,2% · 710 embargos ativos'.replace(',', '.')],
+    ['RR', 17.28, '', 'crédito AF 2017: 7,3% · 2,264 embargos ativos'.replace(',', '.')],
+    ['RO', 14.67, '', 'crédito AF 2017: 20,2% · 10,903 embargos ativos'.replace(',', '.')],
+    ['AM', 13.66, '', 'crédito AF 2017: 5,4% · 9,614 embargos ativos'.replace(',', '.')],
+    ['AC', 13.55, '', 'crédito AF 2017: 9,7% · 4,215 embargos ativos'.replace(',', '.')],
+    ['MT', 9.94, 'alt', 'crédito AF 2017: 15,9% · 8,116 embargos ativos'.replace(',', '.')],
+    ['AP', 8.26, '', 'crédito AF 2017: 5,2% · 577 embargos ativos'.replace(',', '.')],
+    ['PA', 7.48, '', 'crédito AF 2017: 6,1% · 17,921 embargos ativos'.replace(',', '.')],
+    ['TO', 4.7, '', 'crédito AF 2017: 13,2% · 2,113 embargos ativos'.replace(',', '.')],
+    ['SC', 1.54, 'muted', 'crédito AF 2017: 31,4% · 2,197 embargos ativos'.replace(',', '.')],
+    ['PR', 0.95, 'muted', 'crédito AF 2017: 26,1% · 2,168 embargos ativos'.replace(',', '.')],
+    ['RS', 0.31, 'muted', 'crédito AF 2017: 30,8% · 909 embargos ativos'.replace(',', '.')]
+  ], { fmt: function (v) { return v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }); }, colLabel: 'UF', colValue: 'Embargos por 100 estab. AF' });
 
   var tip = document.getElementById('tip');
   document.addEventListener('mousemove', function (e) {
