@@ -19,7 +19,7 @@ D = RAIZ / "pesquisa" / "dados"
 OUT = RAIZ / "pesquisa" / "analises" / "graficos"
 
 SURF, TXT, TXT2, GRID = "#ffffff", "#191919", "#666666", "#e6e6e6"
-S1, S2, MUTED = "#257de0", "#f47230", "#b6d5f8"  # série 1, série 2, contexto
+S1, S2, S3, MUTED = "#257de0", "#f47230", "#00b894", "#b6d5f8"  # série 1, série 2, contexto
 FONT = "font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"
 
 
@@ -334,6 +334,29 @@ def g7_ater():
     s.salvar("07-ater-vs-credito-municipios.svg")
 
 
+def g8_regioes():
+    p = D / "tratados" / "iniciativas_x_exclusao_municipios_mt.csv"
+    if not p.exists():
+        return
+    rows = ler(p)
+    ordem = ["Baixada Cuiabana/Pantanal", "Araguaia", "Demais", "Norte"]
+    cols = [("Acesso ao crédito AF (2017)", S1, "taxa_credito_af_2017"),
+            ("Cobertura do CAF (out/2026)", S2, "cob_caf_2026_10"),
+            ("ATER pública (2017)", S3, "ater_gov_af_2017")]
+    series = []
+    for nome, cor, c in cols:
+        vals = []
+        for rec in ordem:
+            rr = [r for r in rows if r["recorte"] == rec and r[c] not in ("", None)]
+            w = sum(num(r["estab_af_2017"]) for r in rr)
+            vals.append(100 * sum(num(r[c]) * num(r["estab_af_2017"]) for r in rr) / w)
+        series.append((nome, cor, vals))
+    barras_v("08-regioes-credito-caf-ater.svg", "Cada território trava num ponto diferente",
+             "Médias ponderadas por estab. familiares, por recorte territorial de MT (CAF: ESTIMATIVA, bases diferentes)",
+             "IBGE Censo Agro 2017; MDA planilhas do CAF [2017-ibge-censo-agropecuario, 2026-mda-transparencia-caf-planilhas]",
+             ordem, series)
+
+
 if __name__ == "__main__":
     g1_area()
     g2_motivos()
@@ -342,3 +365,4 @@ if __name__ == "__main__":
     g5_pronaf()
     g6_caf()
     g7_ater()
+    g8_regioes()

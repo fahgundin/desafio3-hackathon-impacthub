@@ -75,8 +75,19 @@ Quais visualizações resumem os principais achados sobre o acesso ao crédito e
 - **Leitura:** cada ponto é um município de MT. Em geral, quem tem mais orientação técnica tem mais financiamento (r = 0,34).
 - **Cuidado:** a correlação é moderada e não prova causa. Cooperativas, renda e cadeias organizadas podem explicar as duas coisas. Há exceções claras, como Brasnorte, com crédito alto e ATER baixa.
 
+### 8. Cada território trava num ponto diferente
+![Regiões](graficos/08-regioes-credito-caf-ater.svg)
+
+**Fonte:** IBGE, Censo Agropecuário 2017 [2017-ibge-censo-agropecuario]; MDA, planilhas do CAF, out/2026 [2026-mda-transparencia-caf-planilhas]. Dados de `pesquisa/dados/tratados/iniciativas_x_exclusao_municipios_mt.csv`.
+- **Leitura:**
+  - **Baixada Cuiabana/Pantanal:** pior acesso ao crédito (9,9%) e menor cobertura de CAF (51%). O gargalo é documental.
+  - **Araguaia:** maior cobertura de CAF (69%, puxada por assentados), mas a menor ATER pública (2,2%).
+  - **Norte:** maior acesso ao crédito.
+  - Ver `iniciativas-vs-exclusao-mt.md`.
+- **Cuidado:** o crédito e a ATER são de 2017 e o CAF, de 2026. O CAF por estabelecimento é uma **ESTIMATIVA** (bases diferentes). Não compare as barras de cores diferentes entre si como se fossem a mesma medida: compare **a mesma cor entre regiões**.
+
 ## Cruzamentos
-Os gráficos 1, 3, 4 e 7 vêm da mesma base (Censo 2017) e podem ser comparados entre si. Os gráficos 2 (2006), 5 (2020–2025) e 6 (2025) são de outras épocas; ver `sintese-motivos-mt.md`.
+Os gráficos 1, 3, 4 e 7 vêm da mesma base (Censo 2017) e podem ser comparados entre si. Os gráficos 2 (2006), 5 (2020–2025), 6 (2025) e 8 (mistura 2017 e 2026) são de outras épocas; ver `sintese-motivos-mt.md`.
 
 ## Implicações para a solução
 Sequência sugerida para o pitch:
@@ -87,4 +98,4 @@ Sequência sugerida para o pitch:
 
 ## Limitações
 - São SVGs estáticos. O valor aparece ao passar o mouse só quando o arquivo é aberto direto no navegador; dentro do Markdown, o valor fica no rótulo.
-- **LACUNA:** faltam um mapa por município (exige malha geográfica) e os gráficos das iniciativas por município, que dependem dos subagentes A e D.
+- **LACUNA:** faltam um mapa por município (exige malha geográfica) e o gráfico do crédito atual por município, que depende do subagente A.

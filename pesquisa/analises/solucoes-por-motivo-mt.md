@@ -113,6 +113,7 @@ Para cada motivo de não acesso ao crédito em MT, que instrumentos (públicos, 
 > Interpretação — ideias para o hackathon:
 > - **Começar o piloto onde a exclusão é maior:** os eixos 1 a 5 aplicados juntos num território, por exemplo N. S. do Livramento, Poconé ou Barão de Melgaço. É lá que a diferença aparece mais rápido e onde a história para o pitch é mais forte.
 > - **Aprender com o norte de MT:** entender por que Figueirópolis D'Oeste, Brasnorte e Colíder têm 30% a 40% de acesso (cooperativas? lotes titulados? cadeia do leite?) e o que dá para transferir. **LACUNA:** falta pesquisa qualitativa.
+> - **As iniciativas existentes chegam menos a esses territórios:** nos municípios de menor acesso ao crédito, as medianas são ATER de 6,8% (contra 16,3%), CAF de 42% (contra 62%) e PNAE da AF de 16% (contra 28%). Cada território tem um gargalo próprio: na Baixada é documental (menor CAF) e no Araguaia são ATER e mercado (ATER pública de 2,2% e PNAE fraco). Ver `iniciativas-vs-exclusao-mt.md`, que lista os **municípios esquecidos**.
 > - A comparação de municípios 2017 × 2020–2026 (subagente A, em andamento) vai mostrar se esses territórios continuam excluídos.
 
 ### 7. "Outro motivo" (30% em MT) e desconhecimento

@@ -97,6 +97,8 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [BCB SICOR microdados, Pronaf por UF](pesquisa/fontes/2026-bcb-sicor-microdados-pronaf-ufs.md) — Pronaf por UF 2020–2026; MT é a pior UF, −34% (fahgundin)
 - [Suspensão do Plano Safra fev/2025](pesquisa/fontes/2025-mf-suspensao-plano-safra-equalizacao.md) — Selic, LOA, Pronaf Custeio poupado (fahgundin)
 - [Inadimplência Pronaf vs agro (imprensa)](pesquisa/fontes/2026-imprensa-inadimplencia-pronaf.md) — cerca de 3% no BB contra cerca de 7% no agro; confiança baixa (fahgundin)
+- [FNDE PNAE, compras da AF 2021–2022](pesquisa/fontes/2024-fnde-pnae-dados-agricultura-familiar.md) — por entidade executora; SEDUC-MT com 0% e 12,6%, 67 de 134 prefeituras abaixo de 30% (fahgundin)
+- [IBGE API de localidades, regiões de MT](pesquisa/fontes/2026-ibge-api-localidades-regioes.md) — base dos recortes territoriais (fahgundin)
 
 ## Barreiras
 
@@ -109,6 +111,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Resumo em tabelas — MT](pesquisa/dados/tratados/resumo_mt.md) — todas as tabelas geradas por scripts/analisar_dados_mt.py (fahgundin)
 - [Censo Agro 2017 e 2006, Brasil e regiões](pesquisa/dados/censo-agro-2017-README.md) — 24 CSVs (brutos SIDRA e derivados com fórmula): perfil, taxa de financiamento, motivos de 2006, demanda reprimida; scripts/censo-agro-2017-*.py (gui-magalhaes)
 - [Pronaf por UF e cobertura CAF](pesquisa/dados/bcb/sicor_ufs_pronaf_anual.csv) — séries por UF e cobertura CAF/DAP em pesquisa/dados/mda/, via scripts/comparar_ufs_pronaf.py (fahgundin)
+- [Iniciativas por município de MT](pesquisa/dados/iniciativas/README.md) — CAF fev/25 e out/26, PNAE 2021–22 e regiões IBGE; cruzado em tratados/iniciativas_x_exclusao_municipios_mt.csv (fahgundin)
 
 ## Análises
 
@@ -122,6 +125,7 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [**Síntese: por que o agricultor familiar de MT não acessa crédito**](pesquisa/analises/sintese-motivos-mt.md) — 6 eixos encadeados e implicações para a solução; ponto de entrada para o pitch (fahgundin)
 - [**Soluções por motivo — MT**](pesquisa/analises/solucoes-por-motivo-mt.md) — o que existe, o que falta em MT e ideias para cada motivo; matriz motivo × solução (fahgundin)
 - [Gráficos MT](pesquisa/analises/graficos-mt.md) — 7 gráficos SVG com fonte (tamanho, motivos, posse, atividade, Pronaf, CAF, ATER), gerados por scripts/gerar_graficos_mt.py (fahgundin)
+- [Iniciativas vs exclusão, municípios de MT](pesquisa/analises/iniciativas-vs-exclusao-mt.md) — iniciativas chegam menos onde falta crédito; 58% do CAF é de assentados; municípios esquecidos (fahgundin)
 
 ## Entrevistas
 

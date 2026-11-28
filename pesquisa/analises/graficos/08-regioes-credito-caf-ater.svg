@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+<title>Cada território trava num ponto diferente</title>
+<desc>Fonte: IBGE Censo Agro 2017; MDA planilhas do CAF [2017-ibge-censo-agropecuario, 2026-mda-transparencia-caf-planilhas]</desc>
+<rect width="820" height="420" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Cada território trava num ponto diferente</text>
+<text x="24.0" y="56.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Médias ponderadas por estab. familiares, por recorte territorial de MT (CAF: ESTIMATIVA, bases diferentes)</text>
+<text x="24.0" y="404.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Fonte: IBGE Censo Agro 2017; MDA planilhas do CAF [2017-ibge-censo-agropecuario, 2026-mda-transparencia-caf-planilhas]</text>
+<rect x="24" y="72" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="42.0" y="82.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Acesso ao crédito AF (2017)</text>
+<rect x="256.5" y="72" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="274.5" y="82.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Cobertura do CAF (out/2026)</text>
+<rect x="489.0" y="72" width="12" height="12" rx="2" fill="#00b894"/>
+<text x="507.0" y="82.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">ATER pública (2017)</text>
+<line x1="60.0" y1="340.0" x2="796.0" y2="340.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="344.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="60.0" y1="309.6" x2="796.0" y2="309.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="313.6" font-size="11" fill="#666666" text-anchor="end" font-weight="400">10%</text>
+<line x1="60.0" y1="279.1" x2="796.0" y2="279.1" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="283.1" font-size="11" fill="#666666" text-anchor="end" font-weight="400">20%</text>
+<line x1="60.0" y1="248.7" x2="796.0" y2="248.7" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="252.7" font-size="11" fill="#666666" text-anchor="end" font-weight="400">30%</text>
+<line x1="60.0" y1="218.3" x2="796.0" y2="218.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="222.3" font-size="11" fill="#666666" text-anchor="end" font-weight="400">40%</text>
+<line x1="60.0" y1="187.9" x2="796.0" y2="187.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="191.9" font-size="11" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+<line x1="60.0" y1="157.4" x2="796.0" y2="157.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="161.4" font-size="11" fill="#666666" text-anchor="end" font-weight="400">60%</text>
+<line x1="60.0" y1="127.0" x2="796.0" y2="127.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="52.0" y="131.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">70%</text>
+<rect x="99.0" y="309.8" width="34.0" height="30.2" rx="2" fill="#257de0"><title>Baixada Cuiabana/Pantanal — Acesso ao crédito AF (2017): 9,9%</title></rect>
+<text x="116.0" y="304.8" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">9,9%</text>
+<rect x="135.0" y="184.9" width="34.0" height="155.1" rx="2" fill="#f47230"><title>Baixada Cuiabana/Pantanal — Cobertura do CAF (out/2026): 51,0%</title></rect>
+<text x="152.0" y="179.9" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">51,0%</text>
+<rect x="171.0" y="326.0" width="34.0" height="14.0" rx="2" fill="#00b894"><title>Baixada Cuiabana/Pantanal — ATER pública (2017): 4,6%</title></rect>
+<text x="188.0" y="321.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">4,6%</text>
+<text x="152.0" y="358.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">Baixada Cuiabana/Pantanal</text>
+<rect x="283.0" y="295.3" width="34.0" height="44.7" rx="2" fill="#257de0"><title>Araguaia — Acesso ao crédito AF (2017): 14,7%</title></rect>
+<text x="300.0" y="290.3" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">14,7%</text>
+<rect x="319.0" y="131.3" width="34.0" height="208.7" rx="2" fill="#f47230"><title>Araguaia — Cobertura do CAF (out/2026): 68,6%</title></rect>
+<text x="336.0" y="126.3" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">68,6%</text>
+<rect x="355.0" y="333.4" width="34.0" height="6.6" rx="2" fill="#00b894"><title>Araguaia — ATER pública (2017): 2,2%</title></rect>
+<text x="372.0" y="328.4" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">2,2%</text>
+<text x="336.0" y="358.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">Araguaia</text>
+<rect x="467.0" y="291.4" width="34.0" height="48.6" rx="2" fill="#257de0"><title>Demais — Acesso ao crédito AF (2017): 16,0%</title></rect>
+<text x="484.0" y="286.4" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">16,0%</text>
+<rect x="503.0" y="168.1" width="34.0" height="171.9" rx="2" fill="#f47230"><title>Demais — Cobertura do CAF (out/2026): 56,5%</title></rect>
+<text x="520.0" y="163.1" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">56,5%</text>
+<rect x="539.0" y="317.7" width="34.0" height="22.3" rx="2" fill="#00b894"><title>Demais — ATER pública (2017): 7,3%</title></rect>
+<text x="556.0" y="312.7" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">7,3%</text>
+<text x="520.0" y="358.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">Demais</text>
+<rect x="651.0" y="281.8" width="34.0" height="58.2" rx="2" fill="#257de0"><title>Norte — Acesso ao crédito AF (2017): 19,1%</title></rect>
+<text x="668.0" y="276.8" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">19,1%</text>
+<rect x="687.0" y="161.7" width="34.0" height="178.3" rx="2" fill="#f47230"><title>Norte — Cobertura do CAF (out/2026): 58,6%</title></rect>
+<text x="704.0" y="156.7" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">58,6%</text>
+<rect x="723.0" y="329.3" width="34.0" height="10.7" rx="2" fill="#00b894"><title>Norte — ATER pública (2017): 3,5%</title></rect>
+<text x="740.0" y="324.3" font-size="10" fill="#666666" text-anchor="middle" font-weight="400">3,5%</text>
+<text x="704.0" y="358.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">Norte</text>
+<line x1="60.0" y1="340.0" x2="796.0" y2="340.0" stroke="#bdbdbd" stroke-width="1"/>
+</svg>
