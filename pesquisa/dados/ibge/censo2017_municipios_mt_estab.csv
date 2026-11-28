@@ -1,0 +1,847 @@
+tabela,periodo,local_id,local,variavel,unidade,Tipologia,Grupos de área total,Grupos de atividade econômica,Condição legal das terras,valor
+6754,2017,5100102,Acorizal - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,565
+6754,2017,5100201,Água Boa - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1009
+6754,2017,5100250,Alta Floresta - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1675
+6754,2017,5100300,Alto Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,691
+6754,2017,5100359,Alto Boa Vista - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,207
+6754,2017,5100409,Alto Garças - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,298
+6754,2017,5100508,Alto Paraguai - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,617
+6754,2017,5100607,Alto Taquari - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,159
+6754,2017,5100805,Apiacás - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,696
+6754,2017,5101001,Araguaiana - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,251
+6754,2017,5101209,Araguainha - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,64
+6754,2017,5101258,Araputanga - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,697
+6754,2017,5101308,Arenápolis - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,284
+6754,2017,5101407,Aripuanã - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2084
+6754,2017,5101605,Barão de Melgaço - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,822
+6754,2017,5101704,Barra do Bugres - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,532
+6754,2017,5101803,Barra do Garças - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,823
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,943
+6754,2017,5101902,Brasnorte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,943
+6754,2017,5102504,Cáceres - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,3536
+6754,2017,5102603,Campinápolis - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,831
+6754,2017,5102637,Campo Novo do Parecis - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,269
+6754,2017,5102678,Campo Verde - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1166
+6754,2017,5102686,Campos de Júlio - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,111
+6754,2017,5102694,Canabrava do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,744
+6754,2017,5102702,Canarana - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,444
+6754,2017,5102793,Carlinda - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1329
+6754,2017,5102850,Castanheira - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1440
+6754,2017,5103007,Chapada dos Guimarães - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1094
+6754,2017,5103056,Cláudia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,706
+6754,2017,5103106,Cocalinho - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,505
+6754,2017,5103205,Colíder - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1783
+6754,2017,5103254,Colniza - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,3475
+6754,2017,5103304,Comodoro - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1207
+6754,2017,5103353,Confresa - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2300
+6754,2017,5103361,Conquista D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,204
+6754,2017,5103379,Cotriguaçu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2047
+6754,2017,5103403,Cuiabá - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1505
+6754,2017,5103437,Curvelândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,466
+6754,2017,5103452,Denise - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,541
+6754,2017,5103502,Diamantino - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,795
+6754,2017,5103601,Dom Aquino - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,567
+6754,2017,5103700,Feliz Natal - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,304
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,717
+6754,2017,5103858,Gaúcha do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,522
+6754,2017,5103908,General Carneiro - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,359
+6754,2017,5103957,Glória D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,343
+6754,2017,5104104,Guarantã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1453
+6754,2017,5104203,Guiratinga - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,636
+6754,2017,5104500,Indiavaí - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,210
+6754,2017,5104526,Ipiranga do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,167
+6754,2017,5104542,Itanhangá - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1246
+6754,2017,5104559,Itaúba - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,238
+6754,2017,5104609,Itiquira - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,512
+6754,2017,5104807,Jaciara - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,634
+6754,2017,5104906,Jangada - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,546
+6754,2017,5105002,Jauru - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,967
+6754,2017,5105101,Juara - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1689
+6754,2017,5105150,Juína - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2759
+6754,2017,5105176,Juruena - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1059
+6754,2017,5105200,Juscimeira - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,920
+6754,2017,5105234,Lambari D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,424
+6754,2017,5105259,Lucas do Rio Verde - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,321
+6754,2017,5105309,Luciara - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,218
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1521
+6754,2017,5105580,Marcelândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,910
+6754,2017,5105606,Matupá - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,967
+6754,2017,5105622,Mirassol d'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1424
+6754,2017,5105903,Nobres - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,656
+6754,2017,5106000,Nortelândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,446
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1842
+6754,2017,5106158,Nova Bandeirantes - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1626
+6754,2017,5106174,Nova Nazaré - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,275
+6754,2017,5106182,Nova Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,659
+6754,2017,5106190,Nova Santa Helena - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,361
+6754,2017,5106208,Nova Brasilândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,409
+6754,2017,5106216,Nova Canaã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1587
+6754,2017,5106224,Nova Mutum - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,661
+6754,2017,5106232,Nova Olímpia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,451
+6754,2017,5106240,Nova Ubiratã - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,725
+6754,2017,5106257,Nova Xavantina - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1362
+6754,2017,5106265,Novo Mundo - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1203
+6754,2017,5106273,Novo Horizonte do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,548
+6754,2017,5106281,Novo São Joaquim - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,823
+6754,2017,5106299,Paranaíta - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1736
+6754,2017,5106307,Paranatinga - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1157
+6754,2017,5106315,Novo Santo Antônio - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,229
+6754,2017,5106372,Pedra Preta - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1079
+6754,2017,5106422,Peixoto de Azevedo - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1873
+6754,2017,5106455,Planalto da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,253
+6754,2017,5106505,Poconé - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2551
+6754,2017,5106653,Pontal do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,391
+6754,2017,5106703,Ponte Branca - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,143
+6754,2017,5106752,Pontes e Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1302
+6754,2017,5106778,Porto Alegre do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,793
+6754,2017,5106802,Porto dos Gaúchos - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,300
+6754,2017,5106828,Porto Esperidião - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1169
+6754,2017,5106851,Porto Estrela - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,316
+6754,2017,5107008,Poxoréu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1629
+6754,2017,5107040,Primavera do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,361
+6754,2017,5107065,Querência - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,678
+6754,2017,5107107,São José dos Quatro Marcos - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1568
+6754,2017,5107156,Reserva do Cabaçal - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,267
+6754,2017,5107180,Ribeirão Cascalheira - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,861
+6754,2017,5107198,Ribeirãozinho - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,176
+6754,2017,5107206,Rio Branco - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,277
+6754,2017,5107248,Santa Carmem - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,172
+6754,2017,5107263,Santo Afonso - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,385
+6754,2017,5107297,São José do Povo - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,482
+6754,2017,5107305,São José do Rio Claro - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,708
+6754,2017,5107354,São José do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,342
+6754,2017,5107404,São Pedro da Cipa - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,203
+6754,2017,5107578,Rondolândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,462
+6754,2017,5107602,Rondonópolis - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2341
+6754,2017,5107701,Rosário Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1631
+6754,2017,5107743,Santa Cruz do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,262
+6754,2017,5107750,Salto do Céu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,598
+6754,2017,5107768,Santa Rita do Trivelato - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,99
+6754,2017,5107776,Santa Terezinha - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,818
+6754,2017,5107792,Santo Antônio do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,121
+6754,2017,5107800,Santo Antônio de Leverger - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,2382
+6754,2017,5107859,São Félix do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1070
+6754,2017,5107875,Sapezal - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,134
+6754,2017,5107883,Serra Nova Dourada - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,462
+6754,2017,5107909,Sinop - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,936
+6754,2017,5107925,Sorriso - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,830
+6754,2017,5107941,Tabaporã - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,756
+6754,2017,5107958,Tangará da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1565
+6754,2017,5108006,Tapurah - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,264
+6754,2017,5108055,Terra Nova do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1428
+6754,2017,5108105,Tesouro - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,258
+6754,2017,5108204,Torixoréu - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,465
+6754,2017,5108303,União do Sul - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,308
+6754,2017,5108352,Vale de São Domingos - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,495
+6754,2017,5108402,Várzea Grande - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,693
+6754,2017,5108501,Vera - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,428
+6754,2017,5108600,Vila Rica - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,1514
+6754,2017,5108808,Nova Guarita - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,587
+6754,2017,5108857,Nova Marilândia - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,225
+6754,2017,5108907,Nova Maringá - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,288
+6754,2017,5108956,Nova Monte Verde - MT,Número de estabelecimentos agropecuários,Unidades,Total,Total,Total,Total,733
+6754,2017,5100102,Acorizal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,228
+6754,2017,5100201,Água Boa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,408
+6754,2017,5100250,Alta Floresta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,477
+6754,2017,5100300,Alto Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,407
+6754,2017,5100359,Alto Boa Vista - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,24
+6754,2017,5100409,Alto Garças - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,192
+6754,2017,5100508,Alto Paraguai - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,171
+6754,2017,5100607,Alto Taquari - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,88
+6754,2017,5100805,Apiacás - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,259
+6754,2017,5101001,Araguaiana - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,155
+6754,2017,5101209,Araguainha - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,37
+6754,2017,5101258,Araputanga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,190
+6754,2017,5101308,Arenápolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,73
+6754,2017,5101407,Aripuanã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,557
+6754,2017,5101605,Barão de Melgaço - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,193
+6754,2017,5101704,Barra do Bugres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,163
+6754,2017,5101803,Barra do Garças - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,384
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,219
+6754,2017,5101902,Brasnorte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,236
+6754,2017,5102504,Cáceres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,933
+6754,2017,5102603,Campinápolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,209
+6754,2017,5102637,Campo Novo do Parecis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,175
+6754,2017,5102678,Campo Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,272
+6754,2017,5102686,Campos de Júlio - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,90
+6754,2017,5102694,Canabrava do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,166
+6754,2017,5102702,Canarana - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,322
+6754,2017,5102793,Carlinda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,229
+6754,2017,5102850,Castanheira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,200
+6754,2017,5103007,Chapada dos Guimarães - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,291
+6754,2017,5103056,Cláudia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,297
+6754,2017,5103106,Cocalinho - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,310
+6754,2017,5103205,Colíder - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,401
+6754,2017,5103254,Colniza - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,716
+6754,2017,5103304,Comodoro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,382
+6754,2017,5103353,Confresa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,361
+6754,2017,5103361,Conquista D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,44
+6754,2017,5103379,Cotriguaçu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,493
+6754,2017,5103403,Cuiabá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,694
+6754,2017,5103437,Curvelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,73
+6754,2017,5103452,Denise - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,115
+6754,2017,5103502,Diamantino - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,271
+6754,2017,5103601,Dom Aquino - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,239
+6754,2017,5103700,Feliz Natal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,130
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,124
+6754,2017,5103858,Gaúcha do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,280
+6754,2017,5103908,General Carneiro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,172
+6754,2017,5103957,Glória D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,83
+6754,2017,5104104,Guarantã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,402
+6754,2017,5104203,Guiratinga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,288
+6754,2017,5104500,Indiavaí - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,66
+6754,2017,5104526,Ipiranga do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,109
+6754,2017,5104542,Itanhangá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,104
+6754,2017,5104559,Itaúba - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,150
+6754,2017,5104609,Itiquira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,323
+6754,2017,5104807,Jaciara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,131
+6754,2017,5104906,Jangada - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,126
+6754,2017,5105002,Jauru - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,140
+6754,2017,5105101,Juara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,540
+6754,2017,5105150,Juína - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,802
+6754,2017,5105176,Juruena - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,321
+6754,2017,5105200,Juscimeira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,194
+6754,2017,5105234,Lambari D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,166
+6754,2017,5105259,Lucas do Rio Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,205
+6754,2017,5105309,Luciara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,115
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,473
+6754,2017,5105580,Marcelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,412
+6754,2017,5105606,Matupá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,260
+6754,2017,5105622,Mirassol d'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,295
+6754,2017,5105903,Nobres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,215
+6754,2017,5106000,Nortelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,151
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,713
+6754,2017,5106158,Nova Bandeirantes - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,273
+6754,2017,5106174,Nova Nazaré - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,122
+6754,2017,5106182,Nova Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,149
+6754,2017,5106190,Nova Santa Helena - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,103
+6754,2017,5106208,Nova Brasilândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,109
+6754,2017,5106216,Nova Canaã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,325
+6754,2017,5106224,Nova Mutum - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,376
+6754,2017,5106232,Nova Olímpia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,132
+6754,2017,5106240,Nova Ubiratã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,232
+6754,2017,5106257,Nova Xavantina - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,422
+6754,2017,5106265,Novo Mundo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,340
+6754,2017,5106273,Novo Horizonte do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,103
+6754,2017,5106281,Novo São Joaquim - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,221
+6754,2017,5106299,Paranaíta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,556
+6754,2017,5106307,Paranatinga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,490
+6754,2017,5106315,Novo Santo Antônio - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,118
+6754,2017,5106372,Pedra Preta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,387
+6754,2017,5106422,Peixoto de Azevedo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,457
+6754,2017,5106455,Planalto da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,63
+6754,2017,5106505,Poconé - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,867
+6754,2017,5106653,Pontal do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,247
+6754,2017,5106703,Ponte Branca - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,68
+6754,2017,5106752,Pontes e Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,390
+6754,2017,5106778,Porto Alegre do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,158
+6754,2017,5106802,Porto dos Gaúchos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,151
+6754,2017,5106828,Porto Esperidião - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,303
+6754,2017,5106851,Porto Estrela - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,130
+6754,2017,5107008,Poxoréu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,678
+6754,2017,5107040,Primavera do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,272
+6754,2017,5107065,Querência - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,216
+6754,2017,5107107,São José dos Quatro Marcos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,310
+6754,2017,5107156,Reserva do Cabaçal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,92
+6754,2017,5107180,Ribeirão Cascalheira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,278
+6754,2017,5107198,Ribeirãozinho - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,59
+6754,2017,5107206,Rio Branco - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,75
+6754,2017,5107248,Santa Carmem - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,114
+6754,2017,5107263,Santo Afonso - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,136
+6754,2017,5107297,São José do Povo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,98
+6754,2017,5107305,São José do Rio Claro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,266
+6754,2017,5107354,São José do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,151
+6754,2017,5107404,São Pedro da Cipa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,57
+6754,2017,5107578,Rondolândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,160
+6754,2017,5107602,Rondonópolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,822
+6754,2017,5107701,Rosário Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,589
+6754,2017,5107743,Santa Cruz do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,88
+6754,2017,5107750,Salto do Céu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,162
+6754,2017,5107768,Santa Rita do Trivelato - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,84
+6754,2017,5107776,Santa Terezinha - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,162
+6754,2017,5107792,Santo Antônio do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,80
+6754,2017,5107800,Santo Antônio de Leverger - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,917
+6754,2017,5107859,São Félix do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,353
+6754,2017,5107875,Sapezal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,98
+6754,2017,5107883,Serra Nova Dourada - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,143
+6754,2017,5107909,Sinop - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,379
+6754,2017,5107925,Sorriso - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,495
+6754,2017,5107941,Tabaporã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,198
+6754,2017,5107958,Tangará da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,410
+6754,2017,5108006,Tapurah - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,159
+6754,2017,5108055,Terra Nova do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,359
+6754,2017,5108105,Tesouro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,185
+6754,2017,5108204,Torixoréu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,216
+6754,2017,5108303,União do Sul - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,162
+6754,2017,5108352,Vale de São Domingos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,62
+6754,2017,5108402,Várzea Grande - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,291
+6754,2017,5108501,Vera - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,176
+6754,2017,5108600,Vila Rica - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,437
+6754,2017,5108808,Nova Guarita - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,86
+6754,2017,5108857,Nova Marilândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,110
+6754,2017,5108907,Nova Maringá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,167
+6754,2017,5108956,Nova Monte Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - não,Total,Total,Total,166
+6754,2017,5100102,Acorizal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,337
+6754,2017,5100201,Água Boa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,601
+6754,2017,5100250,Alta Floresta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1198
+6754,2017,5100300,Alto Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,284
+6754,2017,5100359,Alto Boa Vista - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,183
+6754,2017,5100409,Alto Garças - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,106
+6754,2017,5100508,Alto Paraguai - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,446
+6754,2017,5100607,Alto Taquari - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,71
+6754,2017,5100805,Apiacás - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,437
+6754,2017,5101001,Araguaiana - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,96
+6754,2017,5101209,Araguainha - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,27
+6754,2017,5101258,Araputanga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,507
+6754,2017,5101308,Arenápolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,211
+6754,2017,5101407,Aripuanã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1527
+6754,2017,5101605,Barão de Melgaço - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,629
+6754,2017,5101704,Barra do Bugres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,369
+6754,2017,5101803,Barra do Garças - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,439
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,724
+6754,2017,5101902,Brasnorte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,707
+6754,2017,5102504,Cáceres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,2603
+6754,2017,5102603,Campinápolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,622
+6754,2017,5102637,Campo Novo do Parecis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,94
+6754,2017,5102678,Campo Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,894
+6754,2017,5102686,Campos de Júlio - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,21
+6754,2017,5102694,Canabrava do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,578
+6754,2017,5102702,Canarana - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,122
+6754,2017,5102793,Carlinda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1100
+6754,2017,5102850,Castanheira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1240
+6754,2017,5103007,Chapada dos Guimarães - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,803
+6754,2017,5103056,Cláudia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,409
+6754,2017,5103106,Cocalinho - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,195
+6754,2017,5103205,Colíder - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1382
+6754,2017,5103254,Colniza - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,2759
+6754,2017,5103304,Comodoro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,825
+6754,2017,5103353,Confresa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1939
+6754,2017,5103361,Conquista D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,160
+6754,2017,5103379,Cotriguaçu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1554
+6754,2017,5103403,Cuiabá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,811
+6754,2017,5103437,Curvelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,393
+6754,2017,5103452,Denise - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,426
+6754,2017,5103502,Diamantino - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,524
+6754,2017,5103601,Dom Aquino - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,328
+6754,2017,5103700,Feliz Natal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,174
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,593
+6754,2017,5103858,Gaúcha do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,242
+6754,2017,5103908,General Carneiro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,187
+6754,2017,5103957,Glória D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,260
+6754,2017,5104104,Guarantã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1051
+6754,2017,5104203,Guiratinga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,348
+6754,2017,5104500,Indiavaí - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,144
+6754,2017,5104526,Ipiranga do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,58
+6754,2017,5104542,Itanhangá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1142
+6754,2017,5104559,Itaúba - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,88
+6754,2017,5104609,Itiquira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,189
+6754,2017,5104807,Jaciara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,503
+6754,2017,5104906,Jangada - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,420
+6754,2017,5105002,Jauru - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,827
+6754,2017,5105101,Juara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1149
+6754,2017,5105150,Juína - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1957
+6754,2017,5105176,Juruena - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,738
+6754,2017,5105200,Juscimeira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,726
+6754,2017,5105234,Lambari D'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,258
+6754,2017,5105259,Lucas do Rio Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,116
+6754,2017,5105309,Luciara - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,103
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1048
+6754,2017,5105580,Marcelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,498
+6754,2017,5105606,Matupá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,707
+6754,2017,5105622,Mirassol d'Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1129
+6754,2017,5105903,Nobres - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,441
+6754,2017,5106000,Nortelândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,295
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1129
+6754,2017,5106158,Nova Bandeirantes - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1353
+6754,2017,5106174,Nova Nazaré - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,153
+6754,2017,5106182,Nova Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,510
+6754,2017,5106190,Nova Santa Helena - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,258
+6754,2017,5106208,Nova Brasilândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,300
+6754,2017,5106216,Nova Canaã do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1262
+6754,2017,5106224,Nova Mutum - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,285
+6754,2017,5106232,Nova Olímpia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,319
+6754,2017,5106240,Nova Ubiratã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,493
+6754,2017,5106257,Nova Xavantina - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,940
+6754,2017,5106265,Novo Mundo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,863
+6754,2017,5106273,Novo Horizonte do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,445
+6754,2017,5106281,Novo São Joaquim - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,602
+6754,2017,5106299,Paranaíta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1180
+6754,2017,5106307,Paranatinga - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,667
+6754,2017,5106315,Novo Santo Antônio - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,111
+6754,2017,5106372,Pedra Preta - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,692
+6754,2017,5106422,Peixoto de Azevedo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1416
+6754,2017,5106455,Planalto da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,190
+6754,2017,5106505,Poconé - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1684
+6754,2017,5106653,Pontal do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,144
+6754,2017,5106703,Ponte Branca - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,75
+6754,2017,5106752,Pontes e Lacerda - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,912
+6754,2017,5106778,Porto Alegre do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,635
+6754,2017,5106802,Porto dos Gaúchos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,149
+6754,2017,5106828,Porto Esperidião - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,866
+6754,2017,5106851,Porto Estrela - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,186
+6754,2017,5107008,Poxoréu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,951
+6754,2017,5107040,Primavera do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,89
+6754,2017,5107065,Querência - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,462
+6754,2017,5107107,São José dos Quatro Marcos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1258
+6754,2017,5107156,Reserva do Cabaçal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,175
+6754,2017,5107180,Ribeirão Cascalheira - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,583
+6754,2017,5107198,Ribeirãozinho - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,117
+6754,2017,5107206,Rio Branco - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,202
+6754,2017,5107248,Santa Carmem - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,58
+6754,2017,5107263,Santo Afonso - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,249
+6754,2017,5107297,São José do Povo - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,384
+6754,2017,5107305,São José do Rio Claro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,442
+6754,2017,5107354,São José do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,191
+6754,2017,5107404,São Pedro da Cipa - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,146
+6754,2017,5107578,Rondolândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,302
+6754,2017,5107602,Rondonópolis - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1519
+6754,2017,5107701,Rosário Oeste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1042
+6754,2017,5107743,Santa Cruz do Xingu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,174
+6754,2017,5107750,Salto do Céu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,436
+6754,2017,5107768,Santa Rita do Trivelato - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,15
+6754,2017,5107776,Santa Terezinha - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,656
+6754,2017,5107792,Santo Antônio do Leste - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,41
+6754,2017,5107800,Santo Antônio de Leverger - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1465
+6754,2017,5107859,São Félix do Araguaia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,717
+6754,2017,5107875,Sapezal - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,36
+6754,2017,5107883,Serra Nova Dourada - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,319
+6754,2017,5107909,Sinop - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,557
+6754,2017,5107925,Sorriso - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,335
+6754,2017,5107941,Tabaporã - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,558
+6754,2017,5107958,Tangará da Serra - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1155
+6754,2017,5108006,Tapurah - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,105
+6754,2017,5108055,Terra Nova do Norte - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1069
+6754,2017,5108105,Tesouro - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,73
+6754,2017,5108204,Torixoréu - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,249
+6754,2017,5108303,União do Sul - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,146
+6754,2017,5108352,Vale de São Domingos - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,433
+6754,2017,5108402,Várzea Grande - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,402
+6754,2017,5108501,Vera - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,252
+6754,2017,5108600,Vila Rica - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,1077
+6754,2017,5108808,Nova Guarita - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,501
+6754,2017,5108857,Nova Marilândia - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,115
+6754,2017,5108907,Nova Maringá - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,121
+6754,2017,5108956,Nova Monte Verde - MT,Número de estabelecimentos agropecuários,Unidades,Agricultura familiar - sim,Total,Total,Total,567
+6754,2017,5100102,Acorizal - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,50223
+6754,2017,5100201,Água Boa - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,676628
+6754,2017,5100250,Alta Floresta - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,731303
+6754,2017,5100300,Alto Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,423244
+6754,2017,5100359,Alto Boa Vista - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,98039
+6754,2017,5100409,Alto Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,292859
+6754,2017,5100508,Alto Paraguai - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,105410
+6754,2017,5100607,Alto Taquari - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,125326
+6754,2017,5100805,Apiacás - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,575335
+6754,2017,5101001,Araguaiana - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,414394
+6754,2017,5101209,Araguainha - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,58457
+6754,2017,5101258,Araputanga - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,136640
+6754,2017,5101308,Arenápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,29424
+6754,2017,5101407,Aripuanã - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1112073
+6754,2017,5101605,Barão de Melgaço - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,630495
+6754,2017,5101704,Barra do Bugres - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,380887
+6754,2017,5101803,Barra do Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,601340
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,330691
+6754,2017,5101902,Brasnorte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,991360
+6754,2017,5102504,Cáceres - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1717354
+6754,2017,5102603,Campinápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,290040
+6754,2017,5102637,Campo Novo do Parecis - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,561390
+6754,2017,5102678,Campo Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,347114
+6754,2017,5102686,Campos de Júlio - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,399377
+6754,2017,5102694,Canabrava do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,215450
+6754,2017,5102702,Canarana - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,790209
+6754,2017,5102793,Carlinda - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,193907
+6754,2017,5102850,Castanheira - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,419382
+6754,2017,5103007,Chapada dos Guimarães - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,292509
+6754,2017,5103056,Cláudia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,217042
+6754,2017,5103106,Cocalinho - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1401251
+6754,2017,5103205,Colíder - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,246860
+6754,2017,5103254,Colniza - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,798508
+6754,2017,5103304,Comodoro - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,516908
+6754,2017,5103353,Confresa - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,440014
+6754,2017,5103361,Conquista D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,101742
+6754,2017,5103379,Cotriguaçu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,541270
+6754,2017,5103403,Cuiabá - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,152213
+6754,2017,5103437,Curvelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,29078
+6754,2017,5103452,Denise - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,109490
+6754,2017,5103502,Diamantino - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,586433
+6754,2017,5103601,Dom Aquino - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,153085
+6754,2017,5103700,Feliz Natal - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,367142
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,81384
+6754,2017,5103858,Gaúcha do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,574927
+6754,2017,5103908,General Carneiro - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,226752
+6754,2017,5103957,Glória D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,71456
+6754,2017,5104104,Guarantã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,324284
+6754,2017,5104203,Guiratinga - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,290624
+6754,2017,5104500,Indiavaí - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,56155
+6754,2017,5104526,Ipiranga do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,368525
+6754,2017,5104542,Itanhangá - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,277115
+6754,2017,5104559,Itaúba - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,315315
+6754,2017,5104609,Itiquira - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,578863
+6754,2017,5104807,Jaciara - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,141478
+6754,2017,5104906,Jangada - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,92129
+6754,2017,5105002,Jauru - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,137193
+6754,2017,5105101,Juara - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1521652
+6754,2017,5105150,Juína - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,744664
+6754,2017,5105176,Juruena - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,272571
+6754,2017,5105200,Juscimeira - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,154984
+6754,2017,5105234,Lambari D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,183858
+6754,2017,5105259,Lucas do Rio Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,315746
+6754,2017,5105309,Luciara - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,154860
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1023684
+6754,2017,5105580,Marcelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,709478
+6754,2017,5105606,Matupá - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,288885
+6754,2017,5105622,Mirassol d'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,97492
+6754,2017,5105903,Nobres - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,247657
+6754,2017,5106000,Nortelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,162685
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,320721
+6754,2017,5106158,Nova Bandeirantes - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,668575
+6754,2017,5106174,Nova Nazaré - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,132067
+6754,2017,5106182,Nova Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,307040
+6754,2017,5106190,Nova Santa Helena - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,162902
+6754,2017,5106208,Nova Brasilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,238823
+6754,2017,5106216,Nova Canaã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,436540
+6754,2017,5106224,Nova Mutum - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,766160
+6754,2017,5106232,Nova Olímpia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,136078
+6754,2017,5106240,Nova Ubiratã - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,783976
+6754,2017,5106257,Nova Xavantina - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,417852
+6754,2017,5106265,Novo Mundo - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,337580
+6754,2017,5106273,Novo Horizonte do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,69760
+6754,2017,5106281,Novo São Joaquim - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,389466
+6754,2017,5106299,Paranaíta - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,380652
+6754,2017,5106307,Paranatinga - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1299909
+6754,2017,5106315,Novo Santo Antônio - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,140272
+6754,2017,5106372,Pedra Preta - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,295685
+6754,2017,5106422,Peixoto de Azevedo - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,668826
+6754,2017,5106455,Planalto da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,213534
+6754,2017,5106505,Poconé - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,860061
+6754,2017,5106653,Pontal do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,214528
+6754,2017,5106703,Ponte Branca - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,60955
+6754,2017,5106752,Pontes e Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,636328
+6754,2017,5106778,Porto Alegre do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,236794
+6754,2017,5106802,Porto dos Gaúchos - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,500979
+6754,2017,5106828,Porto Esperidião - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,541109
+6754,2017,5106851,Porto Estrela - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,116872
+6754,2017,5107008,Poxoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,475397
+6754,2017,5107040,Primavera do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,507316
+6754,2017,5107065,Querência - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,834190
+6754,2017,5107107,São José dos Quatro Marcos - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,110095
+6754,2017,5107156,Reserva do Cabaçal - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,105130
+6754,2017,5107180,Ribeirão Cascalheira - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,767409
+6754,2017,5107198,Ribeirãozinho - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,57745
+6754,2017,5107206,Rio Branco - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,45612
+6754,2017,5107248,Santa Carmem - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,234416
+6754,2017,5107263,Santo Afonso - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,119092
+6754,2017,5107297,São José do Povo - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,40533
+6754,2017,5107305,São José do Rio Claro - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,287760
+6754,2017,5107354,São José do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,612152
+6754,2017,5107404,São Pedro da Cipa - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,32500
+6754,2017,5107578,Rondolândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,715452
+6754,2017,5107602,Rondonópolis - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,343399
+6754,2017,5107701,Rosário Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,487122
+6754,2017,5107743,Santa Cruz do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,336436
+6754,2017,5107750,Salto do Céu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,145570
+6754,2017,5107768,Santa Rita do Trivelato - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,298401
+6754,2017,5107776,Santa Terezinha - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,356744
+6754,2017,5107792,Santo Antônio do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,269173
+6754,2017,5107800,Santo Antônio de Leverger - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,925050
+6754,2017,5107859,São Félix do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,1015648
+6754,2017,5107875,Sapezal - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,797174
+6754,2017,5107883,Serra Nova Dourada - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,92924
+6754,2017,5107909,Sinop - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,279310
+6754,2017,5107925,Sorriso - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,827833
+6754,2017,5107941,Tabaporã - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,531918
+6754,2017,5107958,Tangará da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,333558
+6754,2017,5108006,Tapurah - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,267878
+6754,2017,5108055,Terra Nova do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,219710
+6754,2017,5108105,Tesouro - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,334210
+6754,2017,5108204,Torixoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,214763
+6754,2017,5108303,União do Sul - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,212398
+6754,2017,5108352,Vale de São Domingos - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,123548
+6754,2017,5108402,Várzea Grande - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,46098
+6754,2017,5108501,Vera - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,231162
+6754,2017,5108600,Vila Rica - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,699719
+6754,2017,5108808,Nova Guarita - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,76535
+6754,2017,5108857,Nova Marilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,95652
+6754,2017,5108907,Nova Maringá - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,611785
+6754,2017,5108956,Nova Monte Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Total,Total,Total,Total,403976
+6754,2017,5100102,Acorizal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,40833
+6754,2017,5100201,Água Boa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,631277
+6754,2017,5100250,Alta Floresta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,647208
+6754,2017,5100300,Alto Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,399943
+6754,2017,5100359,Alto Boa Vista - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,88621
+6754,2017,5100409,Alto Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,286169
+6754,2017,5100508,Alto Paraguai - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,84908
+6754,2017,5100607,Alto Taquari - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,121428
+6754,2017,5100805,Apiacás - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,533480
+6754,2017,5101001,Araguaiana - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,406818
+6754,2017,5101209,Araguainha - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,56399
+6754,2017,5101258,Araputanga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,113596
+6754,2017,5101308,Arenápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,20119
+6754,2017,5101407,Aripuanã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,975242
+6754,2017,5101605,Barão de Melgaço - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,610196
+6754,2017,5101704,Barra do Bugres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,365605
+6754,2017,5101803,Barra do Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,574303
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,274817
+6754,2017,5101902,Brasnorte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,911935
+6754,2017,5102504,Cáceres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,1590798
+6754,2017,5102603,Campinápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,264249
+6754,2017,5102637,Campo Novo do Parecis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,558233
+6754,2017,5102678,Campo Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,329836
+6754,2017,5102686,Campos de Júlio - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,398111
+6754,2017,5102694,Canabrava do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,165444
+6754,2017,5102702,Canarana - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,779704
+6754,2017,5102793,Carlinda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,137108
+6754,2017,5102850,Castanheira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,332911
+6754,2017,5103007,Chapada dos Guimarães - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,247463
+6754,2017,5103056,Cláudia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,196065
+6754,2017,5103106,Cocalinho - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,1392891
+6754,2017,5103205,Colíder - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,166603
+6754,2017,5103254,Colniza - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,622881
+6754,2017,5103304,Comodoro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,473262
+6754,2017,5103353,Confresa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,268300
+6754,2017,5103361,Conquista D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,91240
+6754,2017,5103379,Cotriguaçu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,428033
+6754,2017,5103403,Cuiabá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,137653
+6754,2017,5103437,Curvelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,13620
+6754,2017,5103452,Denise - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,88735
+6754,2017,5103502,Diamantino - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,559291
+6754,2017,5103601,Dom Aquino - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,140863
+6754,2017,5103700,Feliz Natal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,357870
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,51475
+6754,2017,5103858,Gaúcha do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,554400
+6754,2017,5103908,General Carneiro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,215877
+6754,2017,5103957,Glória D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,50228
+6754,2017,5104104,Guarantã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,227597
+6754,2017,5104203,Guiratinga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,272006
+6754,2017,5104500,Indiavaí - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,49645
+6754,2017,5104526,Ipiranga do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,359048
+6754,2017,5104542,Itanhangá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,173722
+6754,2017,5104559,Itaúba - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,303186
+6754,2017,5104609,Itiquira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,567432
+6754,2017,5104807,Jaciara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,128383
+6754,2017,5104906,Jangada - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,79802
+6754,2017,5105002,Jauru - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,95969
+6754,2017,5105101,Juara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,1423531
+6754,2017,5105150,Juína - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,612533
+6754,2017,5105176,Juruena - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,220254
+6754,2017,5105200,Juscimeira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,127426
+6754,2017,5105234,Lambari D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,170095
+6754,2017,5105259,Lucas do Rio Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,302418
+6754,2017,5105309,Luciara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,147572
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,945719
+6754,2017,5105580,Marcelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,679952
+6754,2017,5105606,Matupá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,242613
+6754,2017,5105622,Mirassol d'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,58299
+6754,2017,5105903,Nobres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,221269
+6754,2017,5106000,Nortelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,150451
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,268006
+6754,2017,5106158,Nova Bandeirantes - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,558120
+6754,2017,5106174,Nova Nazaré - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,120511
+6754,2017,5106182,Nova Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,274611
+6754,2017,5106190,Nova Santa Helena - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,146207
+6754,2017,5106208,Nova Brasilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,217298
+6754,2017,5106216,Nova Canaã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,352498
+6754,2017,5106224,Nova Mutum - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,742822
+6754,2017,5106232,Nova Olímpia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,124114
+6754,2017,5106240,Nova Ubiratã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,745842
+6754,2017,5106257,Nova Xavantina - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,344904
+6754,2017,5106265,Novo Mundo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,268018
+6754,2017,5106273,Novo Horizonte do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,46882
+6754,2017,5106281,Novo São Joaquim - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,355868
+6754,2017,5106299,Paranaíta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,291278
+6754,2017,5106307,Paranatinga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,1232616
+6754,2017,5106315,Novo Santo Antônio - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,130400
+6754,2017,5106372,Pedra Preta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,275710
+6754,2017,5106422,Peixoto de Azevedo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,567968
+6754,2017,5106455,Planalto da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,196709
+6754,2017,5106505,Poconé - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,811060
+6754,2017,5106653,Pontal do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,205127
+6754,2017,5106703,Ponte Branca - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,55708
+6754,2017,5106752,Pontes e Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,576475
+6754,2017,5106778,Porto Alegre do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,178063
+6754,2017,5106802,Porto dos Gaúchos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,486891
+6754,2017,5106828,Porto Esperidião - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,482061
+6754,2017,5106851,Porto Estrela - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,101810
+6754,2017,5107008,Poxoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,428950
+6754,2017,5107040,Primavera do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,504592
+6754,2017,5107065,Querência - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,796948
+6754,2017,5107107,São José dos Quatro Marcos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,55877
+6754,2017,5107156,Reserva do Cabaçal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,93860
+6754,2017,5107180,Ribeirão Cascalheira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,719422
+6754,2017,5107198,Ribeirãozinho - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,49709
+6754,2017,5107206,Rio Branco - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,32878
+6754,2017,5107248,Santa Carmem - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,230225
+6754,2017,5107263,Santo Afonso - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,102217
+6754,2017,5107297,São José do Povo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,27202
+6754,2017,5107305,São José do Rio Claro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,253590
+6754,2017,5107354,São José do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,596348
+6754,2017,5107404,São Pedro da Cipa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,27706
+6754,2017,5107578,Rondolândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,687856
+6754,2017,5107602,Rondonópolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,294135
+6754,2017,5107701,Rosário Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,444662
+6754,2017,5107743,Santa Cruz do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,320951
+6754,2017,5107750,Salto do Céu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,121530
+6754,2017,5107768,Santa Rita do Trivelato - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,296391
+6754,2017,5107776,Santa Terezinha - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,303843
+6754,2017,5107792,Santo Antônio do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,267839
+6754,2017,5107800,Santo Antônio de Leverger - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,876632
+6754,2017,5107859,São Félix do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,957295
+6754,2017,5107875,Sapezal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,750130
+6754,2017,5107883,Serra Nova Dourada - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,63564
+6754,2017,5107909,Sinop - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,241801
+6754,2017,5107925,Sorriso - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,810287
+6754,2017,5107941,Tabaporã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,488123
+6754,2017,5107958,Tangará da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,294547
+6754,2017,5108006,Tapurah - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,257511
+6754,2017,5108055,Terra Nova do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,147006
+6754,2017,5108105,Tesouro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,328347
+6754,2017,5108204,Torixoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,192283
+6754,2017,5108303,União do Sul - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,201709
+6754,2017,5108352,Vale de São Domingos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,92852
+6754,2017,5108402,Várzea Grande - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,38693
+6754,2017,5108501,Vera - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,220578
+6754,2017,5108600,Vila Rica - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,602682
+6754,2017,5108808,Nova Guarita - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,41573
+6754,2017,5108857,Nova Marilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,86639
+6754,2017,5108907,Nova Maringá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,605145
+6754,2017,5108956,Nova Monte Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - não,Total,Total,Total,365076
+6754,2017,5100102,Acorizal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9391
+6754,2017,5100201,Água Boa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,45352
+6754,2017,5100250,Alta Floresta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,84096
+6754,2017,5100300,Alto Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,23301
+6754,2017,5100359,Alto Boa Vista - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9419
+6754,2017,5100409,Alto Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,6691
+6754,2017,5100508,Alto Paraguai - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,20503
+6754,2017,5100607,Alto Taquari - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,3898
+6754,2017,5100805,Apiacás - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,41856
+6754,2017,5101001,Araguaiana - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,7575
+6754,2017,5101209,Araguainha - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,2058
+6754,2017,5101258,Araputanga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,23044
+6754,2017,5101308,Arenápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9304
+6754,2017,5101407,Aripuanã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,136831
+6754,2017,5101605,Barão de Melgaço - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,20299
+6754,2017,5101704,Barra do Bugres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,15282
+6754,2017,5101803,Barra do Garças - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,27038
+6754,2017,5101852,Bom Jesus do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,55874
+6754,2017,5101902,Brasnorte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,79425
+6754,2017,5102504,Cáceres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,126555
+6754,2017,5102603,Campinápolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,25791
+6754,2017,5102637,Campo Novo do Parecis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,3157
+6754,2017,5102678,Campo Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,17278
+6754,2017,5102686,Campos de Júlio - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,1266
+6754,2017,5102694,Canabrava do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,50006
+6754,2017,5102702,Canarana - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10505
+6754,2017,5102793,Carlinda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,56799
+6754,2017,5102850,Castanheira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,86471
+6754,2017,5103007,Chapada dos Guimarães - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,45046
+6754,2017,5103056,Cláudia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,20977
+6754,2017,5103106,Cocalinho - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,8360
+6754,2017,5103205,Colíder - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,80257
+6754,2017,5103254,Colniza - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,175627
+6754,2017,5103304,Comodoro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,43646
+6754,2017,5103353,Confresa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,171714
+6754,2017,5103361,Conquista D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10502
+6754,2017,5103379,Cotriguaçu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,113237
+6754,2017,5103403,Cuiabá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,14559
+6754,2017,5103437,Curvelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,15458
+6754,2017,5103452,Denise - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,20755
+6754,2017,5103502,Diamantino - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,27142
+6754,2017,5103601,Dom Aquino - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,12222
+6754,2017,5103700,Feliz Natal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9272
+6754,2017,5103809,Figueirópolis D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,29909
+6754,2017,5103858,Gaúcha do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,20527
+6754,2017,5103908,General Carneiro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10875
+6754,2017,5103957,Glória D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,21228
+6754,2017,5104104,Guarantã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,96687
+6754,2017,5104203,Guiratinga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,18618
+6754,2017,5104500,Indiavaí - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,6510
+6754,2017,5104526,Ipiranga do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9477
+6754,2017,5104542,Itanhangá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,103393
+6754,2017,5104559,Itaúba - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,12130
+6754,2017,5104609,Itiquira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,11430
+6754,2017,5104807,Jaciara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,13095
+6754,2017,5104906,Jangada - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,12327
+6754,2017,5105002,Jauru - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,41224
+6754,2017,5105101,Juara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,98121
+6754,2017,5105150,Juína - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,132131
+6754,2017,5105176,Juruena - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,52316
+6754,2017,5105200,Juscimeira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,27558
+6754,2017,5105234,Lambari D'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,13763
+6754,2017,5105259,Lucas do Rio Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,13328
+6754,2017,5105309,Luciara - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,7288
+6754,2017,5105507,Vila Bela da Santíssima Trindade - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,77966
+6754,2017,5105580,Marcelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,29526
+6754,2017,5105606,Matupá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,46272
+6754,2017,5105622,Mirassol d'Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,39192
+6754,2017,5105903,Nobres - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,26388
+6754,2017,5106000,Nortelândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,12234
+6754,2017,5106109,Nossa Senhora do Livramento - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,52715
+6754,2017,5106158,Nova Bandeirantes - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,110455
+6754,2017,5106174,Nova Nazaré - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,11556
+6754,2017,5106182,Nova Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,32429
+6754,2017,5106190,Nova Santa Helena - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,16694
+6754,2017,5106208,Nova Brasilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,21525
+6754,2017,5106216,Nova Canaã do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,84042
+6754,2017,5106224,Nova Mutum - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,23338
+6754,2017,5106232,Nova Olímpia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,11964
+6754,2017,5106240,Nova Ubiratã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,38133
+6754,2017,5106257,Nova Xavantina - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,72948
+6754,2017,5106265,Novo Mundo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,69562
+6754,2017,5106273,Novo Horizonte do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,22878
+6754,2017,5106281,Novo São Joaquim - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,33598
+6754,2017,5106299,Paranaíta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,89374
+6754,2017,5106307,Paranatinga - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,67293
+6754,2017,5106315,Novo Santo Antônio - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9871
+6754,2017,5106372,Pedra Preta - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,19975
+6754,2017,5106422,Peixoto de Azevedo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,100858
+6754,2017,5106455,Planalto da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,16825
+6754,2017,5106505,Poconé - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,49001
+6754,2017,5106653,Pontal do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9401
+6754,2017,5106703,Ponte Branca - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,5247
+6754,2017,5106752,Pontes e Lacerda - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,59853
+6754,2017,5106778,Porto Alegre do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,58731
+6754,2017,5106802,Porto dos Gaúchos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,14087
+6754,2017,5106828,Porto Esperidião - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,59048
+6754,2017,5106851,Porto Estrela - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,15062
+6754,2017,5107008,Poxoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,46447
+6754,2017,5107040,Primavera do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,2723
+6754,2017,5107065,Querência - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,37242
+6754,2017,5107107,São José dos Quatro Marcos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,54218
+6754,2017,5107156,Reserva do Cabaçal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,11271
+6754,2017,5107180,Ribeirão Cascalheira - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,47986
+6754,2017,5107198,Ribeirãozinho - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,8036
+6754,2017,5107206,Rio Branco - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,12734
+6754,2017,5107248,Santa Carmem - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,4191
+6754,2017,5107263,Santo Afonso - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,16875
+6754,2017,5107297,São José do Povo - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,13331
+6754,2017,5107305,São José do Rio Claro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,34169
+6754,2017,5107354,São José do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,15804
+6754,2017,5107404,São Pedro da Cipa - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,4794
+6754,2017,5107578,Rondolândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,27595
+6754,2017,5107602,Rondonópolis - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,49264
+6754,2017,5107701,Rosário Oeste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,42460
+6754,2017,5107743,Santa Cruz do Xingu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,15485
+6754,2017,5107750,Salto do Céu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,24041
+6754,2017,5107768,Santa Rita do Trivelato - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,2010
+6754,2017,5107776,Santa Terezinha - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,52902
+6754,2017,5107792,Santo Antônio do Leste - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,1334
+6754,2017,5107800,Santo Antônio de Leverger - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,48418
+6754,2017,5107859,São Félix do Araguaia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,58353
+6754,2017,5107875,Sapezal - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,47044
+6754,2017,5107883,Serra Nova Dourada - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,29360
+6754,2017,5107909,Sinop - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,37508
+6754,2017,5107925,Sorriso - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,17546
+6754,2017,5107941,Tabaporã - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,43795
+6754,2017,5107958,Tangará da Serra - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,39011
+6754,2017,5108006,Tapurah - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10367
+6754,2017,5108055,Terra Nova do Norte - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,72703
+6754,2017,5108105,Tesouro - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,5864
+6754,2017,5108204,Torixoréu - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,22480
+6754,2017,5108303,União do Sul - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10689
+6754,2017,5108352,Vale de São Domingos - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,30697
+6754,2017,5108402,Várzea Grande - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,7405
+6754,2017,5108501,Vera - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,10584
+6754,2017,5108600,Vila Rica - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,97037
+6754,2017,5108808,Nova Guarita - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,34961
+6754,2017,5108857,Nova Marilândia - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,9012
+6754,2017,5108907,Nova Maringá - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,6640
+6754,2017,5108956,Nova Monte Verde - MT,Área dos estabelecimentos agropecuários,Hectares,Agricultura familiar - sim,Total,Total,Total,38900

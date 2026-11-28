@@ -40,6 +40,14 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 - [Ipea TD 2851](pesquisa/fontes/2023-ipea-regularizacao-fundiaria-td-2851.md) — regularização fundiária (cuasare)
 - [Forest Trends 2015](pesquisa/fontes/2015-forest-trends-rural-credit-brazil.md) — crédito rural no Brasil (cuasare)
 - [Embrapa 2001](pesquisa/fontes/2001-embrapa-titulo-da-terra-amazonia.md) — título da terra na Amazônia (só o resumo foi lido) (cuasare)
+- [Censo Agro 2017 (SIDRA, MT)](pesquisa/fontes/2017-ibge-censo-agropecuario.md) — estrutura, ramos, acesso ao financiamento em MT x BR (fahgundin)
+- [Censo Agro 2006, motivos](pesquisa/fontes/2006-ibge-censo-agropecuario.md) — único censo com motivo da não obtenção; burocracia é o 1º em MT (fahgundin)
+- [PAM/PPM 2024](pesquisa/fontes/2024-ibge-pam-ppm.md) — produção de lavouras e rebanhos de MT (fahgundin)
+- [Resolução CMN 5.503/2026](pesquisa/fontes/2026-cmn-resolucao-5503-impedimentos-socioambientais.md) — prazos do Prodes no crédito por tamanho de imóvel (fahgundin)
+- [Lei MT 12.386/2024 (FUNDAAF)](pesquisa/fontes/2024-mt-lei-12386-fundaaf.md) — fundo estadual da AF, Desenvolve Rural, exigência de título e CAR (fahgundin)
+- [Agroindústria familiar MT (SUSAF)](pesquisa/fontes/2024-mt-agroindustria-familiar-susaf.md) — Leis 10.502/2017, 12.387/2024, 13.460/2026 (fahgundin)
+- [Imprensa MT: CAR, Intermat e crédito](pesquisa/fontes/2026-imprensa-mt-car-titulacao-credito.md) — fila do CAR, titulação, bloqueios; confiança baixa (fahgundin)
+
 
 ## Barreiras
 
@@ -48,6 +56,14 @@ Adicione uma linha por arquivo criado, na seção correta: `- [titulo](caminho) 
 
 ## Dados
 
+- [Dados oficiais MT (IBGE + BCB)](pesquisa/dados/README.md) — CSVs reprodutíveis via scripts/coletar_dados_mt.py (fahgundin)
+- [Resumo em tabelas — MT](pesquisa/dados/tratados/resumo_mt.md) — todas as tabelas geradas por scripts/analisar_dados_mt.py (fahgundin)
+
+
 ## Análises
+
+- [Panorama do crédito rural em MT](pesquisa/analises/panorama-credito-rural-mt.md) — tamanho, ramo, posse, motivos, municípios (fahgundin)
+- [Regulamentação estadual MT](pesquisa/analises/regulamentacao-estadual-mt.md) — caminho de documentos até o crédito e o órgão de cada etapa (fahgundin)
+
 
 ## Entrevistas
